@@ -2981,7 +2981,7 @@
     "name": "Echo Voca",
     "description": "The quietest and most elusive of Voidtongue utterances. Sought after but never found by Albrecht.\n\nLocation: Albrecht's Laboratories (Deimos)",
     "codexSecret": false,
-    "itemCount": 1,
+    "itemCount": 2,
     "parents": [
       "Grimoire",
       "Mandonel",
@@ -4173,7 +4173,6 @@
       "Hextra Gyro",
       "Lambeo Moa",
       "Nychus Moa",
-      "Pax Bolt",
       "Phazor Gyro",
       "Puppeteer",
       "Rattleguts",
@@ -6297,7 +6296,6 @@
       "Kreska",
       "Munit Gyro",
       "Para Moa",
-      "Pax Charge",
       "Step Tens",
       "Thugs",
       "Twin Kavats"
@@ -9342,7 +9340,6 @@
       "Highbrow",
       "Hothead",
       "Jonsin Bracket",
-      "Pax Soar",
       "Tian Bracket",
       "Zip"
     ],
