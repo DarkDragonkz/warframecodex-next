@@ -2416,7 +2416,25 @@
     "category": "Glyphs",
     "drops": [
       {
+        "location": "Ostron (Fisher Hai-Luk), Kin",
+        "type": "Common Condroc Glyph",
+        "chance": 100,
+        "rarity": "Common"
+      },
+      {
+        "location": "Ostron (Hok), Kin",
+        "type": "Common Condroc Glyph",
+        "chance": 100,
+        "rarity": "Common"
+      },
+      {
         "location": "Ostron (Master Teasonai), Kin",
+        "type": "Common Condroc Glyph",
+        "chance": 100,
+        "rarity": "Common"
+      },
+      {
+        "location": "Ostron (Old Man Suumbaat), Kin",
         "type": "Common Condroc Glyph",
         "chance": 100,
         "rarity": "Common"
@@ -6793,6 +6811,18 @@
     "drops": [
       {
         "location": "Ostron (Fisher Hai-Luk), Kin",
+        "type": "Goopolla Glyph",
+        "chance": 100,
+        "rarity": "Common"
+      },
+      {
+        "location": "Ostron (Hok), Kin",
+        "type": "Goopolla Glyph",
+        "chance": 100,
+        "rarity": "Common"
+      },
+      {
+        "location": "Ostron (Old Man Suumbaat), Kin",
         "type": "Goopolla Glyph",
         "chance": 100,
         "rarity": "Common"
@@ -17421,6 +17451,12 @@
     "imageName": "ConservationVendorGlyphEidolonGem.png",
     "category": "Glyphs",
     "drops": [
+      {
+        "location": "Ostron (Hok), Kin",
+        "type": "Veridos Glyph",
+        "chance": 100,
+        "rarity": "Common"
+      },
       {
         "location": "Ostron (Old Man Suumbaat), Kin",
         "type": "Veridos Glyph",

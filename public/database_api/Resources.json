@@ -842,7 +842,7 @@
     "name": "Axidrol Alloy",
     "description": "A compound formed from Axidite.\n\nBlueprint sold by Smokefinger in Fortuna on Venus.",
     "codexSecret": false,
-    "itemCount": 30,
+    "itemCount": 45,
     "parents": [
       "Alcrom Core",
       "Bad Baby",
@@ -1286,7 +1286,7 @@
     "name": "Calda Toroid",
     "description": "A device of undetermined function and origin. Prized by Vox Solaris and the Quills.\n\nEarn Calda Toroids from enemies located at the Enrichment Labs in the Orb Vallis and from Scyto Raknoids. They can also be found as pick-ups in caves located around the Orb Vallis (Venus).",
     "codexSecret": false,
-    "itemCount": 3,
+    "itemCount": 2,
     "parents": [
       "Dissic Scaffold",
       "Exard Scaffold",
@@ -1356,7 +1356,7 @@
     "name": "Carbides",
     "description": "Resilient components used to reinforce the plated sheets of metal strapped to Grineer Ships.\n\nLocation: Eximus units in the Grineer Shipyard Tileset, and Railjack missions in Earth, Saturn, and Veil Proximas",
     "codexSecret": false,
-    "itemCount": 800,
+    "itemCount": 2000,
     "parents": [
       "Basmu",
       "Protea Telema Helmet"
@@ -1769,7 +1769,7 @@
     "name": "Condroc Wing",
     "description": "The talon on a condroc's wing is sharp enough to tear through bone.\n\nLocation: Plains of Eidolon on Earth",
     "codexSecret": false,
-    "itemCount": 15,
+    "itemCount": 5,
     "parents": [
       "Ekwana Ii Jai",
       "Ekwana Ii Ruhang",
@@ -3246,7 +3246,7 @@
     "name": "Entrati Lanthorn",
     "description": "A ceremonial beacon used to map Void locations on to real space.\n\nLocation: Albrecht's Laboratories (Deimos) and Zariman",
     "codexSecret": false,
-    "itemCount": 10,
+    "itemCount": 5,
     "parents": [
       "Alternox",
       "Ekhein",
@@ -3814,7 +3814,7 @@
     "name": "Fieldron",
     "description": "ClanTech weaponized containment field to contain superheated substances.\n\nLocation: Clan Research (Energy Lab in the Dojo) and Corpus Invasion Rewards",
     "codexSecret": false,
-    "itemCount": 7,
+    "itemCount": 10,
     "parents": [
       "Amprex",
       "Antiserum Injector",
@@ -4173,6 +4173,7 @@
       "Hextra Gyro",
       "Lambeo Moa",
       "Nychus Moa",
+      "Pax Bolt",
       "Phazor Gyro",
       "Puppeteer",
       "Rattleguts",
@@ -4326,6 +4327,12 @@
       {
         "location": "Grokdrul Drum",
         "type": "Grokdrul",
+        "chance": 100,
+        "rarity": "Common"
+      },
+      {
+        "location": "Ostron (Hok), Surah",
+        "type": "Grokdrul Drum Decoration",
         "chance": 100,
         "rarity": "Common"
       },
@@ -4576,7 +4583,7 @@
     "name": "Hespazym Alloy",
     "description": "A compound formed from Hesperon.\n\nBlueprint sold by Smokefinger in Fortuna on Venus.",
     "codexSecret": false,
-    "itemCount": 30,
+    "itemCount": 50,
     "parents": [
       "Dissic Scaffold",
       "Exard Scaffold",
@@ -4860,6 +4867,12 @@
         "rarity": "Common"
       },
       {
+        "location": "Dorakk",
+        "type": "Intact Sentient Core",
+        "chance": 50,
+        "rarity": "Common"
+      },
+      {
         "location": "Erra",
         "type": "Intact Sentient Core",
         "chance": 50,
@@ -4929,6 +4942,36 @@
         "rarity": "Common"
       },
       {
+        "location": "Ostron (Fisher Hai-Luk), Surah",
+        "type": "Iradite Nugget(Old Man Suumbaat)",
+        "chance": 100,
+        "rarity": "Common"
+      },
+      {
+        "location": "Ostron (Hok), Surah",
+        "type": "Iradite Nugget",
+        "chance": 100,
+        "rarity": "Common"
+      },
+      {
+        "location": "Ostron (Hok), Surah",
+        "type": "Iradite Formation Decoration",
+        "chance": 100,
+        "rarity": "Common"
+      },
+      {
+        "location": "Ostron (Hok), Surah",
+        "type": "Iradite Nugget(Old Man Suumbaat)",
+        "chance": 100,
+        "rarity": "Common"
+      },
+      {
+        "location": "Ostron (Master Teasonai), Surah",
+        "type": "Iradite Nugget(Old Man Suumbaat)",
+        "chance": 100,
+        "rarity": "Common"
+      },
+      {
         "location": "Ostron (Old Man Suumbaat), Surah",
         "type": "Iradite Nugget",
         "chance": 100,
@@ -4937,6 +4980,12 @@
       {
         "location": "Ostron (Old Man Suumbaat), Surah",
         "type": "Iradite Formation Decoration",
+        "chance": 100,
+        "rarity": "Common"
+      },
+      {
+        "location": "Ostron (Old Man Suumbaat), Surah",
+        "type": "Iradite Nugget(Old Man Suumbaat)",
         "chance": 100,
         "rarity": "Common"
       },
@@ -5584,7 +5633,7 @@
     "name": "Lunar Pitcher",
     "description": "This carnivorous plant can be found growing in the wilderness on Lua. \n\nLocation: Obtained by gathering Lunar Pitcher plants that grow on Lua",
     "codexSecret": false,
-    "itemCount": 6,
+    "itemCount": 50,
     "parents": [
       "Seeding Step Ephemera",
       "Twilight Apothic"
@@ -5775,7 +5824,7 @@
     "name": "Marquise Veridos",
     "description": "Polished and cut to perfection.\n\nBlueprint sold by Old Man Suumbaat in Cetus on Earth.",
     "codexSecret": false,
-    "itemCount": 10,
+    "itemCount": 20,
     "parents": [
       "Advanced Nosam Cutter",
       "Cyath",
@@ -6141,7 +6190,7 @@
     "name": "Mutagen Mass",
     "description": "This living mass can produce weaponized toxins for weaponry.\n\nLocation: Clan Research (Bio Lab in the Dojo) and Infested Outbreak Invasion Rewards",
     "codexSecret": false,
-    "itemCount": 5,
+    "itemCount": 6,
     "parents": [
       "Acrid",
       "Bubonico",
@@ -6241,31 +6290,31 @@
         "rarity": "Uncommon"
       },
       {
-        "location": "Eris/Candiru (Caches), Rotation B",
+        "location": "Eris Mortem/Candiru (Caches), Rotation B",
         "type": "3X Mutagen Sample",
         "chance": 15.49,
         "rarity": "Uncommon"
       },
       {
-        "location": "Eris/Lepis (Caches), Rotation B",
+        "location": "Eris Mortem/Lepis (Caches), Rotation B",
         "type": "3X Mutagen Sample",
         "chance": 15.49,
         "rarity": "Uncommon"
       },
       {
-        "location": "Eris/Naeglar (Caches), Rotation B",
+        "location": "Eris Mortem/Naeglar (Caches), Rotation B",
         "type": "3X Mutagen Sample",
         "chance": 15.49,
         "rarity": "Uncommon"
       },
       {
-        "location": "Eris/Psoro (Caches), Rotation B",
+        "location": "Eris Mortem/Psoro (Caches), Rotation B",
         "type": "3X Mutagen Sample",
         "chance": 15.49,
         "rarity": "Uncommon"
       },
       {
-        "location": "Eris/Viver (Caches), Rotation B",
+        "location": "Eris Mortem/Viver (Caches), Rotation B",
         "type": "3X Mutagen Sample",
         "chance": 15.49,
         "rarity": "Uncommon"
@@ -6296,6 +6345,7 @@
       "Kreska",
       "Munit Gyro",
       "Para Moa",
+      "Pax Charge",
       "Step Tens",
       "Thugs",
       "Twin Kavats"
@@ -6637,7 +6687,7 @@
     "name": "Nullstones",
     "description": "Nullstones do not conform to several laws of physics, making them highly prized for optimizing sensitive components.\n\nLocation: Railjack Missions",
     "codexSecret": false,
-    "itemCount": 1,
+    "itemCount": 5,
     "parents": [
       "Basmu",
       "Nautilus",
@@ -8673,7 +8723,7 @@
     "name": "Sola Toroid",
     "description": "A device of undetermined function and origin. Prized by Vox Solaris and the Quills.\n\nEarn Sola Toroids from enemies located at the Temple of Profit in the Orb Vallis and from Kyta Raknoids. They can also be found as pick-ups in caves located around the Orb Vallis (Venus).",
     "codexSecret": false,
-    "itemCount": 3,
+    "itemCount": 5,
     "parents": [
       "Cela Bracket",
       "Certus Brace",
@@ -8804,6 +8854,36 @@
         "rarity": "Common"
       },
       {
+        "location": "Hokra-Ruuv",
+        "type": "Steel Essence",
+        "chance": 100,
+        "rarity": "Common"
+      },
+      {
+        "location": "Hokra-Skoth",
+        "type": "Steel Essence",
+        "chance": 100,
+        "rarity": "Common"
+      },
+      {
+        "location": "Hokra-Sten",
+        "type": "Steel Essence",
+        "chance": 100,
+        "rarity": "Common"
+      },
+      {
+        "location": "Hokra-Vekk",
+        "type": "Steel Essence",
+        "chance": 100,
+        "rarity": "Common"
+      },
+      {
+        "location": "Hokra-Zef",
+        "type": "Steel Essence",
+        "chance": 100,
+        "rarity": "Common"
+      },
+      {
         "location": "Malice",
         "type": "Steel Essence",
         "chance": 100,
@@ -8879,6 +8959,36 @@
       },
       {
         "location": "H-09 Apex",
+        "type": "Steel Essence",
+        "chance": 100,
+        "rarity": "Common"
+      },
+      {
+        "location": "Hokra-Ruuv",
+        "type": "Steel Essence",
+        "chance": 100,
+        "rarity": "Common"
+      },
+      {
+        "location": "Hokra-Skoth",
+        "type": "Steel Essence",
+        "chance": 100,
+        "rarity": "Common"
+      },
+      {
+        "location": "Hokra-Sten",
+        "type": "Steel Essence",
+        "chance": 100,
+        "rarity": "Common"
+      },
+      {
+        "location": "Hokra-Vekk",
+        "type": "Steel Essence",
+        "chance": 100,
+        "rarity": "Common"
+      },
+      {
+        "location": "Hokra-Zef",
         "type": "Steel Essence",
         "chance": 100,
         "rarity": "Common"
@@ -9340,6 +9450,7 @@
       "Highbrow",
       "Hothead",
       "Jonsin Bracket",
+      "Pax Soar",
       "Tian Bracket",
       "Zip"
     ],
@@ -9527,7 +9638,7 @@
     "name": "Thermal Sludge",
     "description": "A by-product from the Weeping Towers terraforming processes.\n\nLocation: Orb Vallis on Venus",
     "codexSecret": false,
-    "itemCount": 20,
+    "itemCount": 75,
     "parents": [
       "Aegron Gyro",
       "Bad Baby",
@@ -9632,7 +9743,7 @@
     "name": "Thrax Plasm",
     "description": "Found in the remnants of Thrax Void manifestations, this plasm has several surprisingly practical applications.\n\nLocation: Zariman",
     "codexSecret": false,
-    "itemCount": 600,
+    "itemCount": 300,
     "parents": [
       "Aeolak",
       "Alternox",
@@ -10969,7 +11080,7 @@
     "name": "Vega Toroid",
     "description": "A device of undetermined function and origin. Prized by Vox Solaris and the Quills.\n\nEarn Vega Toroids from enemies located at the Spaceport in the Orb Vallis and from Mite Raknoids. They can also be found as pick-ups in caves located around the Orb Vallis (Venus).",
     "codexSecret": false,
-    "itemCount": 3,
+    "itemCount": 5,
     "parents": [
       "Cantic Prism",
       "Haztech Pauldrons",
@@ -11031,7 +11142,7 @@
     "name": "Venerdo Alloy",
     "description": "A compound formed from Venerol.\n\nBlueprint sold by Smokefinger in Fortuna on Venus.",
     "codexSecret": false,
-    "itemCount": 30,
+    "itemCount": 40,
     "parents": [
       "Adlet Core",
       "Arc Twelve",
@@ -11171,8 +11282,38 @@
     "category": "Resources",
     "drops": [
       {
+        "location": "Ostron (Fisher Hai-Luk), Kin",
+        "type": "Veridos Glyph(Old Man Suumbaat)",
+        "chance": 100,
+        "rarity": "Common"
+      },
+      {
+        "location": "Ostron (Hok), Kin",
+        "type": "Veridos Glyph",
+        "chance": 100,
+        "rarity": "Common"
+      },
+      {
+        "location": "Ostron (Hok), Kin",
+        "type": "Veridos Glyph(Old Man Suumbaat)",
+        "chance": 100,
+        "rarity": "Common"
+      },
+      {
+        "location": "Ostron (Master Teasonai), Kin",
+        "type": "Veridos Glyph(Old Man Suumbaat)",
+        "chance": 100,
+        "rarity": "Common"
+      },
+      {
         "location": "Ostron (Old Man Suumbaat), Kin",
         "type": "Veridos Glyph",
+        "chance": 100,
+        "rarity": "Common"
+      },
+      {
+        "location": "Ostron (Old Man Suumbaat), Kin",
+        "type": "Veridos Glyph(Old Man Suumbaat)",
         "chance": 100,
         "rarity": "Common"
       },
@@ -11276,7 +11417,7 @@
     "name": "Voidgel Orb",
     "description": "A sample of ambient Void energy distilled into a neutral state.\n\nLocation: Zariman",
     "codexSecret": false,
-    "itemCount": 30,
+    "itemCount": 45,
     "parents": [
       "Felarx",
       "Gyre Automaton Helmet",
@@ -11378,7 +11519,7 @@
     "name": "Voidplume Pinion",
     "description": "A Void Angel's living feather, ripped out in combat.\n\nLocation: Zariman",
     "codexSecret": false,
-    "itemCount": 10,
+    "itemCount": 5,
     "parents": [
       "Felarx",
       "Innodem",

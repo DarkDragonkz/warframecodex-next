@@ -8148,6 +8148,12 @@
     "category": "Skins",
     "drops": [
       {
+        "location": "Ostron (Hok), Kin",
+        "type": "Blue Cetus Sign",
+        "chance": 100,
+        "rarity": "Common"
+      },
+      {
         "location": "Ostron (Old Man Suumbaat), Kin",
         "type": "Blue Cetus Sign",
         "chance": 100,
@@ -8179,6 +8185,12 @@
     "imageName": "LisetPropCetusPigmentBasketLarge.png",
     "category": "Skins",
     "drops": [
+      {
+        "location": "Ostron (Hok), Kin",
+        "type": "Blue Spices",
+        "chance": 100,
+        "rarity": "Common"
+      },
       {
         "location": "Ostron (Old Man Suumbaat), Kin",
         "type": "Blue Spices",
@@ -8613,6 +8625,12 @@
     "imageName": "LisetPropCetusVegBasketC.png",
     "category": "Skins",
     "drops": [
+      {
+        "location": "Ostron (Hok), Surah",
+        "type": "Bountiful Fruit Basket",
+        "chance": 100,
+        "rarity": "Common"
+      },
       {
         "location": "Ostron (Old Man Suumbaat), Surah",
         "type": "Bountiful Fruit Basket",
@@ -16782,6 +16800,12 @@
     "imageName": "LisetPropCetusJug.png",
     "category": "Skins",
     "drops": [
+      {
+        "location": "Ostron (Hok), Surah",
+        "type": "Cracked Jug",
+        "chance": 100,
+        "rarity": "Common"
+      },
       {
         "location": "Ostron (Old Man Suumbaat), Surah",
         "type": "Cracked Jug",
@@ -29760,6 +29784,18 @@
     "category": "Skins",
     "drops": [
       {
+        "location": "Alliance Clotholyst",
+        "type": "Focus Fire",
+        "chance": 0.02,
+        "rarity": "Legendary"
+      },
+      {
+        "location": "Drowner Clotholyst",
+        "type": "Focus Fire",
+        "chance": 0.02,
+        "rarity": "Legendary"
+      },
+      {
         "location": "Bladeswarm Basilisk",
         "type": "Defensive Fire",
         "chance": 0.15,
@@ -30222,6 +30258,12 @@
     "imageName": "LisetPropFishingBoot.png",
     "category": "Skins",
     "drops": [
+      {
+        "location": "Ostron (Hok), Kin",
+        "type": "Fishing Boot",
+        "chance": 100,
+        "rarity": "Common"
+      },
       {
         "location": "Ostron (Old Man Suumbaat), Kin",
         "type": "Fishing Boot",
@@ -34966,6 +35008,12 @@
     "category": "Skins",
     "drops": [
       {
+        "location": "Ostron (Hok), Kin",
+        "type": "Green Cetus Sign",
+        "chance": 100,
+        "rarity": "Common"
+      },
+      {
         "location": "Ostron (Old Man Suumbaat), Kin",
         "type": "Green Cetus Sign",
         "chance": 100,
@@ -35612,6 +35660,12 @@
       {
         "location": "Drahk Master",
         "type": "Smite Grineer",
+        "chance": 0.17,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Engineer",
+        "type": "Cleanse Grineer",
         "chance": 0.17,
         "rarity": "Rare"
       },
@@ -36752,6 +36806,12 @@
     "imageName": "GrokdrulContainer.png",
     "category": "Skins",
     "drops": [
+      {
+        "location": "Ostron (Hok), Surah",
+        "type": "Grokdrul Drum Decoration",
+        "chance": 100,
+        "rarity": "Common"
+      },
       {
         "location": "Ostron (Old Man Suumbaat), Surah",
         "type": "Grokdrul Drum Decoration",
@@ -43102,13 +43162,13 @@
         "rarity": "Uncommon"
       },
       {
-        "location": "Eris/Hymeno (Survival), Rotation C",
+        "location": "Eris Mortem/Hymeno (Survival), Rotation C",
         "type": "Cleanse Infested",
         "chance": 3.76,
         "rarity": "Rare"
       },
       {
-        "location": "Eris/Nimus (Survival), Rotation C",
+        "location": "Eris Mortem/Nimus (Survival), Rotation C",
         "type": "Cleanse Infested",
         "chance": 3.76,
         "rarity": "Rare"
@@ -43442,6 +43502,12 @@
     "category": "Skins",
     "drops": [
       {
+        "location": "Ostron (Hok), Surah",
+        "type": "Iradite Formation Decoration",
+        "chance": 100,
+        "rarity": "Common"
+      },
+      {
         "location": "Ostron (Old Man Suumbaat), Surah",
         "type": "Iradite Formation Decoration",
         "chance": 100,
@@ -43460,6 +43526,12 @@
     "imageName": "ResourceDecoItemIradite.png",
     "category": "Skins",
     "drops": [
+      {
+        "location": "Ostron (Hok), Surah",
+        "type": "Iradite Nugget",
+        "chance": 100,
+        "rarity": "Common"
+      },
       {
         "location": "Ostron (Old Man Suumbaat), Surah",
         "type": "Iradite Nugget",
@@ -47857,6 +47929,14 @@
     "type": "Skin",
     "imageName": "SkirtAdultO.png",
     "category": "Skins",
+    "drops": [
+      {
+        "location": "Ventkids, Neutral",
+        "type": "Kubrodon Ventkid Apparel Blueprint",
+        "chance": 100,
+        "rarity": "Common"
+      }
+    ],
     "tradable": false,
     "masterable": false
   },
@@ -47907,6 +47987,14 @@
     "type": "Skin",
     "imageName": "BodySuitAdultO.png",
     "category": "Skins",
+    "drops": [
+      {
+        "location": "Ventkids, Neutral",
+        "type": "Kubrodon Ventkid Cuirass Blueprint",
+        "chance": 100,
+        "rarity": "Common"
+      }
+    ],
     "tradable": false,
     "masterable": false
   },
@@ -47957,6 +48045,14 @@
     "type": "Skin",
     "imageName": "LeggingsAdultO.png",
     "category": "Skins",
+    "drops": [
+      {
+        "location": "Ventkids, Neutral",
+        "type": "Kubrodon Ventkid Greaves Blueprint",
+        "chance": 100,
+        "rarity": "Common"
+      }
+    ],
     "tradable": false,
     "masterable": false
   },
@@ -48007,6 +48103,14 @@
     "type": "Skin",
     "imageName": "HoodAdultO.png",
     "category": "Skins",
+    "drops": [
+      {
+        "location": "Ventkids, Neutral",
+        "type": "Kubrodon Ventkid Mask Blueprint",
+        "chance": 100,
+        "rarity": "Common"
+      }
+    ],
     "tradable": false,
     "masterable": false
   },
@@ -48057,6 +48161,14 @@
     "type": "Skin",
     "imageName": "SleevesAdultO.png",
     "category": "Skins",
+    "drops": [
+      {
+        "location": "Ventkids, Neutral",
+        "type": "Kubrodon Ventkid Pauldrons Blueprint",
+        "chance": 100,
+        "rarity": "Common"
+      }
+    ],
     "tradable": false,
     "masterable": false
   },
@@ -58577,6 +58689,12 @@
     "category": "Skins",
     "drops": [
       {
+        "location": "Ostron (Hok), Surah",
+        "type": "Modest Fruit Basket",
+        "chance": 100,
+        "rarity": "Common"
+      },
+      {
         "location": "Ostron (Old Man Suumbaat), Surah",
         "type": "Modest Fruit Basket",
         "chance": 100,
@@ -63040,6 +63158,12 @@
     "imageName": "NistlepodContainer.png",
     "category": "Skins",
     "drops": [
+      {
+        "location": "Ostron (Hok), Surah",
+        "type": "Nistlebrush Decoration",
+        "chance": 100,
+        "rarity": "Common"
+      },
       {
         "location": "Ostron (Old Man Suumbaat), Surah",
         "type": "Nistlebrush Decoration",
@@ -70342,6 +70466,12 @@
         "rarity": "Rare"
       },
       {
+        "location": "Dorakk",
+        "type": "Orokin Cell",
+        "chance": 1.29,
+        "rarity": "Rare"
+      },
+      {
         "location": "Erra",
         "type": "Orokin Cell",
         "chance": 1.29,
@@ -77217,6 +77347,12 @@
     "category": "Skins",
     "drops": [
       {
+        "location": "Ostron (Hok), Kin",
+        "type": "Red Cetus Sign",
+        "chance": 100,
+        "rarity": "Common"
+      },
+      {
         "location": "Ostron (Old Man Suumbaat), Kin",
         "type": "Red Cetus Sign",
         "chance": 100,
@@ -77236,6 +77372,12 @@
     "imageName": "LisetPropCetusPigmentBasketSmall.png",
     "category": "Skins",
     "drops": [
+      {
+        "location": "Ostron (Hok), Surah",
+        "type": "Red Spices",
+        "chance": 100,
+        "rarity": "Common"
+      },
       {
         "location": "Ostron (Old Man Suumbaat), Surah",
         "type": "Red Spices",
@@ -96438,6 +96580,42 @@
         "rarity": "Common"
       },
       {
+        "location": "Ostron (Fisher Hai-Luk), Offworlder",
+        "type": "Twilight Bait(Hai-Luk)",
+        "chance": 100,
+        "rarity": "Common"
+      },
+      {
+        "location": "Ostron (Hok), Offworlder",
+        "type": "Twilight Bait",
+        "chance": 100,
+        "rarity": "Common"
+      },
+      {
+        "location": "Ostron (Hok), Offworlder",
+        "type": "Twilight Bait(Hai-Luk)",
+        "chance": 100,
+        "rarity": "Common"
+      },
+      {
+        "location": "Ostron (Master Teasonai), Offworlder",
+        "type": "Twilight Bait(Hai-Luk)",
+        "chance": 100,
+        "rarity": "Common"
+      },
+      {
+        "location": "Ostron (Old Man Suumbaat), Offworlder",
+        "type": "Twilight Bait",
+        "chance": 100,
+        "rarity": "Common"
+      },
+      {
+        "location": "Ostron (Old Man Suumbaat), Offworlder",
+        "type": "Twilight Bait(Hai-Luk)",
+        "chance": 100,
+        "rarity": "Common"
+      },
+      {
         "location": "Mimic",
         "type": "Astral Twilight",
         "chance": 2.14,
@@ -96867,6 +97045,12 @@
       },
       {
         "location": "Decaying Conculyst",
+        "type": "Twitch",
+        "chance": 2.29,
+        "rarity": "Uncommon"
+      },
+      {
+        "location": "Dorakk",
         "type": "Twitch",
         "chance": 2.29,
         "rarity": "Uncommon"
@@ -101122,6 +101306,14 @@
     "type": "Skin",
     "imageName": "SkirtAdultN.png",
     "category": "Skins",
+    "drops": [
+      {
+        "location": "Ventkids, Neutral",
+        "type": "Vent Pobber Ventkid Apparel Blueprint",
+        "chance": 100,
+        "rarity": "Common"
+      }
+    ],
     "tradable": false,
     "masterable": false
   },
@@ -101172,6 +101364,14 @@
     "type": "Skin",
     "imageName": "BodySuitAdultN.png",
     "category": "Skins",
+    "drops": [
+      {
+        "location": "Ventkids, Neutral",
+        "type": "Vent Pobber Ventkid Cuirass Blueprint",
+        "chance": 100,
+        "rarity": "Common"
+      }
+    ],
     "tradable": false,
     "masterable": false
   },
@@ -101222,6 +101422,14 @@
     "type": "Skin",
     "imageName": "LeggingsAdultN.png",
     "category": "Skins",
+    "drops": [
+      {
+        "location": "Ventkids, Neutral",
+        "type": "Vent Pobber Ventkid Greaves Blueprint",
+        "chance": 100,
+        "rarity": "Common"
+      }
+    ],
     "tradable": false,
     "masterable": false
   },
@@ -101272,6 +101480,14 @@
     "type": "Skin",
     "imageName": "HoodAdultN.png",
     "category": "Skins",
+    "drops": [
+      {
+        "location": "Ventkids, Neutral",
+        "type": "Vent Pobber Ventkid Mask Blueprint",
+        "chance": 100,
+        "rarity": "Common"
+      }
+    ],
     "tradable": false,
     "masterable": false
   },
@@ -101322,6 +101538,14 @@
     "type": "Skin",
     "imageName": "SleevesAdultN.png",
     "category": "Skins",
+    "drops": [
+      {
+        "location": "Ventkids, Neutral",
+        "type": "Vent Pobber Ventkid Pauldrons Blueprint",
+        "chance": 100,
+        "rarity": "Common"
+      }
+    ],
     "tradable": false,
     "masterable": false
   },
@@ -105569,12 +105793,6 @@
         "rarity": "Uncommon"
       },
       {
-        "location": "Kuva Bailiff",
-        "type": "Seismic Wave",
-        "chance": 0.33,
-        "rarity": "Uncommon"
-      },
-      {
         "location": "Tusk Reaver",
         "type": "Seismic Wave",
         "chance": 0.33,
@@ -105591,6 +105809,12 @@
         "type": "Seismic Wave",
         "chance": 0.67,
         "rarity": "Legendary"
+      },
+      {
+        "location": "Kuva Bailiff",
+        "type": "Seismic Wave",
+        "chance": 0.92,
+        "rarity": "Uncommon"
       },
       {
         "location": "Deimos/Cambion Drift (Level 40 - 50 Arcana Isolation Vault), Rotation A",
@@ -105890,6 +106114,12 @@
     "imageName": "LisetPropCetusVegBasketA.png",
     "category": "Skins",
     "drops": [
+      {
+        "location": "Ostron (Hok), Surah",
+        "type": "Wide Fruit Basket",
+        "chance": 100,
+        "rarity": "Common"
+      },
       {
         "location": "Ostron (Old Man Suumbaat), Surah",
         "type": "Wide Fruit Basket",

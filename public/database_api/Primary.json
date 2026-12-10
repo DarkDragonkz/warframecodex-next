@@ -5233,8 +5233,9 @@
     "disposition": 4,
     "releaseDate": "2025-02-12",
     "isPrime": true,
-    "vaulted": false,
-    "estimatedVaultDate": "2026-11-12",
+    "vaulted": true,
+    "vaultDate": "2026-12-09",
+    "estimatedVaultDate": "2026-12-09",
     "masterable": true
   },
   {
@@ -13991,6 +13992,7 @@
     "attacks": [
       {
         "name": "Partially Charged Shot",
+        "speed": 1,
         "crit_chance": 20,
         "crit_mult": 2,
         "status_chance": 25,
@@ -14009,6 +14011,7 @@
       },
       {
         "name": "Charged Shot",
+        "speed": 1,
         "crit_chance": 25,
         "crit_mult": 2,
         "status_chance": 25,
@@ -16600,6 +16603,7 @@
         "crit_chance": 20,
         "crit_mult": 2.5,
         "status_chance": 20,
+        "charge_time": 0.8,
         "shot_type": "Hit-Scan",
         "damage": {
           "impact": 50,
@@ -16759,6 +16763,7 @@
         "crit_chance": 24,
         "crit_mult": 2.6,
         "status_chance": 30,
+        "charge_time": 0.2,
         "shot_type": "Hit-Scan",
         "damage": {
           "impact": 20,

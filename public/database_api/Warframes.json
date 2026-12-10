@@ -5585,8 +5585,9 @@
     "wikiaUrl": "https://wiki.warframe.com/w/Lavos%2FPrime",
     "releaseDate": "2025-02-12",
     "isPrime": true,
-    "vaulted": false,
-    "estimatedVaultDate": "2026-11-12",
+    "vaulted": true,
+    "vaultDate": "2026-12-09",
+    "estimatedVaultDate": "2026-12-09",
     "masterable": true
   },
   {

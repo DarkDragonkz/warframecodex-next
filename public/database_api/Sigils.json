@@ -2828,6 +2828,12 @@
     "category": "Sigils",
     "drops": [
       {
+        "location": "Ostron (Hok), Kin",
+        "type": "Ostron Kin Sigil",
+        "chance": 100,
+        "rarity": "Common"
+      },
+      {
         "location": "Ostron (Old Man Suumbaat), Kin",
         "type": "Ostron Kin Sigil",
         "chance": 100,
@@ -2846,6 +2852,12 @@
     "imageName": "SyndicateOstronRankSigilA.png",
     "category": "Sigils",
     "drops": [
+      {
+        "location": "Ostron (Hok), Offworlder",
+        "type": "Ostron Offworlder Sigil",
+        "chance": 100,
+        "rarity": "Common"
+      },
       {
         "location": "Ostron (Old Man Suumbaat), Offworlder",
         "type": "Ostron Offworlder Sigil",
@@ -2866,6 +2878,12 @@
     "category": "Sigils",
     "drops": [
       {
+        "location": "Ostron (Hok), Surah",
+        "type": "Ostron Surah Sigil",
+        "chance": 100,
+        "rarity": "Common"
+      },
+      {
         "location": "Ostron (Old Man Suumbaat), Surah",
         "type": "Ostron Surah Sigil",
         "chance": 100,
@@ -2885,6 +2903,12 @@
     "category": "Sigils",
     "drops": [
       {
+        "location": "Ostron (Hok), Trusted",
+        "type": "Ostron Trusted Sigil",
+        "chance": 100,
+        "rarity": "Common"
+      },
+      {
         "location": "Ostron (Old Man Suumbaat), Trusted",
         "type": "Ostron Trusted Sigil",
         "chance": 100,
@@ -2903,6 +2927,12 @@
     "imageName": "SyndicateOstronRankSigilB.png",
     "category": "Sigils",
     "drops": [
+      {
+        "location": "Ostron (Hok), Visitor",
+        "type": "Ostron Visitor Sigil",
+        "chance": 100,
+        "rarity": "Common"
+      },
       {
         "location": "Ostron (Old Man Suumbaat), Visitor",
         "type": "Ostron Visitor Sigil",
