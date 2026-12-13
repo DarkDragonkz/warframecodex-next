@@ -148,25 +148,25 @@
       {
         "stats": [
           "+15% Fire Rate",
-          "+15% <DT_PUNCTURE_COLOR>Puncture"
+          "+22.5% <DT_PUNCTURE_COLOR>Puncture"
         ]
       },
       {
         "stats": [
           "+30% Fire Rate",
-          "+30% <DT_PUNCTURE_COLOR>Puncture"
-        ]
-      },
-      {
-        "stats": [
-          "+45% Fire Rate",
           "+45% <DT_PUNCTURE_COLOR>Puncture"
         ]
       },
       {
         "stats": [
+          "+45% Fire Rate",
+          "+67.5% <DT_PUNCTURE_COLOR>Puncture"
+        ]
+      },
+      {
+        "stats": [
           "+60% Fire Rate",
-          "+60% <DT_PUNCTURE_COLOR>Puncture"
+          "+90% <DT_PUNCTURE_COLOR>Puncture"
         ]
       }
     ],
@@ -2531,6 +2531,22 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Upgrades/Mods/Sets/Alliance/AllianceSetMod",
+    "numUpgradesInSet": 2,
+    "buffSet": true,
+    "stats": [
+      "Enhance mods in this set.",
+      "Enhance mods in this set."
+    ],
+    "type": "Mod Set Mod",
+    "name": "Alliancesetmod",
+    "imageName": "UmbraHeader.png",
+    "category": "Mods",
+    "tradable": false,
+    "isPrime": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Upgrades/Mods/DualSource/Rifle/ArgonakDaggerMod",
     "name": "Amalgam Argonak Metal Auger",
     "polarity": "naramon",
@@ -2775,37 +2791,37 @@
       {
         "stats": [
           "+2.5s Combo Duration\\n+8% Fire Rate for Secondary Weapons\\n<LINE_SEPARATOR>",
-          "Melee kills <DT_EXPLOSION_COLOR> Blast and stagger enemies in 15m"
+          "Melee kills apply <DT_EXPLOSION_COLOR> Blast Status Effect and stagger enemies in 15m"
         ]
       },
       {
         "stats": [
           "+5s Combo Duration\\n+15% Fire Rate for Secondary Weapons\\n<LINE_SEPARATOR>",
-          "Melee kills <DT_EXPLOSION_COLOR> Blast and stagger enemies in 15m"
+          "Melee kills apply <DT_EXPLOSION_COLOR> Blast Status Effect and stagger enemies in 15m"
         ]
       },
       {
         "stats": [
           "+7.5s Combo Duration\\n+23% Fire Rate for Secondary Weapons\\n<LINE_SEPARATOR>",
-          "Melee kills <DT_EXPLOSION_COLOR> Blast and stagger enemies in 15m"
+          "Melee kills apply <DT_EXPLOSION_COLOR> Blast Status Effect and stagger enemies in 15m"
         ]
       },
       {
         "stats": [
           "+10s Combo Duration\\n+30% Fire Rate for Secondary Weapons\\n<LINE_SEPARATOR>",
-          "Melee kills <DT_EXPLOSION_COLOR> Blast and stagger enemies in 15m"
+          "Melee kills apply <DT_EXPLOSION_COLOR> Blast Status Effect and stagger enemies in 15m"
         ]
       },
       {
         "stats": [
           "+12.5s Combo Duration\\n+38% Fire Rate for Secondary Weapons\\n<LINE_SEPARATOR>",
-          "Melee kills <DT_EXPLOSION_COLOR> Blast and stagger enemies in 15m"
+          "Melee kills apply <DT_EXPLOSION_COLOR> Blast Status Effect and stagger enemies in 15m"
         ]
       },
       {
         "stats": [
           "+15s Combo Duration\\n+45% Fire Rate for Secondary Weapons\\n<LINE_SEPARATOR>",
-          "Melee kills <DT_EXPLOSION_COLOR> Blast and stagger enemies in 15m"
+          "Melee kills apply <DT_EXPLOSION_COLOR> Blast Status Effect and stagger enemies in 15m"
         ]
       }
     ],
@@ -3428,37 +3444,37 @@
       {
         "stats": [
           "+15% Melee Damage",
-          "+5% <DT_SLASH_COLOR>Slash"
-        ]
-      },
-      {
-        "stats": [
-          "+30% Melee Damage",
           "+10% <DT_SLASH_COLOR>Slash"
         ]
       },
       {
         "stats": [
-          "+45% Melee Damage",
-          "+15% <DT_SLASH_COLOR>Slash"
-        ]
-      },
-      {
-        "stats": [
-          "+60% Melee Damage",
+          "+30% Melee Damage",
           "+20% <DT_SLASH_COLOR>Slash"
         ]
       },
       {
         "stats": [
+          "+45% Melee Damage",
+          "+30% <DT_SLASH_COLOR>Slash"
+        ]
+      },
+      {
+        "stats": [
+          "+60% Melee Damage",
+          "+40% <DT_SLASH_COLOR>Slash"
+        ]
+      },
+      {
+        "stats": [
           "+75% Melee Damage",
-          "+25% <DT_SLASH_COLOR>Slash"
+          "+50% <DT_SLASH_COLOR>Slash"
         ]
       },
       {
         "stats": [
           "+90% Melee Damage",
-          "+30% <DT_SLASH_COLOR>Slash"
+          "+60% <DT_SLASH_COLOR>Slash"
         ]
       }
     ],
@@ -3990,24 +4006,6 @@
         "type": "Ammo Chain",
         "chance": 0.37,
         "rarity": "Rare"
-      },
-      {
-        "location": "Sump Captor",
-        "type": "Caustic Ammo Chain",
-        "chance": 0.43,
-        "rarity": "Uncommon"
-      },
-      {
-        "location": "Sump Cataphract",
-        "type": "Caustic Ammo Chain",
-        "chance": 0.43,
-        "rarity": "Uncommon"
-      },
-      {
-        "location": "Sump Grenadier",
-        "type": "Caustic Ammo Chain",
-        "chance": 0.43,
-        "rarity": "Uncommon"
       },
       {
         "location": "Venus/Orb Vallis (Level 50 - 60 PROFIT-TAKER - PHASE 4), Rotation C",
@@ -7705,7 +7703,7 @@
     "polarity": "universal",
     "rarity": "Common",
     "codexSecret": true,
-    "baseDrain": 9,
+    "baseDrain": 0,
     "fusionLimit": 0,
     "upgradeEntries": [
       {
@@ -7714,7 +7712,7 @@
         "suffixTag": "cak",
         "upgradeValues": [
           {
-            "value": 0.0099999998,
+            "value": 0.02,
             "locTag": "|val|% <DT_PUNCTURE_COLOR>Puncture"
           }
         ]
@@ -7791,7 +7789,7 @@
         "suffixTag": "ton",
         "upgradeValues": [
           {
-            "value": 0.0099999998,
+            "value": 0.02,
             "locTag": "|val|% <DT_IMPACT_COLOR>Impact"
           }
         ]
@@ -7813,7 +7811,7 @@
         "suffixTag": "sus",
         "upgradeValues": [
           {
-            "value": 0.0099999998,
+            "value": 0.02,
             "locTag": "|val|% <DT_SLASH_COLOR>Slash"
           }
         ]
@@ -11058,22 +11056,12 @@
     "levelStats": [
       {
         "stats": [
-          "+15% <DT_SLASH_COLOR>Slash"
+          "+25% <DT_SLASH_COLOR>Slash"
         ]
       },
       {
         "stats": [
-          "+30% <DT_SLASH_COLOR>Slash"
-        ]
-      },
-      {
-        "stats": [
-          "+45% <DT_SLASH_COLOR>Slash"
-        ]
-      },
-      {
-        "stats": [
-          "+60% <DT_SLASH_COLOR>Slash"
+          "+50% <DT_SLASH_COLOR>Slash"
         ]
       },
       {
@@ -11083,7 +11071,17 @@
       },
       {
         "stats": [
-          "+90% <DT_SLASH_COLOR>Slash"
+          "+100% <DT_SLASH_COLOR>Slash"
+        ]
+      },
+      {
+        "stats": [
+          "+125% <DT_SLASH_COLOR>Slash"
+        ]
+      },
+      {
+        "stats": [
+          "+150% <DT_SLASH_COLOR>Slash"
         ]
       }
     ],
@@ -11366,32 +11364,38 @@
     "levelStats": [
       {
         "stats": [
-          "+20% <DT_PUNCTURE_COLOR>Puncture"
+          "+30% <DT_PUNCTURE_COLOR>Puncture",
+          "Increase max stacks of <DT_PUNCTURE_COLOR>Puncture Status by +1"
         ]
       },
       {
         "stats": [
-          "+40% <DT_PUNCTURE_COLOR>Puncture"
+          "+60% <DT_PUNCTURE_COLOR>Puncture",
+          "Increase max stacks of <DT_PUNCTURE_COLOR>Puncture Status by +1"
         ]
       },
       {
         "stats": [
-          "+60% <DT_PUNCTURE_COLOR>Puncture"
+          "+90% <DT_PUNCTURE_COLOR>Puncture",
+          "Increase max stacks of <DT_PUNCTURE_COLOR>Puncture Status by +1"
         ]
       },
       {
         "stats": [
-          "+80% <DT_PUNCTURE_COLOR>Puncture"
+          "+120% <DT_PUNCTURE_COLOR>Puncture",
+          "Increase max stacks of <DT_PUNCTURE_COLOR>Puncture Status by +1"
         ]
       },
       {
         "stats": [
-          "+100% <DT_PUNCTURE_COLOR>Puncture"
+          "+150% <DT_PUNCTURE_COLOR>Puncture",
+          "Increase max stacks of <DT_PUNCTURE_COLOR>Puncture Status by +1"
         ]
       },
       {
         "stats": [
-          "+120% <DT_PUNCTURE_COLOR>Puncture"
+          "+180% <DT_PUNCTURE_COLOR>Puncture",
+          "Increase max stacks of <DT_PUNCTURE_COLOR>Puncture Status by +1"
         ]
       }
     ],
@@ -17709,6 +17713,61 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Powersuits/Choir/ChoirEruptAugmentCard",
+    "name": "Blazing Glory",
+    "polarity": "zenurik",
+    "rarity": "Rare",
+    "codexSecret": false,
+    "baseDrain": 6,
+    "fusionLimit": 3,
+    "compatName": "Jade",
+    "type": "Warframe Mod",
+    "levelStats": [
+      {
+        "stats": [
+          "Glory On High Augment: Glory on High kills add 5% Melee <DT_FIRE_COLOR>Heat Damage for 10s after Glory ends, using Melee ends it immediately. While Blazing Glory is active Melee kills while buffed increase Glory's Fire Rate by 5%."
+        ]
+      },
+      {
+        "stats": [
+          "Glory On High Augment: Glory on High kills add 6% Melee <DT_FIRE_COLOR>Heat Damage for 15s after Glory ends, using Melee ends it immediately. While Blazing Glory is active Melee kills while buffed increase Glory's Fire Rate by 6%."
+        ]
+      },
+      {
+        "stats": [
+          "Glory On High Augment: Glory on High kills add 8% Melee <DT_FIRE_COLOR>Heat Damage for 20s after Glory ends, using Melee ends it immediately. While Blazing Glory is active Melee kills while buffed increase Glory's Fire Rate by 8%."
+        ]
+      },
+      {
+        "stats": [
+          "Glory On High Augment: Glory on High kills add 10% Melee <DT_FIRE_COLOR>Heat Damage for 25s after Glory ends, using Melee ends it immediately. While Blazing Glory is active Melee kills while buffed increase Glory's Fire Rate by 10%."
+        ]
+      }
+    ],
+    "imageName": "ChoirEruptAugmentCard.jpg",
+    "category": "Mods",
+    "isAugment": true,
+    "tradable": true,
+    "wikiAvailable": true,
+    "wikiaThumbnail": "https://wiki.warframe.com/images/BlazingGloryMod.png?4a5db",
+    "wikiaUrl": "https://wiki.warframe.com/w/Blazing_Glory",
+    "transmutable": false,
+    "introduced": {
+      "name": "Update 45",
+      "url": "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
+      "aliases": [
+        "45",
+        "45.0",
+        "Warframe: Tau"
+      ],
+      "parent": "45",
+      "date": "2026-12-09"
+    },
+    "releaseDate": "2026-12-09",
+    "isPrime": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Powersuits/IronFrame/IronFrameStripAugmentCard",
     "name": "Blazing Pillage",
     "polarity": "zenurik",
@@ -19716,32 +19775,38 @@
     "levelStats": [
       {
         "stats": [
-          "+20% <DT_PUNCTURE_COLOR>Puncture"
+          "+30% <DT_PUNCTURE_COLOR>Puncture",
+          "Increase max stacks of <DT_PUNCTURE_COLOR>Puncture Status by +1"
         ]
       },
       {
         "stats": [
-          "+40% <DT_PUNCTURE_COLOR>Puncture"
+          "+60% <DT_PUNCTURE_COLOR>Puncture",
+          "Increase max stacks of <DT_PUNCTURE_COLOR>Puncture Status by +1"
         ]
       },
       {
         "stats": [
-          "+60% <DT_PUNCTURE_COLOR>Puncture"
+          "+90% <DT_PUNCTURE_COLOR>Puncture",
+          "Increase max stacks of <DT_PUNCTURE_COLOR>Puncture Status by +1"
         ]
       },
       {
         "stats": [
-          "+80% <DT_PUNCTURE_COLOR>Puncture"
+          "+120% <DT_PUNCTURE_COLOR>Puncture",
+          "Increase max stacks of <DT_PUNCTURE_COLOR>Puncture Status by +1"
         ]
       },
       {
         "stats": [
-          "+100% <DT_PUNCTURE_COLOR>Puncture"
+          "+150% <DT_PUNCTURE_COLOR>Puncture",
+          "Increase max stacks of <DT_PUNCTURE_COLOR>Puncture Status by +1"
         ]
       },
       {
         "stats": [
-          "+120% <DT_PUNCTURE_COLOR>Puncture"
+          "+180% <DT_PUNCTURE_COLOR>Puncture",
+          "Increase max stacks of <DT_PUNCTURE_COLOR>Puncture Status by +1"
         ]
       }
     ],
@@ -20456,32 +20521,38 @@
     "levelStats": [
       {
         "stats": [
-          "+20% <DT_PUNCTURE_COLOR>Puncture"
+          "+30% <DT_PUNCTURE_COLOR>Puncture",
+          "Increase max stacks of <DT_PUNCTURE_COLOR>Puncture Status by +1"
         ]
       },
       {
         "stats": [
-          "+40% <DT_PUNCTURE_COLOR>Puncture"
+          "+60% <DT_PUNCTURE_COLOR>Puncture",
+          "Increase max stacks of <DT_PUNCTURE_COLOR>Puncture Status by +1"
         ]
       },
       {
         "stats": [
-          "+60% <DT_PUNCTURE_COLOR>Puncture"
+          "+90% <DT_PUNCTURE_COLOR>Puncture",
+          "Increase max stacks of <DT_PUNCTURE_COLOR>Puncture Status by +1"
         ]
       },
       {
         "stats": [
-          "+80% <DT_PUNCTURE_COLOR>Puncture"
+          "+120% <DT_PUNCTURE_COLOR>Puncture",
+          "Increase max stacks of <DT_PUNCTURE_COLOR>Puncture Status by +1"
         ]
       },
       {
         "stats": [
-          "+100% <DT_PUNCTURE_COLOR>Puncture"
+          "+150% <DT_PUNCTURE_COLOR>Puncture",
+          "Increase max stacks of <DT_PUNCTURE_COLOR>Puncture Status by +1"
         ]
       },
       {
         "stats": [
-          "+120% <DT_PUNCTURE_COLOR>Puncture"
+          "+180% <DT_PUNCTURE_COLOR>Puncture",
+          "Increase max stacks of <DT_PUNCTURE_COLOR>Puncture Status by +1"
         ]
       }
     ],
@@ -21875,32 +21946,38 @@
     "levelStats": [
       {
         "stats": [
-          "+20% <DT_SLASH_COLOR>Slash"
+          "+30% <DT_SLASH_COLOR>Slash",
+          "+7.5% Status Duration"
         ]
       },
       {
         "stats": [
-          "+40% <DT_SLASH_COLOR>Slash"
+          "+60% <DT_SLASH_COLOR>Slash",
+          "+15% Status Duration"
         ]
       },
       {
         "stats": [
-          "+60% <DT_SLASH_COLOR>Slash"
+          "+90% <DT_SLASH_COLOR>Slash",
+          "+22.5% Status Duration"
         ]
       },
       {
         "stats": [
-          "+80% <DT_SLASH_COLOR>Slash"
+          "+120% <DT_SLASH_COLOR>Slash",
+          "+30% Status Duration"
         ]
       },
       {
         "stats": [
-          "+100% <DT_SLASH_COLOR>Slash"
+          "+150% <DT_SLASH_COLOR>Slash",
+          "+37.5% Status Duration"
         ]
       },
       {
         "stats": [
-          "+120% <DT_SLASH_COLOR>Slash"
+          "+180% <DT_SLASH_COLOR>Slash",
+          "+45% Status Duration"
         ]
       }
     ],
@@ -22677,37 +22754,37 @@
     "levelStats": [
       {
         "stats": [
-          "+15% <DT_SLASH_COLOR>Slash",
+          "+20% <DT_SLASH_COLOR>Slash",
           "+10% Status Chance"
         ]
       },
       {
         "stats": [
-          "+30% <DT_SLASH_COLOR>Slash",
+          "+40% <DT_SLASH_COLOR>Slash",
           "+20% Status Chance"
         ]
       },
       {
         "stats": [
-          "+45% <DT_SLASH_COLOR>Slash",
+          "+60% <DT_SLASH_COLOR>Slash",
           "+30% Status Chance"
         ]
       },
       {
         "stats": [
-          "+60% <DT_SLASH_COLOR>Slash",
+          "+80% <DT_SLASH_COLOR>Slash",
           "+40% Status Chance"
         ]
       },
       {
         "stats": [
-          "+75% <DT_SLASH_COLOR>Slash",
+          "+100% <DT_SLASH_COLOR>Slash",
           "+50% Status Chance"
         ]
       },
       {
         "stats": [
-          "+90% <DT_SLASH_COLOR>Slash",
+          "+120% <DT_SLASH_COLOR>Slash",
           "+60% Status Chance"
         ]
       }
@@ -22821,37 +22898,37 @@
     "levelStats": [
       {
         "stats": [
-          "+15% <DT_SLASH_COLOR>Slash",
+          "+20% <DT_SLASH_COLOR>Slash",
           "+10% Status Chance"
         ]
       },
       {
         "stats": [
-          "+30% <DT_SLASH_COLOR>Slash",
+          "+40% <DT_SLASH_COLOR>Slash",
           "+20% Status Chance"
         ]
       },
       {
         "stats": [
-          "+45% <DT_SLASH_COLOR>Slash",
+          "+60% <DT_SLASH_COLOR>Slash",
           "+30% Status Chance"
         ]
       },
       {
         "stats": [
-          "+60% <DT_SLASH_COLOR>Slash",
+          "+80% <DT_SLASH_COLOR>Slash",
           "+40% Status Chance"
         ]
       },
       {
         "stats": [
-          "+75% <DT_SLASH_COLOR>Slash",
+          "+100% <DT_SLASH_COLOR>Slash",
           "+50% Status Chance"
         ]
       },
       {
         "stats": [
-          "+90% <DT_SLASH_COLOR>Slash",
+          "+120% <DT_SLASH_COLOR>Slash",
           "+60% Status Chance"
         ]
       }
@@ -23487,6 +23564,545 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Upgrades/Mods/Archwing/Rifle/ArchwingEventCorrosiveAmmoMaxRifleMod",
+    "name": "Caustic Barillet",
+    "polarity": "madurai",
+    "rarity": "Rare",
+    "codexSecret": false,
+    "baseDrain": 4,
+    "fusionLimit": 3,
+    "compatName": "Archgun",
+    "type": "Arch-Gun Mod",
+    "levelStats": [
+      {
+        "stats": [
+          "+15% <DT_CORROSIVE_COLOR>Corrosive",
+          "+10% Ammo Maximum"
+        ]
+      },
+      {
+        "stats": [
+          "+30% <DT_CORROSIVE_COLOR>Corrosive",
+          "+20% Ammo Maximum"
+        ]
+      },
+      {
+        "stats": [
+          "+45% <DT_CORROSIVE_COLOR>Corrosive",
+          "+30% Ammo Maximum"
+        ]
+      },
+      {
+        "stats": [
+          "+60% <DT_CORROSIVE_COLOR>Corrosive",
+          "+40% Ammo Maximum"
+        ]
+      }
+    ],
+    "imageName": "ArchwingEventCorrosiveAmmoMaxRifleMod.jpg",
+    "category": "Mods",
+    "drops": [
+      {
+        "location": "Sump Captor",
+        "type": "Caustic Barillet",
+        "chance": 0.43,
+        "rarity": "Uncommon"
+      },
+      {
+        "location": "Sump Cataphract",
+        "type": "Caustic Barillet",
+        "chance": 0.43,
+        "rarity": "Uncommon"
+      },
+      {
+        "location": "Sump Grenadier",
+        "type": "Caustic Barillet",
+        "chance": 0.43,
+        "rarity": "Uncommon"
+      }
+    ],
+    "tradable": true,
+    "wikiAvailable": true,
+    "wikiaUrl": "https://wiki.warframe.com/w/Caustic_Barillet",
+    "transmutable": false,
+    "introduced": {
+      "name": "Update 45",
+      "url": "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
+      "aliases": [
+        "45",
+        "45.0",
+        "Warframe: Tau"
+      ],
+      "parent": "45",
+      "date": "2026-12-09"
+    },
+    "releaseDate": "2026-12-09",
+    "isPrime": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Mods/Sentinel/Kubrow/DualStat/KubrowCorrosiveEventMeleeMod",
+    "name": "Caustic Bloodlust",
+    "polarity": "madurai",
+    "rarity": "Rare",
+    "codexSecret": false,
+    "baseDrain": 4,
+    "fusionLimit": 3,
+    "compatName": "Claws",
+    "type": "Companion Mod",
+    "levelStats": [
+      {
+        "stats": [
+          "+15% <DT_CORROSIVE_COLOR>Corrosive",
+          "+2.5% Attack Speed"
+        ]
+      },
+      {
+        "stats": [
+          "+30% <DT_CORROSIVE_COLOR>Corrosive",
+          "+5% Attack Speed"
+        ]
+      },
+      {
+        "stats": [
+          "+45% <DT_CORROSIVE_COLOR>Corrosive",
+          "+7.5% Attack Speed"
+        ]
+      },
+      {
+        "stats": [
+          "+60% <DT_CORROSIVE_COLOR>Corrosive",
+          "+10% Attack Speed"
+        ]
+      }
+    ],
+    "imageName": "KubrowCorrosiveEventMeleeMod.jpg",
+    "category": "Mods",
+    "drops": [
+      {
+        "location": "Sump Captor",
+        "type": "Caustic Bloodlust",
+        "chance": 0.43,
+        "rarity": "Uncommon"
+      },
+      {
+        "location": "Sump Cataphract",
+        "type": "Caustic Bloodlust",
+        "chance": 0.43,
+        "rarity": "Uncommon"
+      },
+      {
+        "location": "Sump Grenadier",
+        "type": "Caustic Bloodlust",
+        "chance": 0.43,
+        "rarity": "Uncommon"
+      }
+    ],
+    "tradable": true,
+    "wikiAvailable": true,
+    "wikiaUrl": "https://wiki.warframe.com/w/Caustic_Bloodlust",
+    "transmutable": false,
+    "introduced": {
+      "name": "Update 45",
+      "url": "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
+      "aliases": [
+        "45",
+        "45.0",
+        "Warframe: Tau"
+      ],
+      "parent": "45",
+      "date": "2026-12-09"
+    },
+    "releaseDate": "2026-12-09",
+    "isPrime": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Mods/Pistol/DualStat/CorrosiveCritChancePistolMod",
+    "name": "Caustic Fortuity",
+    "polarity": "madurai",
+    "rarity": "Rare",
+    "codexSecret": false,
+    "baseDrain": 4,
+    "fusionLimit": 3,
+    "compatName": "Pistol",
+    "type": "Secondary Mod",
+    "levelStats": [
+      {
+        "stats": [
+          "+15% <DT_CORROSIVE_COLOR>Corrosive",
+          "+10% Critical Chance"
+        ]
+      },
+      {
+        "stats": [
+          "+30% <DT_CORROSIVE_COLOR>Corrosive",
+          "+20% Critical Chance"
+        ]
+      },
+      {
+        "stats": [
+          "+45% <DT_CORROSIVE_COLOR>Corrosive",
+          "+30% Critical Chance"
+        ]
+      },
+      {
+        "stats": [
+          "+60% <DT_CORROSIVE_COLOR>Corrosive",
+          "+40% Critical Chance"
+        ]
+      }
+    ],
+    "imageName": "CorrosiveCritChancePistolMod.jpg",
+    "category": "Mods",
+    "drops": [
+      {
+        "location": "Sump Captor",
+        "type": "Caustic Fortuity",
+        "chance": 0.43,
+        "rarity": "Uncommon"
+      },
+      {
+        "location": "Sump Cataphract",
+        "type": "Caustic Fortuity",
+        "chance": 0.43,
+        "rarity": "Uncommon"
+      },
+      {
+        "location": "Sump Grenadier",
+        "type": "Caustic Fortuity",
+        "chance": 0.43,
+        "rarity": "Uncommon"
+      }
+    ],
+    "tradable": true,
+    "wikiAvailable": true,
+    "wikiaUrl": "https://wiki.warframe.com/w/Caustic_Fortuity",
+    "transmutable": false,
+    "introduced": {
+      "name": "Update 45",
+      "url": "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
+      "aliases": [
+        "45",
+        "45.0",
+        "Warframe: Tau"
+      ],
+      "parent": "45",
+      "date": "2026-12-09"
+    },
+    "releaseDate": "2026-12-09",
+    "isPrime": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Mods/Rifle/DualStat/CorrosiveFireRateRifleMod",
+    "name": "Caustic Induction",
+    "polarity": "madurai",
+    "rarity": "Rare",
+    "codexSecret": false,
+    "baseDrain": 4,
+    "fusionLimit": 3,
+    "compatName": "Rifle",
+    "type": "Primary Mod",
+    "levelStats": [
+      {
+        "stats": [
+          "+15% <DT_CORROSIVE_COLOR>Corrosive",
+          "+10% Fire Rate"
+        ]
+      },
+      {
+        "stats": [
+          "+30% <DT_CORROSIVE_COLOR>Corrosive",
+          "+20% Fire Rate"
+        ]
+      },
+      {
+        "stats": [
+          "+45% <DT_CORROSIVE_COLOR>Corrosive",
+          "+30% Fire Rate"
+        ]
+      },
+      {
+        "stats": [
+          "+60% <DT_CORROSIVE_COLOR>Corrosive",
+          "+40% Fire Rate"
+        ]
+      }
+    ],
+    "imageName": "CorrosiveFireRateRifleMod.jpg",
+    "category": "Mods",
+    "drops": [
+      {
+        "location": "Sump Captor",
+        "type": "Caustic Induction",
+        "chance": 0.43,
+        "rarity": "Uncommon"
+      },
+      {
+        "location": "Sump Cataphract",
+        "type": "Caustic Induction",
+        "chance": 0.43,
+        "rarity": "Uncommon"
+      },
+      {
+        "location": "Sump Grenadier",
+        "type": "Caustic Induction",
+        "chance": 0.43,
+        "rarity": "Uncommon"
+      }
+    ],
+    "tradable": true,
+    "wikiAvailable": true,
+    "wikiaUrl": "https://wiki.warframe.com/w/Caustic_Induction",
+    "transmutable": false,
+    "introduced": {
+      "name": "Update 45",
+      "url": "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
+      "aliases": [
+        "45",
+        "45.0",
+        "Warframe: Tau"
+      ],
+      "parent": "45",
+      "date": "2026-12-09"
+    },
+    "releaseDate": "2026-12-09",
+    "isPrime": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Mods/Shotgun/DualStat/CorrosiveCritDamageShotgunMod",
+    "name": "Caustic Ruinate",
+    "polarity": "madurai",
+    "rarity": "Rare",
+    "codexSecret": false,
+    "baseDrain": 4,
+    "fusionLimit": 3,
+    "compatName": "Shotgun",
+    "type": "Shotgun Mod",
+    "levelStats": [
+      {
+        "stats": [
+          "+15% <DT_CORROSIVE_COLOR>Corrosive",
+          "+10% Critical Damage"
+        ]
+      },
+      {
+        "stats": [
+          "+30% <DT_CORROSIVE_COLOR>Corrosive",
+          "+20% Critical Damage"
+        ]
+      },
+      {
+        "stats": [
+          "+45% <DT_CORROSIVE_COLOR>Corrosive",
+          "+30% Critical Damage"
+        ]
+      },
+      {
+        "stats": [
+          "+60% <DT_CORROSIVE_COLOR>Corrosive",
+          "+40% Critical Damage"
+        ]
+      }
+    ],
+    "imageName": "CorrosiveCritDamageShotgunMod.jpg",
+    "category": "Mods",
+    "drops": [
+      {
+        "location": "Sump Captor",
+        "type": "Caustic Ruinate",
+        "chance": 0.43,
+        "rarity": "Uncommon"
+      },
+      {
+        "location": "Sump Cataphract",
+        "type": "Caustic Ruinate",
+        "chance": 0.43,
+        "rarity": "Uncommon"
+      },
+      {
+        "location": "Sump Grenadier",
+        "type": "Caustic Ruinate",
+        "chance": 0.43,
+        "rarity": "Uncommon"
+      }
+    ],
+    "tradable": true,
+    "wikiAvailable": true,
+    "wikiaUrl": "https://wiki.warframe.com/w/Caustic_Ruinate",
+    "transmutable": false,
+    "introduced": {
+      "name": "Update 45",
+      "url": "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
+      "aliases": [
+        "45",
+        "45.0",
+        "Warframe: Tau"
+      ],
+      "parent": "45",
+      "date": "2026-12-09"
+    },
+    "releaseDate": "2026-12-09",
+    "isPrime": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Mods/Archwing/Melee/ArchwingEventCorrosiveMeleeDamageMeleeMod",
+    "name": "Caustic Severity",
+    "polarity": "madurai",
+    "rarity": "Rare",
+    "codexSecret": false,
+    "baseDrain": 4,
+    "fusionLimit": 3,
+    "compatName": "Archmelee",
+    "type": "Arch-Melee Mod",
+    "levelStats": [
+      {
+        "stats": [
+          "+15% <DT_CORROSIVE_COLOR>Corrosive",
+          "+10% Melee Damage"
+        ]
+      },
+      {
+        "stats": [
+          "+30% <DT_CORROSIVE_COLOR>Corrosive",
+          "+20% Melee Damage"
+        ]
+      },
+      {
+        "stats": [
+          "+45% <DT_CORROSIVE_COLOR>Corrosive",
+          "+30% Melee Damage"
+        ]
+      },
+      {
+        "stats": [
+          "+60% <DT_CORROSIVE_COLOR>Corrosive",
+          "+40% Melee Damage"
+        ]
+      }
+    ],
+    "imageName": "ArchwingEventCorrosiveMeleeDamageMeleeMod.jpg",
+    "category": "Mods",
+    "drops": [
+      {
+        "location": "Sump Captor",
+        "type": "Caustic Severity",
+        "chance": 0.43,
+        "rarity": "Uncommon"
+      },
+      {
+        "location": "Sump Cataphract",
+        "type": "Caustic Severity",
+        "chance": 0.43,
+        "rarity": "Uncommon"
+      },
+      {
+        "location": "Sump Grenadier",
+        "type": "Caustic Severity",
+        "chance": 0.43,
+        "rarity": "Uncommon"
+      }
+    ],
+    "tradable": true,
+    "wikiAvailable": true,
+    "wikiaUrl": "https://wiki.warframe.com/w/Caustic_Severity",
+    "transmutable": false,
+    "introduced": {
+      "name": "Update 45",
+      "url": "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
+      "aliases": [
+        "45",
+        "45.0",
+        "Warframe: Tau"
+      ],
+      "parent": "45",
+      "date": "2026-12-09"
+    },
+    "releaseDate": "2026-12-09",
+    "isPrime": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Mods/Melee/DualStat/CorrosiveRangeMeleeMod",
+    "name": "Caustic Span",
+    "polarity": "madurai",
+    "rarity": "Rare",
+    "codexSecret": false,
+    "baseDrain": 4,
+    "fusionLimit": 3,
+    "compatName": "Melee",
+    "type": "Melee Mod",
+    "levelStats": [
+      {
+        "stats": [
+          "+15% <DT_CORROSIVE_COLOR>Corrosive",
+          "+0.3 Range"
+        ]
+      },
+      {
+        "stats": [
+          "+30% <DT_CORROSIVE_COLOR>Corrosive",
+          "+0.5 Range"
+        ]
+      },
+      {
+        "stats": [
+          "+45% <DT_CORROSIVE_COLOR>Corrosive",
+          "+0.8 Range"
+        ]
+      },
+      {
+        "stats": [
+          "+60% <DT_CORROSIVE_COLOR>Corrosive",
+          "+1 Range"
+        ]
+      }
+    ],
+    "imageName": "CorrosiveRangeMeleeMod.jpg",
+    "category": "Mods",
+    "drops": [
+      {
+        "location": "Sump Captor",
+        "type": "Caustic Span",
+        "chance": 0.43,
+        "rarity": "Uncommon"
+      },
+      {
+        "location": "Sump Cataphract",
+        "type": "Caustic Span",
+        "chance": 0.43,
+        "rarity": "Uncommon"
+      },
+      {
+        "location": "Sump Grenadier",
+        "type": "Caustic Span",
+        "chance": 0.43,
+        "rarity": "Uncommon"
+      }
+    ],
+    "tradable": true,
+    "wikiAvailable": true,
+    "wikiaUrl": "https://wiki.warframe.com/w/Caustic_Span",
+    "transmutable": false,
+    "introduced": {
+      "name": "Update 45",
+      "url": "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
+      "aliases": [
+        "45",
+        "45.0",
+        "Warframe: Tau"
+      ],
+      "parent": "45",
+      "date": "2026-12-09"
+    },
+    "releaseDate": "2026-12-09",
+    "isPrime": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Upgrades/Focus/Ward/Active/SunderingDissipationUpgrade",
     "name": "Caustic Strike",
     "polarity": "unairu",
@@ -23635,6 +24251,7 @@
     ],
     "tradable": true,
     "wikiAvailable": true,
+    "wikiaThumbnail": "https://wiki.warframe.com/images/CelestialNightfallMod.png?c39bb",
     "wikiaUrl": "https://wiki.warframe.com/w/Celestial_Nightfall",
     "transmutable": false,
     "introduced": {
@@ -23703,6 +24320,7 @@
     ],
     "tradable": true,
     "wikiAvailable": true,
+    "wikiaThumbnail": "https://wiki.warframe.com/images/CelestialStompMod.png?17036",
     "wikiaUrl": "https://wiki.warframe.com/w/Celestial_Stomp",
     "transmutable": false,
     "introduced": {
@@ -23808,6 +24426,7 @@
     ],
     "tradable": true,
     "wikiAvailable": true,
+    "wikiaThumbnail": "https://wiki.warframe.com/images/Champion%27sBlessingMod.png?2126d",
     "wikiaUrl": "https://wiki.warframe.com/w/Champion's_Blessing",
     "transmutable": false,
     "introduced": {
@@ -23874,6 +24493,7 @@
     ],
     "tradable": true,
     "wikiAvailable": true,
+    "wikiaThumbnail": "https://wiki.warframe.com/images/ChaosSphereMod.png?a944d",
     "wikiaUrl": "https://wiki.warframe.com/w/Chaos_Sphere",
     "transmutable": false,
     "introduced": {
@@ -23950,6 +24570,7 @@
     ],
     "tradable": true,
     "wikiAvailable": true,
+    "wikiaThumbnail": "https://wiki.warframe.com/images/ChargedBulletsMod.png?ebe43",
     "wikiaUrl": "https://wiki.warframe.com/w/Charged_Bullets",
     "transmutable": false,
     "introduced": {
@@ -24081,6 +24702,7 @@
     ],
     "tradable": true,
     "wikiAvailable": true,
+    "wikiaThumbnail": "https://wiki.warframe.com/images/ChargedChamberMod.png?bfc4c",
     "wikiaUrl": "https://wiki.warframe.com/w/Charged_Chamber",
     "transmutable": true,
     "introduced": {
@@ -24202,6 +24824,7 @@
     ],
     "tradable": true,
     "wikiAvailable": true,
+    "wikiaThumbnail": "https://wiki.warframe.com/images/ChargedChamberMod.png?bfc4c",
     "wikiaUrl": "https://wiki.warframe.com/w/Charged_Chamber",
     "transmutable": true,
     "introduced": {
@@ -25031,6 +25654,7 @@
     ],
     "tradable": true,
     "wikiAvailable": true,
+    "wikiaThumbnail": "https://wiki.warframe.com/images/ChargedShellMod.png?dfd12",
     "wikiaUrl": "https://wiki.warframe.com/w/Charged_Shell",
     "transmutable": true,
     "introduced": {
@@ -25097,6 +25721,7 @@
     ],
     "tradable": true,
     "wikiAvailable": true,
+    "wikiaThumbnail": "https://wiki.warframe.com/images/CharmMod.png?5d79a",
     "wikiaUrl": "https://wiki.warframe.com/w/Charm",
     "transmutable": false,
     "introduced": {
@@ -28339,32 +28964,38 @@
     "levelStats": [
       {
         "stats": [
-          "+20% <DT_IMPACT_COLOR>Impact"
+          "+30% <DT_IMPACT_COLOR>Impact",
+          "+10% Melee Damage"
         ]
       },
       {
         "stats": [
-          "+40% <DT_IMPACT_COLOR>Impact"
+          "+60% <DT_IMPACT_COLOR>Impact",
+          "+20% Melee Damage"
         ]
       },
       {
         "stats": [
-          "+60% <DT_IMPACT_COLOR>Impact"
+          "+90% <DT_IMPACT_COLOR>Impact",
+          "+30% Melee Damage"
         ]
       },
       {
         "stats": [
-          "+80% <DT_IMPACT_COLOR>Impact"
+          "+120% <DT_IMPACT_COLOR>Impact",
+          "+40% Melee Damage"
         ]
       },
       {
         "stats": [
-          "+100% <DT_IMPACT_COLOR>Impact"
+          "+150% <DT_IMPACT_COLOR>Impact",
+          "+50% Melee Damage"
         ]
       },
       {
         "stats": [
-          "+120% <DT_IMPACT_COLOR>Impact"
+          "+180% <DT_IMPACT_COLOR>Impact",
+          "+60% Melee Damage"
         ]
       }
     ],
@@ -28477,68 +29108,6 @@
       "date": "2019-09-18"
     },
     "releaseDate": "2019-09-18",
-    "isPrime": false,
-    "masterable": false
-  },
-  {
-    "uniqueName": "/Lotus/Upgrades/Mods/Rifle/Event/Nightwave/NightwaveTigrisAugmentMod",
-    "name": "Combat Reload",
-    "polarity": "naramon",
-    "rarity": "Rare",
-    "codexSecret": false,
-    "baseDrain": 4,
-    "fusionLimit": 5,
-    "compatName": "Tigris",
-    "type": "Primary Mod",
-    "levelStats": [
-      {
-        "stats": [
-          "If 5 pellets are headshots, increase reload speed by +20% for 3s."
-        ]
-      },
-      {
-        "stats": [
-          "If 5 pellets are headshots, increase reload speed by +40% for 3s."
-        ]
-      },
-      {
-        "stats": [
-          "If 5 pellets are headshots, increase reload speed by +60% for 3s."
-        ]
-      },
-      {
-        "stats": [
-          "If 5 pellets are headshots, increase reload speed by +80% for 3s."
-        ]
-      },
-      {
-        "stats": [
-          "If 5 pellets are headshots, increase reload speed by +100% for 3s."
-        ]
-      },
-      {
-        "stats": [
-          "If 5 pellets are headshots, increase reload speed by +120% for 3s."
-        ]
-      }
-    ],
-    "imageName": "NightwaveTigrisAugmentMod.jpg",
-    "category": "Mods",
-    "tradable": true,
-    "wikiAvailable": true,
-    "wikiaThumbnail": "https://wiki.warframe.com/images/CombatReloadMod.png?46aa3",
-    "wikiaUrl": "https://wiki.warframe.com/w/Combat_Reload",
-    "transmutable": false,
-    "introduced": {
-      "name": "Update 31.2",
-      "url": "https://wiki.warframe.com/w/Update_31%23Update_31.2",
-      "aliases": [
-        "31.2"
-      ],
-      "parent": "31.0",
-      "date": "2022-03-16"
-    },
-    "releaseDate": "2022-03-16",
     "isPrime": false,
     "masterable": false
   },
@@ -29322,22 +29891,12 @@
     "levelStats": [
       {
         "stats": [
-          "+15% <DT_IMPACT_COLOR>Impact"
+          "+25% <DT_IMPACT_COLOR>Impact"
         ]
       },
       {
         "stats": [
-          "+30% <DT_IMPACT_COLOR>Impact"
-        ]
-      },
-      {
-        "stats": [
-          "+45% <DT_IMPACT_COLOR>Impact"
-        ]
-      },
-      {
-        "stats": [
-          "+60% <DT_IMPACT_COLOR>Impact"
+          "+50% <DT_IMPACT_COLOR>Impact"
         ]
       },
       {
@@ -29347,7 +29906,17 @@
       },
       {
         "stats": [
-          "+90% <DT_IMPACT_COLOR>Impact"
+          "+100% <DT_IMPACT_COLOR>Impact"
+        ]
+      },
+      {
+        "stats": [
+          "+125% <DT_IMPACT_COLOR>Impact"
+        ]
+      },
+      {
+        "stats": [
+          "+150% <DT_IMPACT_COLOR>Impact"
         ]
       }
     ],
@@ -30271,22 +30840,12 @@
     "levelStats": [
       {
         "stats": [
-          "+15% <DT_IMPACT_COLOR>Impact"
+          "+25% <DT_IMPACT_COLOR>Impact"
         ]
       },
       {
         "stats": [
-          "+30% <DT_IMPACT_COLOR>Impact"
-        ]
-      },
-      {
-        "stats": [
-          "+45% <DT_IMPACT_COLOR>Impact"
-        ]
-      },
-      {
-        "stats": [
-          "+60% <DT_IMPACT_COLOR>Impact"
+          "+50% <DT_IMPACT_COLOR>Impact"
         ]
       },
       {
@@ -30296,22 +30855,12 @@
       },
       {
         "stats": [
-          "+90% <DT_IMPACT_COLOR>Impact"
+          "+100% <DT_IMPACT_COLOR>Impact"
         ]
       },
       {
         "stats": [
-          "+105% <DT_IMPACT_COLOR>Impact"
-        ]
-      },
-      {
-        "stats": [
-          "+120% <DT_IMPACT_COLOR>Impact"
-        ]
-      },
-      {
-        "stats": [
-          "+135% <DT_IMPACT_COLOR>Impact"
+          "+125% <DT_IMPACT_COLOR>Impact"
         ]
       },
       {
@@ -30321,7 +30870,27 @@
       },
       {
         "stats": [
-          "+165% <DT_IMPACT_COLOR>Impact"
+          "+175% <DT_IMPACT_COLOR>Impact"
+        ]
+      },
+      {
+        "stats": [
+          "+200% <DT_IMPACT_COLOR>Impact"
+        ]
+      },
+      {
+        "stats": [
+          "+225% <DT_IMPACT_COLOR>Impact"
+        ]
+      },
+      {
+        "stats": [
+          "+250% <DT_IMPACT_COLOR>Impact"
+        ]
+      },
+      {
+        "stats": [
+          "+275% <DT_IMPACT_COLOR>Impact"
         ]
       }
     ],
@@ -30764,22 +31333,12 @@
     "levelStats": [
       {
         "stats": [
-          "+15% <DT_IMPACT_COLOR>Impact"
+          "+25% <DT_IMPACT_COLOR>Impact"
         ]
       },
       {
         "stats": [
-          "+30% <DT_IMPACT_COLOR>Impact"
-        ]
-      },
-      {
-        "stats": [
-          "+45% <DT_IMPACT_COLOR>Impact"
-        ]
-      },
-      {
-        "stats": [
-          "+60% <DT_IMPACT_COLOR>Impact"
+          "+50% <DT_IMPACT_COLOR>Impact"
         ]
       },
       {
@@ -30789,7 +31348,17 @@
       },
       {
         "stats": [
-          "+90% <DT_IMPACT_COLOR>Impact"
+          "+100% <DT_IMPACT_COLOR>Impact"
+        ]
+      },
+      {
+        "stats": [
+          "+125% <DT_IMPACT_COLOR>Impact"
+        ]
+      },
+      {
+        "stats": [
+          "+150% <DT_IMPACT_COLOR>Impact"
         ]
       }
     ],
@@ -35657,6 +36226,84 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Upgrades/Mods/Pistol/WeaponPistolWeakpointDamageMod",
+    "name": "Crack Shot",
+    "polarity": "naramon",
+    "rarity": "Rare",
+    "codexSecret": false,
+    "baseDrain": 6,
+    "fusionLimit": 5,
+    "compatName": "Pistol",
+    "type": "Secondary Mod",
+    "levelStats": [
+      {
+        "stats": [
+          "+30% Weak Point Damage",
+          "+10% <DT_FREEZE_COLOR>Cold"
+        ]
+      },
+      {
+        "stats": [
+          "+60% Weak Point Damage",
+          "+20% <DT_FREEZE_COLOR>Cold"
+        ]
+      },
+      {
+        "stats": [
+          "+90% Weak Point Damage",
+          "+30% <DT_FREEZE_COLOR>Cold"
+        ]
+      },
+      {
+        "stats": [
+          "+120% Weak Point Damage",
+          "+40% <DT_FREEZE_COLOR>Cold"
+        ]
+      },
+      {
+        "stats": [
+          "+150% Weak Point Damage",
+          "+50% <DT_FREEZE_COLOR>Cold"
+        ]
+      },
+      {
+        "stats": [
+          "+180% Weak Point Damage",
+          "+60% <DT_FREEZE_COLOR>Cold"
+        ]
+      }
+    ],
+    "imageName": "WeaponPistolWeakpointDamageMod.jpg",
+    "category": "Mods",
+    "drops": [
+      {
+        "location": "Drowner Raknolyst",
+        "type": "Crack Shot",
+        "chance": 0.02,
+        "rarity": "Legendary"
+      }
+    ],
+    "tradable": true,
+    "wikiAvailable": true,
+    "wikiaThumbnail": "https://wiki.warframe.com/images/CrackShotMod.png?cea74",
+    "wikiaUrl": "https://wiki.warframe.com/w/Crack_Shot",
+    "transmutable": false,
+    "introduced": {
+      "name": "Update 45",
+      "url": "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
+      "aliases": [
+        "45",
+        "45.0",
+        "Warframe: Tau"
+      ],
+      "parent": "45",
+      "date": "2026-12-09"
+    },
+    "releaseDate": "2026-12-09",
+    "isPrime": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Upgrades/Mods/Rifle/WeaponEventRifleImpactDamageMod",
     "name": "Crash Course",
     "polarity": "naramon",
@@ -35669,32 +36316,38 @@
     "levelStats": [
       {
         "stats": [
-          "+20% <DT_IMPACT_COLOR>Impact"
+          "+30% <DT_IMPACT_COLOR>Impact",
+          "+10% Damage"
         ]
       },
       {
         "stats": [
-          "+40% <DT_IMPACT_COLOR>Impact"
+          "+60% <DT_IMPACT_COLOR>Impact",
+          "+20% Damage"
         ]
       },
       {
         "stats": [
-          "+60% <DT_IMPACT_COLOR>Impact"
+          "+90% <DT_IMPACT_COLOR>Impact",
+          "+30% Damage"
         ]
       },
       {
         "stats": [
-          "+80% <DT_IMPACT_COLOR>Impact"
+          "+120% <DT_IMPACT_COLOR>Impact",
+          "+40% Damage"
         ]
       },
       {
         "stats": [
-          "+100% <DT_IMPACT_COLOR>Impact"
+          "+150% <DT_IMPACT_COLOR>Impact",
+          "+50% Damage"
         ]
       },
       {
         "stats": [
-          "+120% <DT_IMPACT_COLOR>Impact"
+          "+180% <DT_IMPACT_COLOR>Impact",
+          "+60% Damage"
         ]
       }
     ],
@@ -39284,6 +39937,68 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Upgrades/Mods/Shotgun/WeaponWeakpointMercyKillShotgunMod",
+    "name": "Death Sender",
+    "polarity": "naramon",
+    "rarity": "Rare",
+    "codexSecret": false,
+    "baseDrain": 6,
+    "fusionLimit": 3,
+    "compatName": "Shotgun",
+    "type": "Shotgun Mod",
+    "levelStats": [
+      {
+        "stats": [
+          "+150% Weakpoint Damage to enemies open to Mercy Kills"
+        ]
+      },
+      {
+        "stats": [
+          "+200% Weakpoint Damage to enemies open to Mercy Kills"
+        ]
+      },
+      {
+        "stats": [
+          "+250% Weakpoint Damage to enemies open to Mercy Kills"
+        ]
+      },
+      {
+        "stats": [
+          "+300% Weakpoint Damage to enemies open to Mercy Kills"
+        ]
+      }
+    ],
+    "imageName": "WeaponWeakpointMercyKillShotgunMod.jpg",
+    "category": "Mods",
+    "drops": [
+      {
+        "location": "Drowner Raknolyst",
+        "type": "Death Sender",
+        "chance": 0.02,
+        "rarity": "Legendary"
+      }
+    ],
+    "tradable": true,
+    "wikiAvailable": true,
+    "wikiaThumbnail": "https://wiki.warframe.com/images/DeathSenderMod.png?cea74",
+    "wikiaUrl": "https://wiki.warframe.com/w/Death_Sender",
+    "transmutable": false,
+    "introduced": {
+      "name": "Update 45",
+      "url": "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
+      "aliases": [
+        "45",
+        "45.0",
+        "Warframe: Tau"
+      ],
+      "parent": "45",
+      "date": "2026-12-09"
+    },
+    "releaseDate": "2026-12-09",
+    "isPrime": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Upgrades/Focus/Defense/Ultimate/DefenseUltimateHealUpgrade",
     "name": "Deathless Currents",
     "polarity": "vazarin",
@@ -41055,6 +41770,65 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Upgrades/Mods/DataSpike/Assassin/ExplodeOnExecutionMod",
+    "name": "Detonation Injector",
+    "polarity": "universal",
+    "rarity": "Common",
+    "codexSecret": false,
+    "baseDrain": 0,
+    "fusionLimit": 0,
+    "compatName": "Parazon",
+    "type": "Parazon Mod",
+    "levelStats": [
+      {
+        "stats": [
+          "Enemies dispatched with Mercy Kills explode in a 9m radius for 45% of their remaining health dealing <DT_EXPLOSION_COLOR>Blast Damage."
+        ]
+      }
+    ],
+    "imageName": "ExplodeOnExecutionMod.jpg",
+    "category": "Mods",
+    "drops": [
+      {
+        "location": "Drowner Alkonost",
+        "type": "Detonation Injector",
+        "chance": 0.66,
+        "rarity": "Uncommon"
+      },
+      {
+        "location": "Drowner Brachiolyst",
+        "type": "Detonation Injector",
+        "chance": 0.66,
+        "rarity": "Uncommon"
+      },
+      {
+        "location": "Drowner Soldato",
+        "type": "Detonation Injector",
+        "chance": 0.66,
+        "rarity": "Uncommon"
+      }
+    ],
+    "tradable": false,
+    "wikiAvailable": true,
+    "wikiaThumbnail": "https://wiki.warframe.com/images/DetonationInjectorMod.png?d54b8",
+    "wikiaUrl": "https://wiki.warframe.com/w/Detonation_Injector",
+    "transmutable": false,
+    "introduced": {
+      "name": "Update 45",
+      "url": "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
+      "aliases": [
+        "45",
+        "45.0",
+        "Warframe: Tau"
+      ],
+      "parent": "45",
+      "date": "2026-12-09"
+    },
+    "releaseDate": "2026-12-09",
+    "isPrime": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Upgrades/Mods/Warframe/AvatarDamageResistanceLaser",
     "name": "Diamond Skin",
     "polarity": "vazarin",
@@ -42758,22 +43532,12 @@
     "levelStats": [
       {
         "stats": [
-          "+15% <DT_IMPACT_COLOR>Impact"
+          "+25% <DT_IMPACT_COLOR>Impact"
         ]
       },
       {
         "stats": [
-          "+30% <DT_IMPACT_COLOR>Impact"
-        ]
-      },
-      {
-        "stats": [
-          "+45% <DT_IMPACT_COLOR>Impact"
-        ]
-      },
-      {
-        "stats": [
-          "+60% <DT_IMPACT_COLOR>Impact"
+          "+50% <DT_IMPACT_COLOR>Impact"
         ]
       },
       {
@@ -42783,22 +43547,12 @@
       },
       {
         "stats": [
-          "+90% <DT_IMPACT_COLOR>Impact"
+          "+100% <DT_IMPACT_COLOR>Impact"
         ]
       },
       {
         "stats": [
-          "+105% <DT_IMPACT_COLOR>Impact"
-        ]
-      },
-      {
-        "stats": [
-          "+120% <DT_IMPACT_COLOR>Impact"
-        ]
-      },
-      {
-        "stats": [
-          "+135% <DT_IMPACT_COLOR>Impact"
+          "+125% <DT_IMPACT_COLOR>Impact"
         ]
       },
       {
@@ -42808,7 +43562,27 @@
       },
       {
         "stats": [
-          "+165% <DT_IMPACT_COLOR>Impact"
+          "+175% <DT_IMPACT_COLOR>Impact"
+        ]
+      },
+      {
+        "stats": [
+          "+200% <DT_IMPACT_COLOR>Impact"
+        ]
+      },
+      {
+        "stats": [
+          "+225% <DT_IMPACT_COLOR>Impact"
+        ]
+      },
+      {
+        "stats": [
+          "+250% <DT_IMPACT_COLOR>Impact"
+        ]
+      },
+      {
+        "stats": [
+          "+275% <DT_IMPACT_COLOR>Impact"
         ]
       }
     ],
@@ -42975,22 +43749,12 @@
     "levelStats": [
       {
         "stats": [
-          "+15% <DT_IMPACT_COLOR>Impact"
+          "+25% <DT_IMPACT_COLOR>Impact"
         ]
       },
       {
         "stats": [
-          "+30% <DT_IMPACT_COLOR>Impact"
-        ]
-      },
-      {
-        "stats": [
-          "+45% <DT_IMPACT_COLOR>Impact"
-        ]
-      },
-      {
-        "stats": [
-          "+60% <DT_IMPACT_COLOR>Impact"
+          "+50% <DT_IMPACT_COLOR>Impact"
         ]
       },
       {
@@ -43000,7 +43764,17 @@
       },
       {
         "stats": [
-          "+90% <DT_IMPACT_COLOR>Impact"
+          "+100% <DT_IMPACT_COLOR>Impact"
+        ]
+      },
+      {
+        "stats": [
+          "+125% <DT_IMPACT_COLOR>Impact"
+        ]
+      },
+      {
+        "stats": [
+          "+150% <DT_IMPACT_COLOR>Impact"
         ]
       }
     ],
@@ -45285,6 +46059,91 @@
       "date": "2016-04-29"
     },
     "releaseDate": "2016-04-29",
+    "isPrime": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Mods/Aura/PlayerStatusChanceAuraMod",
+    "name": "Elemental Focus",
+    "polarity": "madurai",
+    "rarity": "Uncommon",
+    "codexSecret": false,
+    "baseDrain": -2,
+    "fusionLimit": 5,
+    "compatName": "AURA",
+    "type": "Warframe Mod",
+    "levelStats": [
+      {
+        "stats": [
+          "Squad Receives +2% Status Chance"
+        ]
+      },
+      {
+        "stats": [
+          "Squad Receives +4% Status Chance"
+        ]
+      },
+      {
+        "stats": [
+          "Squad Receives +6% Status Chance"
+        ]
+      },
+      {
+        "stats": [
+          "Squad Receives +8% Status Chance"
+        ]
+      },
+      {
+        "stats": [
+          "Squad Receives +10% Status Chance"
+        ]
+      },
+      {
+        "stats": [
+          "Squad Receives +12% Status Chance"
+        ]
+      }
+    ],
+    "imageName": "PlayerStatusChanceAuraMod.jpg",
+    "category": "Mods",
+    "isAugment": true,
+    "drops": [
+      {
+        "location": "Drowner Alkonost",
+        "type": "Elemental Focus",
+        "chance": 0.16,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Drowner Brachiolyst",
+        "type": "Elemental Focus",
+        "chance": 0.16,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Drowner Soldato",
+        "type": "Elemental Focus",
+        "chance": 0.16,
+        "rarity": "Rare"
+      }
+    ],
+    "tradable": true,
+    "wikiAvailable": true,
+    "wikiaThumbnail": "https://wiki.warframe.com/images/ElementalFocusMod.png?d54b8",
+    "wikiaUrl": "https://wiki.warframe.com/w/Elemental_Focus",
+    "transmutable": false,
+    "introduced": {
+      "name": "Update 45",
+      "url": "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
+      "aliases": [
+        "45",
+        "45.0",
+        "Warframe: Tau"
+      ],
+      "parent": "45",
+      "date": "2026-12-09"
+    },
+    "releaseDate": "2026-12-09",
     "isPrime": false,
     "masterable": false
   },
@@ -49947,6 +50806,65 @@
     "isExilus": true
   },
   {
+    "uniqueName": "/Lotus/Upgrades/Mods/DataSpike/Assassin/ElementalAmmoOnEximusExecutionMod",
+    "name": "Essence Siphon",
+    "polarity": "universal",
+    "rarity": "Common",
+    "codexSecret": false,
+    "baseDrain": 0,
+    "fusionLimit": 0,
+    "compatName": "Parazon",
+    "type": "Parazon Mod",
+    "levelStats": [
+      {
+        "stats": [
+          "Eximus Mercy Kills refill Primary and Secondary magazines with randomly selected Elemental Ammo for 10s."
+        ]
+      }
+    ],
+    "imageName": "ElementalAmmoOnEximusExecutionMod.jpg",
+    "category": "Mods",
+    "drops": [
+      {
+        "location": "Drowner Alkonost",
+        "type": "Essence Siphon",
+        "chance": 0.66,
+        "rarity": "Uncommon"
+      },
+      {
+        "location": "Drowner Brachiolyst",
+        "type": "Essence Siphon",
+        "chance": 0.66,
+        "rarity": "Uncommon"
+      },
+      {
+        "location": "Drowner Soldato",
+        "type": "Essence Siphon",
+        "chance": 0.66,
+        "rarity": "Uncommon"
+      }
+    ],
+    "tradable": false,
+    "wikiAvailable": true,
+    "wikiaThumbnail": "https://wiki.warframe.com/images/EssenceSiphonMod.png?cea74",
+    "wikiaUrl": "https://wiki.warframe.com/w/Essence_Siphon",
+    "transmutable": false,
+    "introduced": {
+      "name": "Update 45",
+      "url": "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
+      "aliases": [
+        "45",
+        "45.0",
+        "Warframe: Tau"
+      ],
+      "parent": "45",
+      "date": "2026-12-09"
+    },
+    "releaseDate": "2026-12-09",
+    "isPrime": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Upgrades/Mods/Antiques/DashDistanceSchools",
     "name": "Esti Vel-Ikha",
     "polarity": "universal",
@@ -50247,6 +51165,97 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Upgrades/Mods/Warframe/AvatarParkourArmorRegenMod",
+    "name": "Evasive Recovery",
+    "polarity": "vazarin",
+    "rarity": "Uncommon",
+    "codexSecret": false,
+    "baseDrain": 2,
+    "fusionLimit": 5,
+    "compatName": "WARFRAME",
+    "type": "Warframe Mod",
+    "levelStats": [
+      {
+        "stats": [
+          "+75 Armor and +5 Health Regen for 5s after parkour move"
+        ]
+      },
+      {
+        "stats": [
+          "+150 Armor and +10 Health Regen for 5s after parkour move"
+        ]
+      },
+      {
+        "stats": [
+          "+225 Armor and +15 Health Regen for 5s after parkour move"
+        ]
+      },
+      {
+        "stats": [
+          "+300 Armor and +20 Health Regen for 5s after parkour move"
+        ]
+      },
+      {
+        "stats": [
+          "+375 Armor and +25 Health Regen for 5s after parkour move"
+        ]
+      },
+      {
+        "stats": [
+          "+450 Armor and +30 Health Regen for 5s after parkour move"
+        ]
+      }
+    ],
+    "imageName": "AvatarParkourArmorRegenMod.jpg",
+    "category": "Mods",
+    "isAugment": true,
+    "drops": [
+      {
+        "location": "Drowner Alkonost",
+        "type": "Evasive Recovery",
+        "chance": 0.16,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Drowner Brachiolyst",
+        "type": "Evasive Recovery",
+        "chance": 0.16,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Drowner Soldato",
+        "type": "Evasive Recovery",
+        "chance": 0.16,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Kuva Bailiff",
+        "type": "Evasive Recovery",
+        "chance": 0.92,
+        "rarity": "Uncommon"
+      }
+    ],
+    "tradable": true,
+    "wikiAvailable": true,
+    "wikiaThumbnail": "https://wiki.warframe.com/images/EvasiveRecoveryMod.png?4a5db",
+    "wikiaUrl": "https://wiki.warframe.com/w/Evasive_Recovery",
+    "transmutable": false,
+    "introduced": {
+      "name": "Update 45",
+      "url": "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
+      "aliases": [
+        "45",
+        "45.0",
+        "Warframe: Tau"
+      ],
+      "parent": "45",
+      "date": "2026-12-09"
+    },
+    "releaseDate": "2026-12-09",
+    "isPrime": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Powersuits/Dragon/DragonLuckAugmentCard",
     "name": "Everlasting Ward",
     "polarity": "zenurik",
@@ -50423,68 +51432,6 @@
     "imageName": "FocusIcon57.jpg",
     "category": "Mods",
     "tradable": false,
-    "isPrime": false,
-    "masterable": false
-  },
-  {
-    "uniqueName": "/Lotus/Upgrades/Mods/Rifle/Event/Nightwave/NightwaveZylokAugmentMod",
-    "name": "Eximus Advantage",
-    "polarity": "madurai",
-    "rarity": "Rare",
-    "codexSecret": false,
-    "baseDrain": 2,
-    "fusionLimit": 5,
-    "compatName": "Zylok",
-    "type": "Primary Mod",
-    "levelStats": [
-      {
-        "stats": [
-          "Headshots on Eximus enemies increase Secondary Damage by +100% for 10 secs."
-        ]
-      },
-      {
-        "stats": [
-          "Headshots on Eximus enemies increase Secondary Damage by +200% for 10 secs."
-        ]
-      },
-      {
-        "stats": [
-          "Headshots on Eximus enemies increase Secondary Damage by +300% for 10 secs."
-        ]
-      },
-      {
-        "stats": [
-          "Headshots on Eximus enemies increase Secondary Damage by +400% for 10 secs."
-        ]
-      },
-      {
-        "stats": [
-          "Headshots on Eximus enemies increase Secondary Damage by +500% for 10 secs."
-        ]
-      },
-      {
-        "stats": [
-          "Headshots on Eximus enemies increase Secondary Damage by +600% for 10 secs."
-        ]
-      }
-    ],
-    "imageName": "NightwaveZylokAugmentMod.jpg",
-    "category": "Mods",
-    "tradable": true,
-    "wikiAvailable": true,
-    "wikiaThumbnail": "https://wiki.warframe.com/images/EximusAdvantageMod.png?2870e",
-    "wikiaUrl": "https://wiki.warframe.com/w/Eximus_Advantage",
-    "transmutable": false,
-    "introduced": {
-      "name": "Update 32.2",
-      "url": "https://wiki.warframe.com/w/Update_32%23Update_32.2",
-      "aliases": [
-        "32.2"
-      ],
-      "parent": "32.0",
-      "date": "2022-11-30"
-    },
-    "releaseDate": "2022-11-30",
     "isPrime": false,
     "masterable": false
   },
@@ -51568,6 +52515,74 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Upgrades/Mods/Rifle/WeaponWeakpointMercyKillRifleMod",
+    "name": "Exploitation",
+    "polarity": "naramon",
+    "rarity": "Rare",
+    "codexSecret": false,
+    "baseDrain": 6,
+    "fusionLimit": 3,
+    "compatName": "Rifle",
+    "type": "Primary Mod",
+    "levelStats": [
+      {
+        "stats": [
+          "+150% Weakpoint Damage to enemies open to Mercy Kills"
+        ]
+      },
+      {
+        "stats": [
+          "+200% Weakpoint Damage to enemies open to Mercy Kills"
+        ]
+      },
+      {
+        "stats": [
+          "+250% Weakpoint Damage to enemies open to Mercy Kills"
+        ]
+      },
+      {
+        "stats": [
+          "+300% Weakpoint Damage to enemies open to Mercy Kills"
+        ]
+      }
+    ],
+    "imageName": "WeaponWeakpointMercyKillRifleMod.jpg",
+    "category": "Mods",
+    "drops": [
+      {
+        "location": "Alliance Clotholyst",
+        "type": "Exploitation",
+        "chance": 0.02,
+        "rarity": "Legendary"
+      },
+      {
+        "location": "Drowner Clotholyst",
+        "type": "Exploitation",
+        "chance": 0.02,
+        "rarity": "Legendary"
+      }
+    ],
+    "tradable": true,
+    "wikiAvailable": true,
+    "wikiaThumbnail": "https://wiki.warframe.com/images/ExploitationMod.png?cea74",
+    "wikiaUrl": "https://wiki.warframe.com/w/Exploitation",
+    "transmutable": false,
+    "introduced": {
+      "name": "Update 45",
+      "url": "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
+      "aliases": [
+        "45",
+        "45.0",
+        "Warframe: Tau"
+      ],
+      "parent": "45",
+      "date": "2026-12-09"
+    },
+    "releaseDate": "2026-12-09",
+    "isPrime": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Upgrades/Mods/PvPMods/Melee/ExplodeOnMeleeDeath",
     "name": "Explosive Demise",
     "polarity": "madurai",
@@ -52060,32 +53075,38 @@
     "levelStats": [
       {
         "stats": [
-          "+20% <DT_SLASH_COLOR>Slash"
+          "+30% <DT_SLASH_COLOR>Slash",
+          "+7.5% Status Duration"
         ]
       },
       {
         "stats": [
-          "+40% <DT_SLASH_COLOR>Slash"
+          "+60% <DT_SLASH_COLOR>Slash",
+          "+15% Status Duration"
         ]
       },
       {
         "stats": [
-          "+60% <DT_SLASH_COLOR>Slash"
+          "+90% <DT_SLASH_COLOR>Slash",
+          "+22.5% Status Duration"
         ]
       },
       {
         "stats": [
-          "+80% <DT_SLASH_COLOR>Slash"
+          "+120% <DT_SLASH_COLOR>Slash",
+          "+30% Status Duration"
         ]
       },
       {
         "stats": [
-          "+100% <DT_SLASH_COLOR>Slash"
+          "+150% <DT_SLASH_COLOR>Slash",
+          "+37.5% Status Duration"
         ]
       },
       {
         "stats": [
-          "+120% <DT_SLASH_COLOR>Slash"
+          "+180% <DT_SLASH_COLOR>Slash",
+          "+45% Status Duration"
         ]
       }
     ],
@@ -55914,6 +56935,74 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Upgrades/Mods/Pistol/WeaponWeakpointMercyKillPistolMod",
+    "name": "Final Mercy",
+    "polarity": "naramon",
+    "rarity": "Rare",
+    "codexSecret": false,
+    "baseDrain": 6,
+    "fusionLimit": 3,
+    "compatName": "Pistol",
+    "type": "Secondary Mod",
+    "levelStats": [
+      {
+        "stats": [
+          "+150% Weakpoint Damage to enemies open to Mercy Kills"
+        ]
+      },
+      {
+        "stats": [
+          "+200% Weakpoint Damage to enemies open to Mercy Kills"
+        ]
+      },
+      {
+        "stats": [
+          "+250% Weakpoint Damage to enemies open to Mercy Kills"
+        ]
+      },
+      {
+        "stats": [
+          "+300% Weakpoint Damage to enemies open to Mercy Kills"
+        ]
+      }
+    ],
+    "imageName": "WeaponWeakpointMercyKillPistolMod.jpg",
+    "category": "Mods",
+    "drops": [
+      {
+        "location": "Alliance Clotholyst",
+        "type": "Final Mercy",
+        "chance": 0.02,
+        "rarity": "Legendary"
+      },
+      {
+        "location": "Drowner Clotholyst",
+        "type": "Final Mercy",
+        "chance": 0.02,
+        "rarity": "Legendary"
+      }
+    ],
+    "tradable": true,
+    "wikiAvailable": true,
+    "wikiaThumbnail": "https://wiki.warframe.com/images/FinalMercyMod.png?cea74",
+    "wikiaUrl": "https://wiki.warframe.com/w/Final_Mercy",
+    "transmutable": false,
+    "introduced": {
+      "name": "Update 45",
+      "url": "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
+      "aliases": [
+        "45",
+        "45.0",
+        "Warframe: Tau"
+      ],
+      "parent": "45",
+      "date": "2026-12-09"
+    },
+    "releaseDate": "2026-12-09",
+    "isPrime": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Upgrades/Mods/PvPMods/Rifle/HindDamageonFifthHit",
     "name": "Final Tap",
     "polarity": "madurai",
@@ -58010,22 +59099,12 @@
     "levelStats": [
       {
         "stats": [
-          "+15% <DT_PUNCTURE_COLOR>Puncture"
+          "+25% <DT_PUNCTURE_COLOR>Puncture"
         ]
       },
       {
         "stats": [
-          "+30% <DT_PUNCTURE_COLOR>Puncture"
-        ]
-      },
-      {
-        "stats": [
-          "+45% <DT_PUNCTURE_COLOR>Puncture"
-        ]
-      },
-      {
-        "stats": [
-          "+60% <DT_PUNCTURE_COLOR>Puncture"
+          "+50% <DT_PUNCTURE_COLOR>Puncture"
         ]
       },
       {
@@ -58035,22 +59114,12 @@
       },
       {
         "stats": [
-          "+90% <DT_PUNCTURE_COLOR>Puncture"
+          "+100% <DT_PUNCTURE_COLOR>Puncture"
         ]
       },
       {
         "stats": [
-          "+105% <DT_PUNCTURE_COLOR>Puncture"
-        ]
-      },
-      {
-        "stats": [
-          "+120% <DT_PUNCTURE_COLOR>Puncture"
-        ]
-      },
-      {
-        "stats": [
-          "+135% <DT_PUNCTURE_COLOR>Puncture"
+          "+125% <DT_PUNCTURE_COLOR>Puncture"
         ]
       },
       {
@@ -58060,7 +59129,27 @@
       },
       {
         "stats": [
-          "+165% <DT_PUNCTURE_COLOR>Puncture"
+          "+175% <DT_PUNCTURE_COLOR>Puncture"
+        ]
+      },
+      {
+        "stats": [
+          "+200% <DT_PUNCTURE_COLOR>Puncture"
+        ]
+      },
+      {
+        "stats": [
+          "+225% <DT_PUNCTURE_COLOR>Puncture"
+        ]
+      },
+      {
+        "stats": [
+          "+250% <DT_PUNCTURE_COLOR>Puncture"
+        ]
+      },
+      {
+        "stats": [
+          "+275% <DT_PUNCTURE_COLOR>Puncture"
         ]
       }
     ],
@@ -58154,22 +59243,12 @@
     "levelStats": [
       {
         "stats": [
-          "+15% <DT_PUNCTURE_COLOR>Puncture"
+          "+25% <DT_PUNCTURE_COLOR>Puncture"
         ]
       },
       {
         "stats": [
-          "+30% <DT_PUNCTURE_COLOR>Puncture"
-        ]
-      },
-      {
-        "stats": [
-          "+45% <DT_PUNCTURE_COLOR>Puncture"
-        ]
-      },
-      {
-        "stats": [
-          "+60% <DT_PUNCTURE_COLOR>Puncture"
+          "+50% <DT_PUNCTURE_COLOR>Puncture"
         ]
       },
       {
@@ -58179,7 +59258,17 @@
       },
       {
         "stats": [
-          "+90% <DT_PUNCTURE_COLOR>Puncture"
+          "+100% <DT_PUNCTURE_COLOR>Puncture"
+        ]
+      },
+      {
+        "stats": [
+          "+125% <DT_PUNCTURE_COLOR>Puncture"
+        ]
+      },
+      {
+        "stats": [
+          "+150% <DT_PUNCTURE_COLOR>Puncture"
         ]
       }
     ],
@@ -60224,6 +61313,90 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Upgrades/Mods/Rifle/WeaponRifleWeakpointDamageMod",
+    "name": "Focus Fire",
+    "polarity": "naramon",
+    "rarity": "Rare",
+    "codexSecret": false,
+    "baseDrain": 6,
+    "fusionLimit": 5,
+    "compatName": "Rifle",
+    "type": "Primary Mod",
+    "levelStats": [
+      {
+        "stats": [
+          "+30% Weak Point Damage",
+          "+10% <DT_ELECTRICITY_COLOR>Electricity"
+        ]
+      },
+      {
+        "stats": [
+          "+60% Weak Point Damage",
+          "+20% <DT_ELECTRICITY_COLOR>Electricity"
+        ]
+      },
+      {
+        "stats": [
+          "+90% Weak Point Damage",
+          "+30% <DT_ELECTRICITY_COLOR>Electricity"
+        ]
+      },
+      {
+        "stats": [
+          "+120% Weak Point Damage",
+          "+40% <DT_ELECTRICITY_COLOR>Electricity"
+        ]
+      },
+      {
+        "stats": [
+          "+150% Weak Point Damage",
+          "+50% <DT_ELECTRICITY_COLOR>Electricity"
+        ]
+      },
+      {
+        "stats": [
+          "+180% Weak Point Damage",
+          "+60% <DT_ELECTRICITY_COLOR>Electricity"
+        ]
+      }
+    ],
+    "imageName": "WeaponRifleWeakpointDamageMod.jpg",
+    "category": "Mods",
+    "drops": [
+      {
+        "location": "Alliance Clotholyst",
+        "type": "Focus Fire",
+        "chance": 0.02,
+        "rarity": "Legendary"
+      },
+      {
+        "location": "Drowner Clotholyst",
+        "type": "Focus Fire",
+        "chance": 0.02,
+        "rarity": "Legendary"
+      }
+    ],
+    "tradable": true,
+    "wikiAvailable": true,
+    "wikiaThumbnail": "https://wiki.warframe.com/images/FocusFireMod.png?cea74",
+    "wikiaUrl": "https://wiki.warframe.com/w/Focus_Fire",
+    "transmutable": false,
+    "introduced": {
+      "name": "Update 45",
+      "url": "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
+      "aliases": [
+        "45",
+        "45.0",
+        "Warframe: Tau"
+      ],
+      "parent": "45",
+      "date": "2026-12-09"
+    },
+    "releaseDate": "2026-12-09",
+    "isPrime": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Upgrades/Mods/Melee/DualStat/RadiationEfficiencyMeleeMod",
     "name": "Focus Radon",
     "polarity": "madurai",
@@ -62041,32 +63214,38 @@
     "levelStats": [
       {
         "stats": [
-          "+20% <DT_IMPACT_COLOR>Impact"
+          "+30% <DT_IMPACT_COLOR>Impact",
+          "+10% Damage"
         ]
       },
       {
         "stats": [
-          "+40% <DT_IMPACT_COLOR>Impact"
+          "+60% <DT_IMPACT_COLOR>Impact",
+          "+20% Damage"
         ]
       },
       {
         "stats": [
-          "+60% <DT_IMPACT_COLOR>Impact"
+          "+90% <DT_IMPACT_COLOR>Impact",
+          "+30% Damage"
         ]
       },
       {
         "stats": [
-          "+80% <DT_IMPACT_COLOR>Impact"
+          "+120% <DT_IMPACT_COLOR>Impact",
+          "+40% Damage"
         ]
       },
       {
         "stats": [
-          "+100% <DT_IMPACT_COLOR>Impact"
+          "+150% <DT_IMPACT_COLOR>Impact",
+          "+50% Damage"
         ]
       },
       {
         "stats": [
-          "+120% <DT_IMPACT_COLOR>Impact"
+          "+180% <DT_IMPACT_COLOR>Impact",
+          "+60% Damage"
         ]
       }
     ],
@@ -62422,24 +63601,6 @@
         "type": "Furor",
         "chance": 0.37,
         "rarity": "Rare"
-      },
-      {
-        "location": "Sump Captor",
-        "type": "Caustic Furor",
-        "chance": 0.43,
-        "rarity": "Uncommon"
-      },
-      {
-        "location": "Sump Cataphract",
-        "type": "Caustic Furor",
-        "chance": 0.43,
-        "rarity": "Uncommon"
-      },
-      {
-        "location": "Sump Grenadier",
-        "type": "Caustic Furor",
-        "chance": 0.43,
-        "rarity": "Uncommon"
       },
       {
         "location": "Uranus/Caelus (Interception), Rotation B",
@@ -75436,22 +76597,22 @@
     "levelStats": [
       {
         "stats": [
-          "+15% <DT_IMPACT_COLOR>Impact"
+          "+25% <DT_IMPACT_COLOR>Impact"
         ]
       },
       {
         "stats": [
-          "+30% <DT_IMPACT_COLOR>Impact"
+          "+50% <DT_IMPACT_COLOR>Impact"
         ]
       },
       {
         "stats": [
-          "+45% <DT_IMPACT_COLOR>Impact"
+          "+75% <DT_IMPACT_COLOR>Impact"
         ]
       },
       {
         "stats": [
-          "+60% <DT_IMPACT_COLOR>Impact"
+          "+100% <DT_IMPACT_COLOR>Impact"
         ]
       }
     ],
@@ -75654,22 +76815,12 @@
     "levelStats": [
       {
         "stats": [
-          "+15% <DT_IMPACT_COLOR>Impact"
+          "+25% <DT_IMPACT_COLOR>Impact"
         ]
       },
       {
         "stats": [
-          "+30% <DT_IMPACT_COLOR>Impact"
-        ]
-      },
-      {
-        "stats": [
-          "+45% <DT_IMPACT_COLOR>Impact"
-        ]
-      },
-      {
-        "stats": [
-          "+60% <DT_IMPACT_COLOR>Impact"
+          "+50% <DT_IMPACT_COLOR>Impact"
         ]
       },
       {
@@ -75679,7 +76830,17 @@
       },
       {
         "stats": [
-          "+90% <DT_IMPACT_COLOR>Impact"
+          "+100% <DT_IMPACT_COLOR>Impact"
+        ]
+      },
+      {
+        "stats": [
+          "+125% <DT_IMPACT_COLOR>Impact"
+        ]
+      },
+      {
+        "stats": [
+          "+150% <DT_IMPACT_COLOR>Impact"
         ]
       }
     ],
@@ -88571,22 +89732,22 @@
     "levelStats": [
       {
         "stats": [
-          "Infernalis Augment: Release Fireballs for 1000<DT_FIRE_COLOR>Heat Damage with larger volleys when grabbing Vythelas' Runes during flight. Hits from Fireballs slowly charge Brimstone."
+          "Infernalis Augment: Release Fireballs for 1000 <DT_FIRE_COLOR>Heat Damage with larger volleys when grabbing Vythelas' Runes during flight. Hits from Fireballs slowly charge Brimstone."
         ]
       },
       {
         "stats": [
-          "Infernalis Augment: Release Fireballs for 1250<DT_FIRE_COLOR>Heat Damage with larger volleys when grabbing Vythelas' Runes during flight. Hits from Fireballs slowly charge Brimstone."
+          "Infernalis Augment: Release Fireballs for 1250 <DT_FIRE_COLOR>Heat Damage with larger volleys when grabbing Vythelas' Runes during flight. Hits from Fireballs slowly charge Brimstone."
         ]
       },
       {
         "stats": [
-          "Infernalis Augment: Release Fireballs for 1350<DT_FIRE_COLOR>Heat Damage with larger volleys when grabbing Vythelas' Runes during flight. Hits from Fireballs slowly charge Brimstone."
+          "Infernalis Augment: Release Fireballs for 1350 <DT_FIRE_COLOR>Heat Damage with larger volleys when grabbing Vythelas' Runes during flight. Hits from Fireballs slowly charge Brimstone."
         ]
       },
       {
         "stats": [
-          "Infernalis Augment: Release Fireballs for 1500<DT_FIRE_COLOR>Heat Damage with larger volleys when grabbing Vythelas' Runes during flight. Hits from Fireballs slowly charge Brimstone."
+          "Infernalis Augment: Release Fireballs for 1500 <DT_FIRE_COLOR>Heat Damage with larger volleys when grabbing Vythelas' Runes during flight. Hits from Fireballs slowly charge Brimstone."
         ]
       }
     ],
@@ -91899,22 +93060,22 @@
     "levelStats": [
       {
         "stats": [
-          "+15% <DT_SLASH_COLOR>Slash"
+          "+25% <DT_SLASH_COLOR>Slash"
         ]
       },
       {
         "stats": [
-          "+30% <DT_SLASH_COLOR>Slash"
+          "+50% <DT_SLASH_COLOR>Slash"
         ]
       },
       {
         "stats": [
-          "+45% <DT_SLASH_COLOR>Slash"
+          "+75% <DT_SLASH_COLOR>Slash"
         ]
       },
       {
         "stats": [
-          "+60% <DT_SLASH_COLOR>Slash"
+          "+100% <DT_SLASH_COLOR>Slash"
         ]
       }
     ],
@@ -92417,22 +93578,12 @@
     "levelStats": [
       {
         "stats": [
-          "+15% <DT_SLASH_COLOR>Slash"
+          "+25% <DT_SLASH_COLOR>Slash"
         ]
       },
       {
         "stats": [
-          "+30% <DT_SLASH_COLOR>Slash"
-        ]
-      },
-      {
-        "stats": [
-          "+45% <DT_SLASH_COLOR>Slash"
-        ]
-      },
-      {
-        "stats": [
-          "+60% <DT_SLASH_COLOR>Slash"
+          "+50% <DT_SLASH_COLOR>Slash"
         ]
       },
       {
@@ -92442,22 +93593,12 @@
       },
       {
         "stats": [
-          "+90% <DT_SLASH_COLOR>Slash"
+          "+100% <DT_SLASH_COLOR>Slash"
         ]
       },
       {
         "stats": [
-          "+105% <DT_SLASH_COLOR>Slash"
-        ]
-      },
-      {
-        "stats": [
-          "+120% <DT_SLASH_COLOR>Slash"
-        ]
-      },
-      {
-        "stats": [
-          "+135% <DT_SLASH_COLOR>Slash"
+          "+125% <DT_SLASH_COLOR>Slash"
         ]
       },
       {
@@ -92467,7 +93608,27 @@
       },
       {
         "stats": [
-          "+165% <DT_SLASH_COLOR>Slash"
+          "+175% <DT_SLASH_COLOR>Slash"
+        ]
+      },
+      {
+        "stats": [
+          "+200% <DT_SLASH_COLOR>Slash"
+        ]
+      },
+      {
+        "stats": [
+          "+225% <DT_SLASH_COLOR>Slash"
+        ]
+      },
+      {
+        "stats": [
+          "+250% <DT_SLASH_COLOR>Slash"
+        ]
+      },
+      {
+        "stats": [
+          "+275% <DT_SLASH_COLOR>Slash"
         ]
       }
     ],
@@ -92970,22 +94131,12 @@
     "levelStats": [
       {
         "stats": [
-          "+15% <DT_SLASH_COLOR>Slash"
+          "+25% <DT_SLASH_COLOR>Slash"
         ]
       },
       {
         "stats": [
-          "+30% <DT_SLASH_COLOR>Slash"
-        ]
-      },
-      {
-        "stats": [
-          "+45% <DT_SLASH_COLOR>Slash"
-        ]
-      },
-      {
-        "stats": [
-          "+60% <DT_SLASH_COLOR>Slash"
+          "+50% <DT_SLASH_COLOR>Slash"
         ]
       },
       {
@@ -92995,7 +94146,17 @@
       },
       {
         "stats": [
-          "+90% <DT_SLASH_COLOR>Slash"
+          "+100% <DT_SLASH_COLOR>Slash"
+        ]
+      },
+      {
+        "stats": [
+          "+125% <DT_SLASH_COLOR>Slash"
+        ]
+      },
+      {
+        "stats": [
+          "+150% <DT_SLASH_COLOR>Slash"
         ]
       }
     ],
@@ -93757,37 +94918,37 @@
     "levelStats": [
       {
         "stats": [
-          "+15% <DT_PUNCTURE_COLOR>Puncture",
+          "+20% <DT_PUNCTURE_COLOR>Puncture",
           "+10% Status Chance"
         ]
       },
       {
         "stats": [
-          "+30% <DT_PUNCTURE_COLOR>Puncture",
+          "+40% <DT_PUNCTURE_COLOR>Puncture",
           "+20% Status Chance"
         ]
       },
       {
         "stats": [
-          "+45% <DT_PUNCTURE_COLOR>Puncture",
+          "+60% <DT_PUNCTURE_COLOR>Puncture",
           "+30% Status Chance"
         ]
       },
       {
         "stats": [
-          "+60% <DT_PUNCTURE_COLOR>Puncture",
+          "+80% <DT_PUNCTURE_COLOR>Puncture",
           "+40% Status Chance"
         ]
       },
       {
         "stats": [
-          "+75% <DT_PUNCTURE_COLOR>Puncture",
+          "+100% <DT_PUNCTURE_COLOR>Puncture",
           "+50% Status Chance"
         ]
       },
       {
         "stats": [
-          "+90% <DT_PUNCTURE_COLOR>Puncture",
+          "+120% <DT_PUNCTURE_COLOR>Puncture",
           "+60% Status Chance"
         ]
       }
@@ -94012,37 +95173,37 @@
     "levelStats": [
       {
         "stats": [
-          "+15% <DT_PUNCTURE_COLOR>Puncture",
+          "+20% <DT_PUNCTURE_COLOR>Puncture",
           "+10% Status Chance"
         ]
       },
       {
         "stats": [
-          "+30% <DT_PUNCTURE_COLOR>Puncture",
+          "+40% <DT_PUNCTURE_COLOR>Puncture",
           "+20% Status Chance"
         ]
       },
       {
         "stats": [
-          "+45% <DT_PUNCTURE_COLOR>Puncture",
+          "+60% <DT_PUNCTURE_COLOR>Puncture",
           "+30% Status Chance"
         ]
       },
       {
         "stats": [
-          "+60% <DT_PUNCTURE_COLOR>Puncture",
+          "+80% <DT_PUNCTURE_COLOR>Puncture",
           "+40% Status Chance"
         ]
       },
       {
         "stats": [
-          "+75% <DT_PUNCTURE_COLOR>Puncture",
+          "+100% <DT_PUNCTURE_COLOR>Puncture",
           "+50% Status Chance"
         ]
       },
       {
         "stats": [
-          "+90% <DT_PUNCTURE_COLOR>Puncture",
+          "+120% <DT_PUNCTURE_COLOR>Puncture",
           "+60% Status Chance"
         ]
       }
@@ -94944,6 +96105,216 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Upgrades/Mods/Sets/Alliance/PistolAllianceModB",
+    "name": "Kinbound Gunslinger",
+    "polarity": "umbra",
+    "rarity": "Legendary",
+    "codexSecret": true,
+    "baseDrain": 6,
+    "fusionLimit": 10,
+    "compatName": "Pistol",
+    "type": "Secondary Mod",
+    "levelStats": [
+      {
+        "stats": [
+          "+12% Fire Rate",
+          "x1.03 Damage to Sentients"
+        ]
+      },
+      {
+        "stats": [
+          "+24% Fire Rate",
+          "x1.06 Damage to Sentients"
+        ]
+      },
+      {
+        "stats": [
+          "+36% Fire Rate",
+          "x1.09 Damage to Sentients"
+        ]
+      },
+      {
+        "stats": [
+          "+48% Fire Rate",
+          "x1.12 Damage to Sentients"
+        ]
+      },
+      {
+        "stats": [
+          "+60% Fire Rate",
+          "x1.15 Damage to Sentients"
+        ]
+      },
+      {
+        "stats": [
+          "+72% Fire Rate",
+          "x1.18 Damage to Sentients"
+        ]
+      },
+      {
+        "stats": [
+          "+84% Fire Rate",
+          "x1.21 Damage to Sentients"
+        ]
+      },
+      {
+        "stats": [
+          "+96% Fire Rate",
+          "x1.24 Damage to Sentients"
+        ]
+      },
+      {
+        "stats": [
+          "+108% Fire Rate",
+          "x1.27 Damage to Sentients"
+        ]
+      },
+      {
+        "stats": [
+          "+120% Fire Rate",
+          "x1.3 Damage to Sentients"
+        ]
+      },
+      {
+        "stats": [
+          "+132% Fire Rate",
+          "x1.33 Damage to Sentients"
+        ]
+      }
+    ],
+    "modSet": "/Lotus/Upgrades/Mods/Sets/Alliance/AllianceSetMod",
+    "modSetValues": [
+      0.25,
+      0.5
+    ],
+    "imageName": "PistolAllianceModB.jpg",
+    "category": "Mods",
+    "tradable": true,
+    "wikiAvailable": true,
+    "wikiaThumbnail": "https://wiki.warframe.com/images/KinboundGunslingerMod.png?d1e59",
+    "wikiaUrl": "https://wiki.warframe.com/w/Kinbound_Gunslinger",
+    "transmutable": false,
+    "introduced": {
+      "name": "Update 45",
+      "url": "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
+      "aliases": [
+        "45",
+        "45.0",
+        "Warframe: Tau"
+      ],
+      "parent": "45",
+      "date": "2026-12-09"
+    },
+    "releaseDate": "2026-12-09",
+    "isPrime": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Mods/Sets/Alliance/PistolAllianceModA",
+    "name": "Kinbound Hornet Strike",
+    "polarity": "umbra",
+    "rarity": "Legendary",
+    "codexSecret": true,
+    "baseDrain": 6,
+    "fusionLimit": 10,
+    "compatName": "Pistol",
+    "type": "Secondary Mod",
+    "levelStats": [
+      {
+        "stats": [
+          "+20% Damage",
+          "x1.03 Damage to Sentients"
+        ]
+      },
+      {
+        "stats": [
+          "+40% Damage",
+          "x1.06 Damage to Sentients"
+        ]
+      },
+      {
+        "stats": [
+          "+60% Damage",
+          "x1.09 Damage to Sentients"
+        ]
+      },
+      {
+        "stats": [
+          "+80% Damage",
+          "x1.12 Damage to Sentients"
+        ]
+      },
+      {
+        "stats": [
+          "+100% Damage",
+          "x1.15 Damage to Sentients"
+        ]
+      },
+      {
+        "stats": [
+          "+120% Damage",
+          "x1.18 Damage to Sentients"
+        ]
+      },
+      {
+        "stats": [
+          "+140% Damage",
+          "x1.21 Damage to Sentients"
+        ]
+      },
+      {
+        "stats": [
+          "+160% Damage",
+          "x1.24 Damage to Sentients"
+        ]
+      },
+      {
+        "stats": [
+          "+180% Damage",
+          "x1.27 Damage to Sentients"
+        ]
+      },
+      {
+        "stats": [
+          "+200% Damage",
+          "x1.3 Damage to Sentients"
+        ]
+      },
+      {
+        "stats": [
+          "+220% Damage",
+          "x1.33 Damage to Sentients"
+        ]
+      }
+    ],
+    "modSet": "/Lotus/Upgrades/Mods/Sets/Alliance/AllianceSetMod",
+    "modSetValues": [
+      0.25,
+      0.5
+    ],
+    "imageName": "PistolAllianceModA.jpg",
+    "category": "Mods",
+    "tradable": true,
+    "wikiAvailable": true,
+    "wikiaThumbnail": "https://wiki.warframe.com/images/KinboundHornetStrikeMod.png?d1e59",
+    "wikiaUrl": "https://wiki.warframe.com/w/Kinbound_Hornet_Strike",
+    "transmutable": false,
+    "introduced": {
+      "name": "Update 45",
+      "url": "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
+      "aliases": [
+        "45",
+        "45.0",
+        "Warframe: Tau"
+      ],
+      "parent": "45",
+      "date": "2026-12-09"
+    },
+    "releaseDate": "2026-12-09",
+    "isPrime": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Powersuits/Volt/SpeedPvPAugmentCard",
     "name": "Kinetic Collision",
     "polarity": "zenurik",
@@ -95349,7 +96720,7 @@
     "polarity": "universal",
     "rarity": "Common",
     "codexSecret": true,
-    "baseDrain": 9,
+    "baseDrain": 0,
     "fusionLimit": 0,
     "upgradeEntries": [
       {
@@ -95358,7 +96729,7 @@
         "suffixTag": "cak",
         "upgradeValues": [
           {
-            "value": 0.01333,
+            "value": 0.02,
             "locTag": "|val|% <DT_PUNCTURE_COLOR>Puncture"
           }
         ]
@@ -95435,7 +96806,7 @@
         "suffixTag": "ton",
         "upgradeValues": [
           {
-            "value": 0.013333,
+            "value": 0.02,
             "locTag": "|val|% <DT_IMPACT_COLOR>Impact"
           }
         ]
@@ -95457,7 +96828,7 @@
         "suffixTag": "sus",
         "upgradeValues": [
           {
-            "value": 0.013333,
+            "value": 0.02,
             "locTag": "|val|% <DT_SLASH_COLOR>Slash"
           }
         ]
@@ -112844,32 +114215,38 @@
     "levelStats": [
       {
         "stats": [
-          "+20% <DT_SLASH_COLOR>Slash"
+          "+30% <DT_SLASH_COLOR>Slash",
+          "+7.5% Status Duration"
         ]
       },
       {
         "stats": [
-          "+40% <DT_SLASH_COLOR>Slash"
+          "+60% <DT_SLASH_COLOR>Slash",
+          "+15% Status Duration"
         ]
       },
       {
         "stats": [
-          "+60% <DT_SLASH_COLOR>Slash"
+          "+90% <DT_SLASH_COLOR>Slash",
+          "+22.5% Status Duration"
         ]
       },
       {
         "stats": [
-          "+80% <DT_SLASH_COLOR>Slash"
+          "+120% <DT_SLASH_COLOR>Slash",
+          "+30% Status Duration"
         ]
       },
       {
         "stats": [
-          "+100% <DT_SLASH_COLOR>Slash"
+          "+150% <DT_SLASH_COLOR>Slash",
+          "+37.5% Status Duration"
         ]
       },
       {
         "stats": [
-          "+120% <DT_SLASH_COLOR>Slash"
+          "+180% <DT_SLASH_COLOR>Slash",
+          "+45% Status Duration"
         ]
       }
     ],
@@ -118655,7 +120032,7 @@
     "polarity": "universal",
     "rarity": "Common",
     "codexSecret": true,
-    "baseDrain": 9,
+    "baseDrain": 0,
     "fusionLimit": 0,
     "upgradeEntries": [
       {
@@ -118675,11 +120052,11 @@
         "suffixTag": "cak",
         "upgradeValues": [
           {
-            "value": 0.0133,
+            "value": 0.02,
             "locTag": "|val|% <DT_PUNCTURE_COLOR>Puncture"
           },
           {
-            "value": 0.066500001
+            "value": 0.1
           }
         ]
       },
@@ -118689,11 +120066,11 @@
         "suffixTag": "ton",
         "upgradeValues": [
           {
-            "value": 0.0133,
+            "value": 0.02,
             "locTag": "|val|% <DT_IMPACT_COLOR>Impact"
           },
           {
-            "value": 0.066500001
+            "value": 0.1
           }
         ]
       },
@@ -118703,11 +120080,11 @@
         "suffixTag": "sus",
         "upgradeValues": [
           {
-            "value": 0.0133,
+            "value": 0.02,
             "locTag": "|val|% <DT_SLASH_COLOR>Slash"
           },
           {
-            "value": 0.066500001
+            "value": 0.1
           }
         ]
       },
@@ -118940,8 +120317,8 @@
       },
       {
         "tag": "WeaponMeleeHeavyAttackDamageMod",
-        "prefixTag": "laci",
-        "suffixTag": "nus",
+        "prefixTag": "tori",
+        "suffixTag": "bo",
         "upgradeValues": [
           {
             "value": 0.0133,
@@ -118951,8 +120328,8 @@
       },
       {
         "tag": "WeaponMeleeHeavyAttackChargeMod",
-        "prefixTag": "laci",
-        "suffixTag": "nus",
+        "prefixTag": "uti",
+        "suffixTag": "tia",
         "upgradeValues": [
           {
             "value": 0.0133,
@@ -118962,8 +120339,8 @@
       },
       {
         "tag": "WeaponMeleeParryAngleMod",
-        "prefixTag": "laci",
-        "suffixTag": "nus",
+        "prefixTag": "defi",
+        "suffixTag": "so",
         "upgradeValues": [
           {
             "value": 0.0089999996,
@@ -118973,8 +120350,8 @@
       },
       {
         "tag": "WeaponMeleeSlamDamageMod",
-        "prefixTag": "laci",
-        "suffixTag": "nus",
+        "prefixTag": "proci",
+        "suffixTag": "lam",
         "upgradeValues": [
           {
             "value": 0.0133,
@@ -131583,80 +132960,6 @@
     "masterable": false
   },
   {
-    "uniqueName": "/Lotus/Upgrades/Mods/Rifle/Event/Nightwave/NightwaveGorgonAugmentMod",
-    "name": "Metamorphic Magazine",
-    "polarity": "naramon",
-    "rarity": "Rare",
-    "codexSecret": false,
-    "baseDrain": 2,
-    "fusionLimit": 5,
-    "compatName": "Gorgon",
-    "type": "Primary Mod",
-    "levelStats": [
-      {
-        "stats": [
-          "+15% Magazine Capacity",
-          "+15% Ammo Maximum",
-          "Inflicting 20 cumulative attacks on an enemy will petrify them for 5s."
-        ]
-      },
-      {
-        "stats": [
-          "+30% Magazine Capacity",
-          "+30% Ammo Maximum",
-          "Inflicting 20 cumulative attacks on an enemy will petrify them for 5s."
-        ]
-      },
-      {
-        "stats": [
-          "+45% Magazine Capacity",
-          "+45% Ammo Maximum",
-          "Inflicting 20 cumulative attacks on an enemy will petrify them for 5s."
-        ]
-      },
-      {
-        "stats": [
-          "+60% Magazine Capacity",
-          "+60% Ammo Maximum",
-          "Inflicting 20 cumulative attacks on an enemy will petrify them for 5s."
-        ]
-      },
-      {
-        "stats": [
-          "+75% Magazine Capacity",
-          "+75% Ammo Maximum",
-          "Inflicting 20 cumulative attacks on an enemy will petrify them for 5s."
-        ]
-      },
-      {
-        "stats": [
-          "+90% Magazine Capacity",
-          "+90% Ammo Maximum",
-          "Inflicting 20 cumulative attacks on an enemy will petrify them for 5s."
-        ]
-      }
-    ],
-    "imageName": "NightwaveGorgonAugmentMod.jpg",
-    "category": "Mods",
-    "tradable": true,
-    "wikiAvailable": true,
-    "wikiaThumbnail": "https://wiki.warframe.com/images/MetamorphicMagazineMod.png?27f0b",
-    "wikiaUrl": "https://wiki.warframe.com/w/Metamorphic_Magazine",
-    "transmutable": false,
-    "introduced": {
-      "name": "Update 32.2",
-      "url": "https://wiki.warframe.com/w/Update_32%23Update_32.2",
-      "aliases": [
-        "32.2"
-      ],
-      "parent": "32.0",
-      "date": "2022-11-30"
-    },
-    "releaseDate": "2022-11-30",
-    "isPrime": false,
-    "masterable": false
-  },
-  {
     "uniqueName": "/Lotus/Upgrades/Mods/Antiques/SuperSpeedSchools",
     "name": "Metem-Erun",
     "polarity": "universal",
@@ -131933,22 +133236,12 @@
     "levelStats": [
       {
         "stats": [
-          "+15% <DT_IMPACT_COLOR>Impact"
+          "+25% <DT_IMPACT_COLOR>Impact"
         ]
       },
       {
         "stats": [
-          "+30% <DT_IMPACT_COLOR>Impact"
-        ]
-      },
-      {
-        "stats": [
-          "+45% <DT_IMPACT_COLOR>Impact"
-        ]
-      },
-      {
-        "stats": [
-          "+60% <DT_IMPACT_COLOR>Impact"
+          "+50% <DT_IMPACT_COLOR>Impact"
         ]
       },
       {
@@ -131958,7 +133251,17 @@
       },
       {
         "stats": [
-          "+90% <DT_IMPACT_COLOR>Impact"
+          "+100% <DT_IMPACT_COLOR>Impact"
+        ]
+      },
+      {
+        "stats": [
+          "+125% <DT_IMPACT_COLOR>Impact"
+        ]
+      },
+      {
+        "stats": [
+          "+150% <DT_IMPACT_COLOR>Impact"
         ]
       }
     ],
@@ -136360,22 +137663,12 @@
     "levelStats": [
       {
         "stats": [
-          "+15% <DT_PUNCTURE_COLOR>Puncture"
+          "+25% <DT_PUNCTURE_COLOR>Puncture"
         ]
       },
       {
         "stats": [
-          "+30% <DT_PUNCTURE_COLOR>Puncture"
-        ]
-      },
-      {
-        "stats": [
-          "+45% <DT_PUNCTURE_COLOR>Puncture"
-        ]
-      },
-      {
-        "stats": [
-          "+60% <DT_PUNCTURE_COLOR>Puncture"
+          "+50% <DT_PUNCTURE_COLOR>Puncture"
         ]
       },
       {
@@ -136385,7 +137678,17 @@
       },
       {
         "stats": [
-          "+90% <DT_PUNCTURE_COLOR>Puncture"
+          "+100% <DT_PUNCTURE_COLOR>Puncture"
+        ]
+      },
+      {
+        "stats": [
+          "+125% <DT_PUNCTURE_COLOR>Puncture"
+        ]
+      },
+      {
+        "stats": [
+          "+150% <DT_PUNCTURE_COLOR>Puncture"
         ]
       }
     ],
@@ -141276,22 +142579,12 @@
     "levelStats": [
       {
         "stats": [
-          "+15% <DT_PUNCTURE_COLOR>Puncture"
+          "+25% <DT_PUNCTURE_COLOR>Puncture"
         ]
       },
       {
         "stats": [
-          "+30% <DT_PUNCTURE_COLOR>Puncture"
-        ]
-      },
-      {
-        "stats": [
-          "+45% <DT_PUNCTURE_COLOR>Puncture"
-        ]
-      },
-      {
-        "stats": [
-          "+60% <DT_PUNCTURE_COLOR>Puncture"
+          "+50% <DT_PUNCTURE_COLOR>Puncture"
         ]
       },
       {
@@ -141301,22 +142594,12 @@
       },
       {
         "stats": [
-          "+90% <DT_PUNCTURE_COLOR>Puncture"
+          "+100% <DT_PUNCTURE_COLOR>Puncture"
         ]
       },
       {
         "stats": [
-          "+105% <DT_PUNCTURE_COLOR>Puncture"
-        ]
-      },
-      {
-        "stats": [
-          "+120% <DT_PUNCTURE_COLOR>Puncture"
-        ]
-      },
-      {
-        "stats": [
-          "+135% <DT_PUNCTURE_COLOR>Puncture"
+          "+125% <DT_PUNCTURE_COLOR>Puncture"
         ]
       },
       {
@@ -141326,7 +142609,27 @@
       },
       {
         "stats": [
-          "+165% <DT_PUNCTURE_COLOR>Puncture"
+          "+175% <DT_PUNCTURE_COLOR>Puncture"
+        ]
+      },
+      {
+        "stats": [
+          "+200% <DT_PUNCTURE_COLOR>Puncture"
+        ]
+      },
+      {
+        "stats": [
+          "+225% <DT_PUNCTURE_COLOR>Puncture"
+        ]
+      },
+      {
+        "stats": [
+          "+250% <DT_PUNCTURE_COLOR>Puncture"
+        ]
+      },
+      {
+        "stats": [
+          "+275% <DT_PUNCTURE_COLOR>Puncture"
         ]
       }
     ],
@@ -142230,22 +143533,12 @@
     "levelStats": [
       {
         "stats": [
-          "+15% <DT_PUNCTURE_COLOR>Puncture"
+          "+25% <DT_PUNCTURE_COLOR>Puncture"
         ]
       },
       {
         "stats": [
-          "+30% <DT_PUNCTURE_COLOR>Puncture"
-        ]
-      },
-      {
-        "stats": [
-          "+45% <DT_PUNCTURE_COLOR>Puncture"
-        ]
-      },
-      {
-        "stats": [
-          "+60% <DT_PUNCTURE_COLOR>Puncture"
+          "+50% <DT_PUNCTURE_COLOR>Puncture"
         ]
       },
       {
@@ -142255,7 +143548,17 @@
       },
       {
         "stats": [
-          "+90% <DT_PUNCTURE_COLOR>Puncture"
+          "+100% <DT_PUNCTURE_COLOR>Puncture"
+        ]
+      },
+      {
+        "stats": [
+          "+125% <DT_PUNCTURE_COLOR>Puncture"
+        ]
+      },
+      {
+        "stats": [
+          "+150% <DT_PUNCTURE_COLOR>Puncture"
         ]
       }
     ],
@@ -148470,6 +149773,102 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Upgrades/Mods/Shotgun/WeaponShotgunWeakpointDamageMod",
+    "name": "Overkill",
+    "polarity": "naramon",
+    "rarity": "Rare",
+    "codexSecret": false,
+    "baseDrain": 6,
+    "fusionLimit": 5,
+    "compatName": "Shotgun",
+    "type": "Shotgun Mod",
+    "levelStats": [
+      {
+        "stats": [
+          "+30% Weak Point Damage",
+          "+10% <DT_POISON_COLOR>Toxin"
+        ]
+      },
+      {
+        "stats": [
+          "+60% Weak Point Damage",
+          "+20% <DT_POISON_COLOR>Toxin"
+        ]
+      },
+      {
+        "stats": [
+          "+90% Weak Point Damage",
+          "+30% <DT_POISON_COLOR>Toxin"
+        ]
+      },
+      {
+        "stats": [
+          "+120% Weak Point Damage",
+          "+40% <DT_POISON_COLOR>Toxin"
+        ]
+      },
+      {
+        "stats": [
+          "+150% Weak Point Damage",
+          "+50% <DT_POISON_COLOR>Toxin"
+        ]
+      },
+      {
+        "stats": [
+          "+180% Weak Point Damage",
+          "+60% <DT_POISON_COLOR>Toxin"
+        ]
+      }
+    ],
+    "imageName": "WeaponShotgunWeakpointDamageMod.jpg",
+    "category": "Mods",
+    "drops": [
+      {
+        "location": "Drowner Aerofolis",
+        "type": "Overkill",
+        "chance": 0.02,
+        "rarity": "Legendary"
+      },
+      {
+        "location": "Drowner Aeroglabe",
+        "type": "Overkill",
+        "chance": 0.02,
+        "rarity": "Legendary"
+      },
+      {
+        "location": "Drowner Aerospira",
+        "type": "Overkill",
+        "chance": 0.02,
+        "rarity": "Legendary"
+      },
+      {
+        "location": "Drowner Stevidact",
+        "type": "Overkill",
+        "chance": 0.02,
+        "rarity": "Legendary"
+      }
+    ],
+    "tradable": true,
+    "wikiAvailable": true,
+    "wikiaThumbnail": "https://wiki.warframe.com/images/OverkillMod.png?d54b8",
+    "wikiaUrl": "https://wiki.warframe.com/w/Overkill",
+    "transmutable": false,
+    "introduced": {
+      "name": "Update 45",
+      "url": "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
+      "aliases": [
+        "45",
+        "45.0",
+        "Warframe: Tau"
+      ],
+      "parent": "45",
+      "date": "2026-12-09"
+    },
+    "releaseDate": "2026-12-09",
+    "isPrime": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Upgrades/Mods/Railjack/Gunnery/LavanMaxOrdnanceMunitions",
     "name": "Overloader",
     "polarity": "naramon",
@@ -152882,32 +154281,38 @@
     "levelStats": [
       {
         "stats": [
-          "+20% <DT_PUNCTURE_COLOR>Puncture"
+          "+30% <DT_PUNCTURE_COLOR>Puncture",
+          "Increase max stacks of <DT_PUNCTURE_COLOR>Puncture Status by +1"
         ]
       },
       {
         "stats": [
-          "+40% <DT_PUNCTURE_COLOR>Puncture"
+          "+60% <DT_PUNCTURE_COLOR>Puncture",
+          "Increase max stacks of <DT_PUNCTURE_COLOR>Puncture Status by +1"
         ]
       },
       {
         "stats": [
-          "+60% <DT_PUNCTURE_COLOR>Puncture"
+          "+90% <DT_PUNCTURE_COLOR>Puncture",
+          "Increase max stacks of <DT_PUNCTURE_COLOR>Puncture Status by +1"
         ]
       },
       {
         "stats": [
-          "+80% <DT_PUNCTURE_COLOR>Puncture"
+          "+120% <DT_PUNCTURE_COLOR>Puncture",
+          "Increase max stacks of <DT_PUNCTURE_COLOR>Puncture Status by +1"
         ]
       },
       {
         "stats": [
-          "+100% <DT_PUNCTURE_COLOR>Puncture"
+          "+150% <DT_PUNCTURE_COLOR>Puncture",
+          "Increase max stacks of <DT_PUNCTURE_COLOR>Puncture Status by +1"
         ]
       },
       {
         "stats": [
-          "+120% <DT_PUNCTURE_COLOR>Puncture"
+          "+180% <DT_PUNCTURE_COLOR>Puncture",
+          "Increase max stacks of <DT_PUNCTURE_COLOR>Puncture Status by +1"
         ]
       }
     ],
@@ -153272,22 +154677,12 @@
     "levelStats": [
       {
         "stats": [
-          "+15% <DT_PUNCTURE_COLOR>Puncture"
+          "+25% <DT_PUNCTURE_COLOR>Puncture"
         ]
       },
       {
         "stats": [
-          "+30% <DT_PUNCTURE_COLOR>Puncture"
-        ]
-      },
-      {
-        "stats": [
-          "+45% <DT_PUNCTURE_COLOR>Puncture"
-        ]
-      },
-      {
-        "stats": [
-          "+60% <DT_PUNCTURE_COLOR>Puncture"
+          "+50% <DT_PUNCTURE_COLOR>Puncture"
         ]
       },
       {
@@ -153297,22 +154692,12 @@
       },
       {
         "stats": [
-          "+90% <DT_PUNCTURE_COLOR>Puncture"
+          "+100% <DT_PUNCTURE_COLOR>Puncture"
         ]
       },
       {
         "stats": [
-          "+105% <DT_PUNCTURE_COLOR>Puncture"
-        ]
-      },
-      {
-        "stats": [
-          "+120% <DT_PUNCTURE_COLOR>Puncture"
-        ]
-      },
-      {
-        "stats": [
-          "+135% <DT_PUNCTURE_COLOR>Puncture"
+          "+125% <DT_PUNCTURE_COLOR>Puncture"
         ]
       },
       {
@@ -153322,7 +154707,27 @@
       },
       {
         "stats": [
-          "+165% <DT_PUNCTURE_COLOR>Puncture"
+          "+175% <DT_PUNCTURE_COLOR>Puncture"
+        ]
+      },
+      {
+        "stats": [
+          "+200% <DT_PUNCTURE_COLOR>Puncture"
+        ]
+      },
+      {
+        "stats": [
+          "+225% <DT_PUNCTURE_COLOR>Puncture"
+        ]
+      },
+      {
+        "stats": [
+          "+250% <DT_PUNCTURE_COLOR>Puncture"
+        ]
+      },
+      {
+        "stats": [
+          "+275% <DT_PUNCTURE_COLOR>Puncture"
         ]
       }
     ],
@@ -153578,22 +154983,12 @@
     "levelStats": [
       {
         "stats": [
-          "+15% <DT_PUNCTURE_COLOR>Puncture"
+          "+25% <DT_PUNCTURE_COLOR>Puncture"
         ]
       },
       {
         "stats": [
-          "+30% <DT_PUNCTURE_COLOR>Puncture"
-        ]
-      },
-      {
-        "stats": [
-          "+45% <DT_PUNCTURE_COLOR>Puncture"
-        ]
-      },
-      {
-        "stats": [
-          "+60% <DT_PUNCTURE_COLOR>Puncture"
+          "+50% <DT_PUNCTURE_COLOR>Puncture"
         ]
       },
       {
@@ -153603,7 +154998,17 @@
       },
       {
         "stats": [
-          "+90% <DT_PUNCTURE_COLOR>Puncture"
+          "+100% <DT_PUNCTURE_COLOR>Puncture"
+        ]
+      },
+      {
+        "stats": [
+          "+125% <DT_PUNCTURE_COLOR>Puncture"
+        ]
+      },
+      {
+        "stats": [
+          "+150% <DT_PUNCTURE_COLOR>Puncture"
         ]
       }
     ],
@@ -156101,7 +157506,7 @@
     "polarity": "universal",
     "rarity": "Common",
     "codexSecret": true,
-    "baseDrain": 9,
+    "baseDrain": 0,
     "fusionLimit": 0,
     "upgradeEntries": [
       {
@@ -156110,7 +157515,7 @@
         "suffixTag": "cak",
         "upgradeValues": [
           {
-            "value": 0.01333,
+            "value": 0.02,
             "locTag": "|val|% <DT_PUNCTURE_COLOR>Puncture"
           }
         ]
@@ -156187,7 +157592,7 @@
         "suffixTag": "ton",
         "upgradeValues": [
           {
-            "value": 0.013333,
+            "value": 0.02,
             "locTag": "|val|% <DT_IMPACT_COLOR>Impact"
           }
         ]
@@ -156209,7 +157614,7 @@
         "suffixTag": "sus",
         "upgradeValues": [
           {
-            "value": 0.013333,
+            "value": 0.02,
             "locTag": "|val|% <DT_SLASH_COLOR>Slash"
           }
         ]
@@ -166839,6 +168244,86 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Upgrades/Mods/Shotgun/WeaponWeakpointVoidStatusShotgunMod",
+    "name": "Point Attraction",
+    "polarity": "naramon",
+    "rarity": "Rare",
+    "codexSecret": false,
+    "baseDrain": 6,
+    "fusionLimit": 3,
+    "compatName": "Shotgun",
+    "type": "Shotgun Mod",
+    "levelStats": [
+      {
+        "stats": [
+          "Weak Point hits apply Void Status effect with a duration of 0.5 sec."
+        ]
+      },
+      {
+        "stats": [
+          "Weak Point hits apply Void Status effect with a duration of 1 sec."
+        ]
+      },
+      {
+        "stats": [
+          "Weak Point hits apply Void Status effect with a duration of 1.5 sec."
+        ]
+      },
+      {
+        "stats": [
+          "Weak Point hits apply Void Status effect with a duration of 2 sec."
+        ]
+      }
+    ],
+    "imageName": "WeaponWeakpointVoidStatusShotgunMod.jpg",
+    "category": "Mods",
+    "drops": [
+      {
+        "location": "Drowner Aerofolis",
+        "type": "Point Attraction",
+        "chance": 0.02,
+        "rarity": "Legendary"
+      },
+      {
+        "location": "Drowner Aeroglabe",
+        "type": "Point Attraction",
+        "chance": 0.02,
+        "rarity": "Legendary"
+      },
+      {
+        "location": "Drowner Aerospira",
+        "type": "Point Attraction",
+        "chance": 0.02,
+        "rarity": "Legendary"
+      },
+      {
+        "location": "Drowner Stevidact",
+        "type": "Point Attraction",
+        "chance": 0.02,
+        "rarity": "Legendary"
+      }
+    ],
+    "tradable": true,
+    "wikiAvailable": true,
+    "wikiaThumbnail": "https://wiki.warframe.com/images/PointAttractionMod.png?d54b8",
+    "wikiaUrl": "https://wiki.warframe.com/w/Point_Attraction",
+    "transmutable": false,
+    "introduced": {
+      "name": "Update 45",
+      "url": "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
+      "aliases": [
+        "45",
+        "45.0",
+        "Warframe: Tau"
+      ],
+      "parent": "45",
+      "date": "2026-12-09"
+    },
+    "releaseDate": "2026-12-09",
+    "isPrime": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Upgrades/Mods/Shotgun/Beginner/WeaponDamageAmountModBeginner",
     "name": "Point Blank",
     "polarity": "madurai",
@@ -176053,10 +177538,9 @@
     "name": "Primed Combustion Rounds",
     "polarity": "madurai",
     "rarity": "Legendary",
-    "codexSecret": true,
+    "codexSecret": false,
     "baseDrain": 4,
     "fusionLimit": 10,
-    "excludeFromCodex": true,
     "compatName": "Archgun",
     "type": "Arch-Gun Mod",
     "levelStats": [
@@ -176669,7 +178153,6 @@
     "codexSecret": false,
     "baseDrain": 4,
     "fusionLimit": 10,
-    "excludeFromCodex": true,
     "compatName": "Archgun",
     "type": "Arch-Gun Mod",
     "levelStats": [
@@ -177902,22 +179385,12 @@
     "levelStats": [
       {
         "stats": [
-          "+15% <DT_IMPACT_COLOR>Impact"
+          "+25% <DT_IMPACT_COLOR>Impact"
         ]
       },
       {
         "stats": [
-          "+30% <DT_IMPACT_COLOR>Impact"
-        ]
-      },
-      {
-        "stats": [
-          "+45% <DT_IMPACT_COLOR>Impact"
-        ]
-      },
-      {
-        "stats": [
-          "+60% <DT_IMPACT_COLOR>Impact"
+          "+50% <DT_IMPACT_COLOR>Impact"
         ]
       },
       {
@@ -177927,22 +179400,12 @@
       },
       {
         "stats": [
-          "+90% <DT_IMPACT_COLOR>Impact"
+          "+100% <DT_IMPACT_COLOR>Impact"
         ]
       },
       {
         "stats": [
-          "+105% <DT_IMPACT_COLOR>Impact"
-        ]
-      },
-      {
-        "stats": [
-          "+120% <DT_IMPACT_COLOR>Impact"
-        ]
-      },
-      {
-        "stats": [
-          "+135% <DT_IMPACT_COLOR>Impact"
+          "+125% <DT_IMPACT_COLOR>Impact"
         ]
       },
       {
@@ -177952,7 +179415,27 @@
       },
       {
         "stats": [
-          "+165% <DT_IMPACT_COLOR>Impact"
+          "+175% <DT_IMPACT_COLOR>Impact"
+        ]
+      },
+      {
+        "stats": [
+          "+200% <DT_IMPACT_COLOR>Impact"
+        ]
+      },
+      {
+        "stats": [
+          "+225% <DT_IMPACT_COLOR>Impact"
+        ]
+      },
+      {
+        "stats": [
+          "+250% <DT_IMPACT_COLOR>Impact"
+        ]
+      },
+      {
+        "stats": [
+          "+275% <DT_IMPACT_COLOR>Impact"
         ]
       }
     ],
@@ -178522,7 +180005,6 @@
     "codexSecret": false,
     "baseDrain": 4,
     "fusionLimit": 10,
-    "excludeFromCodex": true,
     "compatName": "Archgun",
     "type": "Arch-Gun Mod",
     "levelStats": [
@@ -180626,7 +182108,7 @@
     "name": "Primed Venomous Clip",
     "polarity": "vazarin",
     "rarity": "Legendary",
-    "codexSecret": true,
+    "codexSecret": false,
     "baseDrain": 4,
     "fusionLimit": 10,
     "compatName": "Archgun",
@@ -182729,32 +184211,38 @@
     "levelStats": [
       {
         "stats": [
-          "+20% <DT_IMPACT_COLOR>Impact"
+          "+30% <DT_IMPACT_COLOR>Impact",
+          "+10% Damage"
         ]
       },
       {
         "stats": [
-          "+40% <DT_IMPACT_COLOR>Impact"
+          "+60% <DT_IMPACT_COLOR>Impact",
+          "+20% Damage"
         ]
       },
       {
         "stats": [
-          "+60% <DT_IMPACT_COLOR>Impact"
+          "+90% <DT_IMPACT_COLOR>Impact",
+          "+30% Damage"
         ]
       },
       {
         "stats": [
-          "+80% <DT_IMPACT_COLOR>Impact"
+          "+120% <DT_IMPACT_COLOR>Impact",
+          "+40% Damage"
         ]
       },
       {
         "stats": [
-          "+100% <DT_IMPACT_COLOR>Impact"
+          "+150% <DT_IMPACT_COLOR>Impact",
+          "+50% Damage"
         ]
       },
       {
         "stats": [
-          "+120% <DT_IMPACT_COLOR>Impact"
+          "+180% <DT_IMPACT_COLOR>Impact",
+          "+60% Damage"
         ]
       }
     ],
@@ -183094,22 +184582,12 @@
     "levelStats": [
       {
         "stats": [
-          "+15% <DT_PUNCTURE_COLOR>Puncture"
+          "+25% <DT_PUNCTURE_COLOR>Puncture"
         ]
       },
       {
         "stats": [
-          "+30% <DT_PUNCTURE_COLOR>Puncture"
-        ]
-      },
-      {
-        "stats": [
-          "+45% <DT_PUNCTURE_COLOR>Puncture"
-        ]
-      },
-      {
-        "stats": [
-          "+60% <DT_PUNCTURE_COLOR>Puncture"
+          "+50% <DT_PUNCTURE_COLOR>Puncture"
         ]
       },
       {
@@ -183119,7 +184597,17 @@
       },
       {
         "stats": [
-          "+90% <DT_PUNCTURE_COLOR>Puncture"
+          "+100% <DT_PUNCTURE_COLOR>Puncture"
+        ]
+      },
+      {
+        "stats": [
+          "+125% <DT_PUNCTURE_COLOR>Puncture"
+        ]
+      },
+      {
+        "stats": [
+          "+150% <DT_PUNCTURE_COLOR>Puncture"
         ]
       }
     ],
@@ -184837,7 +186325,6 @@
     ],
     "tradable": true,
     "wikiAvailable": true,
-    "wikiaThumbnail": "https://wiki.warframe.com/images/RadonClawsMod.png?e3a10",
     "wikiaUrl": "https://wiki.warframe.com/w/Radon_Claws",
     "transmutable": false,
     "introduced": {
@@ -185074,7 +186561,6 @@
     ],
     "tradable": true,
     "wikiAvailable": true,
-    "wikiaThumbnail": "https://wiki.warframe.com/images/RageMod.png?b135c",
     "wikiaUrl": "https://wiki.warframe.com/w/Rage",
     "transmutable": true,
     "introduced": {
@@ -185346,7 +186832,6 @@
     ],
     "tradable": true,
     "wikiAvailable": true,
-    "wikiaThumbnail": "https://wiki.warframe.com/images/RageMod.png?b135c",
     "wikiaUrl": "https://wiki.warframe.com/w/Rage",
     "transmutable": true,
     "introduced": {
@@ -185593,7 +187078,6 @@
     ],
     "tradable": true,
     "wikiAvailable": true,
-    "wikiaThumbnail": "https://wiki.warframe.com/images/RageMod.png?b135c",
     "wikiaUrl": "https://wiki.warframe.com/w/Rage",
     "transmutable": true,
     "introduced": {
@@ -185721,7 +187205,6 @@
     ],
     "tradable": false,
     "wikiAvailable": true,
-    "wikiaThumbnail": "https://wiki.warframe.com/images/RaiderMatrixMod.png?6b86b",
     "wikiaUrl": "https://wiki.warframe.com/w/Raider_Matrix",
     "transmutable": false,
     "introduced": {
@@ -185792,7 +187275,6 @@
     ],
     "tradable": true,
     "wikiAvailable": true,
-    "wikiaThumbnail": "https://wiki.warframe.com/images/RailGuardsMod.png?fb752",
     "wikiaUrl": "https://wiki.warframe.com/w/Rail_Guards",
     "transmutable": false,
     "introduced": {
@@ -185849,64 +187331,70 @@
     "masterable": false
   },
   {
-    "uniqueName": "/Lotus/Upgrades/Mods/Rifle/Event/Nightwave/NightwaveAkjagaraAugmentMod",
-    "name": "Range Advantage",
-    "polarity": "madurai",
+    "uniqueName": "/Lotus/Powersuits/Dagath/DagathHorseAugmentCard",
+    "name": "Rakhali's Charge",
+    "polarity": "zenurik",
     "rarity": "Rare",
     "codexSecret": false,
-    "baseDrain": 4,
-    "fusionLimit": 5,
-    "compatName": "Akjagara",
-    "type": "Primary Mod",
+    "baseDrain": 6,
+    "fusionLimit": 3,
+    "compatName": "Dagath",
+    "type": "Warframe Mod",
     "levelStats": [
       {
         "stats": [
-          "+50% damage if no enemies are within 10m."
+          "Rakhali's Cavalry Augment: Dagath mounts her warhorse Rakhali. Trampling foes or Secondary kills while mounted increase Max Health by 10% and add 0.2% Life Steal for Dagath and her allies for 30s."
         ]
       },
       {
         "stats": [
-          "+100% damage if no enemies are within 10m."
+          "Rakhali's Cavalry Augment: Dagath mounts her warhorse Rakhali. Trampling foes or Secondary kills while mounted increase Max Health by 12% and add 0.3% Life Steal for Dagath and her allies for 30s."
         ]
       },
       {
         "stats": [
-          "+150% damage if no enemies are within 10m."
+          "Rakhali's Cavalry Augment: Dagath mounts her warhorse Rakhali. Trampling foes or Secondary kills while mounted increase Max Health by 13% and add 0.4% Life Steal for Dagath and her allies for 30s."
         ]
       },
       {
         "stats": [
-          "+200% damage if no enemies are within 10m."
-        ]
-      },
-      {
-        "stats": [
-          "+250% damage if no enemies are within 10m."
-        ]
-      },
-      {
-        "stats": [
-          "+300% damage if no enemies are within 10m."
+          "Rakhali's Cavalry Augment: Dagath mounts her warhorse Rakhali. Trampling foes or Secondary kills while mounted increase Max Health by 15% and add 0.5% Life Steal for Dagath and her allies for 30s."
         ]
       }
     ],
-    "imageName": "NightwaveAkjagaraAugmentMod.jpg",
+    "imageName": "DagathHorseAugmentCard.jpg",
     "category": "Mods",
+    "isAugment": true,
+    "drops": [
+      {
+        "location": "Red Veil, Exalted",
+        "type": "Rakhali's Charge (Dagath)",
+        "chance": 100,
+        "rarity": "Common"
+      },
+      {
+        "location": "The Perrin Sequence, Partner",
+        "type": "Rakhali's Charge (Dagath)",
+        "chance": 100,
+        "rarity": "Common"
+      }
+    ],
     "tradable": true,
     "wikiAvailable": true,
-    "wikiaThumbnail": "https://wiki.warframe.com/images/RangeAdvantageMod.png?c2bff",
-    "wikiaUrl": "https://wiki.warframe.com/w/Range_Advantage",
+    "wikiaUrl": "https://wiki.warframe.com/w/Rakhali's_Charge",
     "transmutable": false,
     "introduced": {
-      "name": "Update 31.2",
-      "url": "https://wiki.warframe.com/w/Update_31%23Update_31.2",
+      "name": "Update 45",
+      "url": "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
       "aliases": [
-        "31.2"
+        "45",
+        "45.0",
+        "Warframe: Tau"
       ],
-      "parent": "31.0",
-      "date": "2022-03-16"
+      "parent": "45",
+      "date": "2026-12-09"
     },
-    "releaseDate": "2022-03-16",
+    "releaseDate": "2026-12-09",
     "isPrime": false,
     "masterable": false
   },
@@ -186175,7 +187663,6 @@
     ],
     "tradable": true,
     "wikiAvailable": true,
-    "wikiaThumbnail": "https://wiki.warframe.com/images/RapidResilienceMod.png?fdc9b",
     "wikiaUrl": "https://wiki.warframe.com/w/Rapid_Resilience",
     "transmutable": true,
     "introduced": {
@@ -186538,24 +188025,6 @@
         "type": "Ravage",
         "chance": 0.13,
         "rarity": "Legendary"
-      },
-      {
-        "location": "Sump Captor",
-        "type": "Caustic Ravage",
-        "chance": 0.43,
-        "rarity": "Uncommon"
-      },
-      {
-        "location": "Sump Cataphract",
-        "type": "Caustic Ravage",
-        "chance": 0.43,
-        "rarity": "Uncommon"
-      },
-      {
-        "location": "Sump Grenadier",
-        "type": "Caustic Ravage",
-        "chance": 0.43,
-        "rarity": "Uncommon"
       },
       {
         "location": "Duviri/Endless: Tier 6 (Normal)",
@@ -187176,24 +188645,6 @@
         "rarity": "Legendary"
       },
       {
-        "location": "Sump Captor",
-        "type": "Caustic Ravage",
-        "chance": 0.43,
-        "rarity": "Uncommon"
-      },
-      {
-        "location": "Sump Cataphract",
-        "type": "Caustic Ravage",
-        "chance": 0.43,
-        "rarity": "Uncommon"
-      },
-      {
-        "location": "Sump Grenadier",
-        "type": "Caustic Ravage",
-        "chance": 0.43,
-        "rarity": "Uncommon"
-      },
-      {
         "location": "Duviri/Endless: Tier 6 (Normal)",
         "type": "Ravage",
         "chance": 1.03,
@@ -187454,7 +188905,6 @@
     ],
     "tradable": true,
     "wikiAvailable": true,
-    "wikiaThumbnail": "https://wiki.warframe.com/images/RavageMod.png?9d2e2",
     "wikiaUrl": "https://wiki.warframe.com/w/Ravage",
     "transmutable": true,
     "introduced": {
@@ -187522,7 +188972,6 @@
     ],
     "tradable": true,
     "wikiAvailable": true,
-    "wikiaThumbnail": "https://wiki.warframe.com/images/RazorMortarMod.png?bc6e9",
     "wikiaUrl": "https://wiki.warframe.com/w/Razor_Mortar",
     "transmutable": false,
     "introduced": {
@@ -187584,7 +189033,6 @@
     ],
     "tradable": true,
     "wikiAvailable": true,
-    "wikiaThumbnail": "https://wiki.warframe.com/images/RazorMunitionsMod.png?8b135",
     "wikiaUrl": "https://wiki.warframe.com/w/Razor_Munitions",
     "transmutable": false,
     "introduced": {
@@ -187773,22 +189221,12 @@
     "levelStats": [
       {
         "stats": [
-          "+15% <DT_SLASH_COLOR>Slash"
+          "+25% <DT_SLASH_COLOR>Slash"
         ]
       },
       {
         "stats": [
-          "+30% <DT_SLASH_COLOR>Slash"
-        ]
-      },
-      {
-        "stats": [
-          "+45% <DT_SLASH_COLOR>Slash"
-        ]
-      },
-      {
-        "stats": [
-          "+60% <DT_SLASH_COLOR>Slash"
+          "+50% <DT_SLASH_COLOR>Slash"
         ]
       },
       {
@@ -187798,22 +189236,12 @@
       },
       {
         "stats": [
-          "+90% <DT_SLASH_COLOR>Slash"
+          "+100% <DT_SLASH_COLOR>Slash"
         ]
       },
       {
         "stats": [
-          "+105% <DT_SLASH_COLOR>Slash"
-        ]
-      },
-      {
-        "stats": [
-          "+120% <DT_SLASH_COLOR>Slash"
-        ]
-      },
-      {
-        "stats": [
-          "+135% <DT_SLASH_COLOR>Slash"
+          "+125% <DT_SLASH_COLOR>Slash"
         ]
       },
       {
@@ -187823,7 +189251,27 @@
       },
       {
         "stats": [
-          "+165% <DT_SLASH_COLOR>Slash"
+          "+175% <DT_SLASH_COLOR>Slash"
+        ]
+      },
+      {
+        "stats": [
+          "+200% <DT_SLASH_COLOR>Slash"
+        ]
+      },
+      {
+        "stats": [
+          "+225% <DT_SLASH_COLOR>Slash"
+        ]
+      },
+      {
+        "stats": [
+          "+250% <DT_SLASH_COLOR>Slash"
+        ]
+      },
+      {
+        "stats": [
+          "+275% <DT_SLASH_COLOR>Slash"
         ]
       }
     ],
@@ -187935,7 +189383,6 @@
     ],
     "tradable": true,
     "wikiAvailable": true,
-    "wikiaThumbnail": "https://wiki.warframe.com/images/RazorShotMod.png?d54b8",
     "wikiaUrl": "https://wiki.warframe.com/w/Razor_Shot",
     "transmutable": true,
     "introduced": {
@@ -187966,22 +189413,12 @@
     "levelStats": [
       {
         "stats": [
-          "+15% <DT_SLASH_COLOR>Slash"
+          "+25% <DT_SLASH_COLOR>Slash"
         ]
       },
       {
         "stats": [
-          "+30% <DT_SLASH_COLOR>Slash"
-        ]
-      },
-      {
-        "stats": [
-          "+45% <DT_SLASH_COLOR>Slash"
-        ]
-      },
-      {
-        "stats": [
-          "+60% <DT_SLASH_COLOR>Slash"
+          "+50% <DT_SLASH_COLOR>Slash"
         ]
       },
       {
@@ -187991,7 +189428,17 @@
       },
       {
         "stats": [
-          "+90% <DT_SLASH_COLOR>Slash"
+          "+100% <DT_SLASH_COLOR>Slash"
+        ]
+      },
+      {
+        "stats": [
+          "+125% <DT_SLASH_COLOR>Slash"
+        ]
+      },
+      {
+        "stats": [
+          "+150% <DT_SLASH_COLOR>Slash"
         ]
       }
     ],
@@ -188103,7 +189550,6 @@
     ],
     "tradable": true,
     "wikiAvailable": true,
-    "wikiaThumbnail": "https://wiki.warframe.com/images/RazorShotMod.png?d54b8",
     "wikiaUrl": "https://wiki.warframe.com/w/Razor_Shot",
     "transmutable": true,
     "introduced": {
@@ -188172,7 +189618,6 @@
     ],
     "tradable": true,
     "wikiAvailable": true,
-    "wikiaThumbnail": "https://wiki.warframe.com/images/RazorwingBlitzMod.png?74403",
     "wikiaUrl": "https://wiki.warframe.com/w/Razorwing_Blitz",
     "transmutable": false,
     "introduced": {
@@ -188319,24 +189764,6 @@
         "rarity": "Uncommon"
       },
       {
-        "location": "Sump Captor",
-        "type": "Caustic Reach",
-        "chance": 0.43,
-        "rarity": "Uncommon"
-      },
-      {
-        "location": "Sump Cataphract",
-        "type": "Caustic Reach",
-        "chance": 0.43,
-        "rarity": "Uncommon"
-      },
-      {
-        "location": "Sump Grenadier",
-        "type": "Caustic Reach",
-        "chance": 0.43,
-        "rarity": "Uncommon"
-      },
-      {
         "location": "Anu Brachiolyst",
         "type": "Sinister Reach",
         "chance": 0.47,
@@ -188819,7 +190246,6 @@
     ],
     "tradable": true,
     "wikiAvailable": true,
-    "wikiaThumbnail": "https://wiki.warframe.com/images/ReachMod.png?3bb77",
     "wikiaUrl": "https://wiki.warframe.com/w/Reach",
     "transmutable": true,
     "introduced": {
@@ -188957,24 +190383,6 @@
         "rarity": "Uncommon"
       },
       {
-        "location": "Sump Captor",
-        "type": "Caustic Reach",
-        "chance": 0.43,
-        "rarity": "Uncommon"
-      },
-      {
-        "location": "Sump Cataphract",
-        "type": "Caustic Reach",
-        "chance": 0.43,
-        "rarity": "Uncommon"
-      },
-      {
-        "location": "Sump Grenadier",
-        "type": "Caustic Reach",
-        "chance": 0.43,
-        "rarity": "Uncommon"
-      },
-      {
         "location": "Anu Brachiolyst",
         "type": "Sinister Reach",
         "chance": 0.47,
@@ -189457,7 +190865,6 @@
     ],
     "tradable": true,
     "wikiAvailable": true,
-    "wikiaThumbnail": "https://wiki.warframe.com/images/ReachMod.png?3bb77",
     "wikiaUrl": "https://wiki.warframe.com/w/Reach",
     "transmutable": true,
     "introduced": {
@@ -189526,7 +190933,6 @@
     ],
     "tradable": true,
     "wikiAvailable": true,
-    "wikiaThumbnail": "https://wiki.warframe.com/images/ReactiveStormMod.png?6bd05",
     "wikiaUrl": "https://wiki.warframe.com/w/Reactive_Storm",
     "transmutable": false,
     "introduced": {
@@ -189604,7 +191010,6 @@
     ],
     "tradable": true,
     "wikiAvailable": true,
-    "wikiaThumbnail": "https://wiki.warframe.com/images/ReadySteelMod.png?ddd9c",
     "wikiaUrl": "https://wiki.warframe.com/w/Ready_Steel",
     "transmutable": false,
     "introduced": {
@@ -189673,7 +191078,6 @@
     ],
     "tradable": true,
     "wikiAvailable": true,
-    "wikiaThumbnail": "https://wiki.warframe.com/images/ReapingChakramMod.png?e58b8",
     "wikiaUrl": "https://wiki.warframe.com/w/Reaping_Chakram",
     "transmutable": false,
     "introduced": {
@@ -189910,7 +191314,6 @@
     ],
     "tradable": true,
     "wikiAvailable": true,
-    "wikiaThumbnail": "https://wiki.warframe.com/images/ReapingSpiralMod.png?f73c2",
     "wikiaUrl": "https://wiki.warframe.com/w/Reaping_Spiral",
     "transmutable": true,
     "introduced": {
@@ -189982,7 +191385,6 @@
     ],
     "tradable": true,
     "wikiAvailable": true,
-    "wikiaThumbnail": "https://wiki.warframe.com/images/ReawakenMod.png?48a1e",
     "wikiaUrl": "https://wiki.warframe.com/w/Reawaken",
     "transmutable": false,
     "introduced": {
@@ -190073,7 +191475,6 @@
     ],
     "tradable": true,
     "wikiAvailable": true,
-    "wikiaThumbnail": "https://wiki.warframe.com/images/ReboundMod.png?a0878",
     "wikiaUrl": "https://wiki.warframe.com/w/Rebound",
     "transmutable": true,
     "introduced": {
@@ -190136,7 +191537,6 @@
     ],
     "tradable": true,
     "wikiAvailable": true,
-    "wikiaThumbnail": "https://wiki.warframe.com/images/RechargeBarrierMod.png?d1eb7",
     "wikiaUrl": "https://wiki.warframe.com/w/Recharge_Barrier",
     "transmutable": false,
     "introduced": {
@@ -190203,7 +191603,6 @@
     ],
     "tradable": true,
     "wikiAvailable": true,
-    "wikiaThumbnail": "https://wiki.warframe.com/images/RecoverMod.png?c4680",
     "wikiaUrl": "https://wiki.warframe.com/w/Recover",
     "transmutable": false,
     "introduced": {
@@ -190271,7 +191670,6 @@
     ],
     "tradable": true,
     "wikiAvailable": true,
-    "wikiaThumbnail": "https://wiki.warframe.com/images/RecrystalizeMod.png?f41b8",
     "wikiaUrl": "https://wiki.warframe.com/w/Recrystalize",
     "transmutable": false,
     "introduced": {
@@ -190335,7 +191733,6 @@
     ],
     "tradable": true,
     "wikiAvailable": true,
-    "wikiaThumbnail": "https://wiki.warframe.com/images/RecuperateMod.png?58edb",
     "wikiaUrl": "https://wiki.warframe.com/w/Recuperate",
     "transmutable": false,
     "introduced": {
@@ -190744,7 +192141,6 @@
     ],
     "tradable": true,
     "wikiAvailable": true,
-    "wikiaThumbnail": "https://wiki.warframe.com/images/RedirectionMod.png?e62e9",
     "wikiaUrl": "https://wiki.warframe.com/w/Redirection",
     "transmutable": true,
     "introduced": {
@@ -191503,7 +192899,6 @@
     ],
     "tradable": true,
     "wikiAvailable": true,
-    "wikiaThumbnail": "https://wiki.warframe.com/images/RedirectionMod.png?e62e9",
     "wikiaUrl": "https://wiki.warframe.com/w/Redirection",
     "transmutable": true,
     "introduced": {
@@ -191517,6 +192912,60 @@
       "date": "2012-10-25"
     },
     "releaseDate": "2012-10-25",
+    "isPrime": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Powersuits/Runner/RunnerRedlineAugmentCard",
+    "name": "Redline Barrage",
+    "polarity": "zenurik",
+    "rarity": "Rare",
+    "codexSecret": false,
+    "baseDrain": 6,
+    "fusionLimit": 3,
+    "compatName": "Gauss",
+    "type": "Warframe Mod",
+    "levelStats": [
+      {
+        "stats": [
+          "Redline Augment: Accumulate up to 20 energy bolts, 1/s and 2 per enemy run over. TAP to launch a quarter of bolts at enemies. HOLD to launch them all, ending Redline."
+        ]
+      },
+      {
+        "stats": [
+          "Redline Augment: Accumulate up to 25 energy bolts, 1/s and 2 per enemy run over. TAP to launch a quarter of bolts at enemies. HOLD to launch them all, ending Redline."
+        ]
+      },
+      {
+        "stats": [
+          "Redline Augment: Accumulate up to 30 energy bolts, 1/s and 2 per enemy run over. TAP to launch a quarter of bolts at enemies. HOLD to launch them all, ending Redline."
+        ]
+      },
+      {
+        "stats": [
+          "Redline Augment: Accumulate up to 35 energy bolts, 1/s and 2 per enemy run over. TAP to launch a quarter of bolts at enemies. HOLD to launch them all, ending Redline."
+        ]
+      }
+    ],
+    "imageName": "RunnerRedlineAugmentCard.jpg",
+    "category": "Mods",
+    "isAugment": true,
+    "tradable": true,
+    "wikiAvailable": true,
+    "wikiaUrl": "https://wiki.warframe.com/w/Redline_Barrage",
+    "transmutable": false,
+    "introduced": {
+      "name": "Update 45",
+      "url": "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
+      "aliases": [
+        "45",
+        "45.0",
+        "Warframe: Tau"
+      ],
+      "parent": "45",
+      "date": "2026-12-09"
+    },
+    "releaseDate": "2026-12-09",
     "isPrime": false,
     "masterable": false
   },
@@ -191570,7 +193019,6 @@
     ],
     "tradable": true,
     "wikiAvailable": true,
-    "wikiaThumbnail": "https://wiki.warframe.com/images/ReflectMod.png?5217c",
     "wikiaUrl": "https://wiki.warframe.com/w/Reflect",
     "transmutable": false,
     "introduced": {
@@ -191757,7 +193205,6 @@
     ],
     "tradable": true,
     "wikiAvailable": true,
-    "wikiaThumbnail": "https://wiki.warframe.com/images/ReflectionMod.png?01c07",
     "wikiaUrl": "https://wiki.warframe.com/w/Reflection",
     "transmutable": true,
     "introduced": {
@@ -192145,7 +193592,6 @@
     ],
     "tradable": true,
     "wikiAvailable": true,
-    "wikiaThumbnail": "https://wiki.warframe.com/images/ReflectionMod.png?01c07",
     "wikiaUrl": "https://wiki.warframe.com/w/Reflection",
     "transmutable": true,
     "introduced": {
@@ -195705,6 +197151,127 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Upgrades/Mods/Warframe/AvatarHealthRegenMaxMod",
+    "name": "Regenerating Vitality",
+    "polarity": "vazarin",
+    "rarity": "Uncommon",
+    "codexSecret": false,
+    "baseDrain": 2,
+    "fusionLimit": 10,
+    "compatName": "WARFRAME",
+    "type": "Warframe Mod",
+    "levelStats": [
+      {
+        "stats": [
+          "+7% Health",
+          "+2.3 Health Regen/s"
+        ]
+      },
+      {
+        "stats": [
+          "+14% Health",
+          "+4.5 Health Regen/s"
+        ]
+      },
+      {
+        "stats": [
+          "+20% Health",
+          "+6.8 Health Regen/s"
+        ]
+      },
+      {
+        "stats": [
+          "+27% Health",
+          "+9.1 Health Regen/s"
+        ]
+      },
+      {
+        "stats": [
+          "+34% Health",
+          "+11.4 Health Regen/s"
+        ]
+      },
+      {
+        "stats": [
+          "+41% Health",
+          "+13.6 Health Regen/s"
+        ]
+      },
+      {
+        "stats": [
+          "+48% Health",
+          "+15.9 Health Regen/s"
+        ]
+      },
+      {
+        "stats": [
+          "+54% Health",
+          "+18.2 Health Regen/s"
+        ]
+      },
+      {
+        "stats": [
+          "+61% Health",
+          "+20.4 Health Regen/s"
+        ]
+      },
+      {
+        "stats": [
+          "+68% Health",
+          "+22.7 Health Regen/s"
+        ]
+      },
+      {
+        "stats": [
+          "+75% Health",
+          "+25 Health Regen/s"
+        ]
+      }
+    ],
+    "imageName": "AvatarHealthRegenMaxMod.jpg",
+    "category": "Mods",
+    "isAugment": true,
+    "drops": [
+      {
+        "location": "Drowner Alkonost",
+        "type": "Regenerating Vitality",
+        "chance": 0.16,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Drowner Brachiolyst",
+        "type": "Regenerating Vitality",
+        "chance": 0.16,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Drowner Soldato",
+        "type": "Regenerating Vitality",
+        "chance": 0.16,
+        "rarity": "Rare"
+      }
+    ],
+    "tradable": true,
+    "wikiAvailable": true,
+    "wikiaThumbnail": "https://wiki.warframe.com/images/RegeneratingVitalityMod.png?d54b8",
+    "wikiaUrl": "https://wiki.warframe.com/w/Regenerating_Vitality",
+    "transmutable": false,
+    "introduced": {
+      "name": "Update 45",
+      "url": "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
+      "aliases": [
+        "45",
+        "45.0",
+        "Warframe: Tau"
+      ],
+      "parent": "45",
+      "date": "2026-12-09"
+    },
+    "releaseDate": "2026-12-09",
+    "isPrime": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Powersuits/Saryn/ShedAugmentCard",
     "name": "Regenerative Molt",
     "polarity": "zenurik",
@@ -196285,26 +197852,26 @@
     "levelStats": [
       {
         "stats": [
-          "+15% <DT_SLASH_COLOR>Slash",
-          "+20% <DT_PUNCTURE_COLOR>Puncture"
-        ]
-      },
-      {
-        "stats": [
-          "+30% <DT_SLASH_COLOR>Slash",
-          "+40% <DT_PUNCTURE_COLOR>Puncture"
+          "+22.5% <DT_SLASH_COLOR>Slash",
+          "+27.5% <DT_PUNCTURE_COLOR>Puncture"
         ]
       },
       {
         "stats": [
           "+45% <DT_SLASH_COLOR>Slash",
-          "+60% <DT_PUNCTURE_COLOR>Puncture"
+          "+55% <DT_PUNCTURE_COLOR>Puncture"
         ]
       },
       {
         "stats": [
-          "+60% <DT_SLASH_COLOR>Slash",
-          "+80% <DT_PUNCTURE_COLOR>Puncture"
+          "+67.5% <DT_SLASH_COLOR>Slash",
+          "+82.5% <DT_PUNCTURE_COLOR>Puncture"
+        ]
+      },
+      {
+        "stats": [
+          "+90% <DT_SLASH_COLOR>Slash",
+          "+110% <DT_PUNCTURE_COLOR>Puncture"
         ]
       }
     ],
@@ -199521,7 +201088,7 @@
     "polarity": "universal",
     "rarity": "Common",
     "codexSecret": true,
-    "baseDrain": 9,
+    "baseDrain": 0,
     "fusionLimit": 0,
     "upgradeEntries": [
       {
@@ -199530,7 +201097,7 @@
         "suffixTag": "cak",
         "upgradeValues": [
           {
-            "value": 0.01333,
+            "value": 0.02,
             "locTag": "|val|% <DT_PUNCTURE_COLOR>Puncture"
           }
         ]
@@ -199610,7 +201177,7 @@
         "suffixTag": "ton",
         "upgradeValues": [
           {
-            "value": 0.013333,
+            "value": 0.02,
             "locTag": "|val|% <DT_IMPACT_COLOR>Impact"
           }
         ]
@@ -199632,7 +201199,7 @@
         "suffixTag": "sus",
         "upgradeValues": [
           {
-            "value": 0.013333,
+            "value": 0.02,
             "locTag": "|val|% <DT_SLASH_COLOR>Slash"
           }
         ]
@@ -211821,22 +213388,12 @@
     "levelStats": [
       {
         "stats": [
-          "+15% <DT_IMPACT_COLOR>Impact"
+          "+25% <DT_IMPACT_COLOR>Impact"
         ]
       },
       {
         "stats": [
-          "+30% <DT_IMPACT_COLOR>Impact"
-        ]
-      },
-      {
-        "stats": [
-          "+45% <DT_IMPACT_COLOR>Impact"
-        ]
-      },
-      {
-        "stats": [
-          "+60% <DT_IMPACT_COLOR>Impact"
+          "+50% <DT_IMPACT_COLOR>Impact"
         ]
       },
       {
@@ -211846,22 +213403,12 @@
       },
       {
         "stats": [
-          "+90% <DT_IMPACT_COLOR>Impact"
+          "+100% <DT_IMPACT_COLOR>Impact"
         ]
       },
       {
         "stats": [
-          "+105% <DT_IMPACT_COLOR>Impact"
-        ]
-      },
-      {
-        "stats": [
-          "+120% <DT_IMPACT_COLOR>Impact"
-        ]
-      },
-      {
-        "stats": [
-          "+135% <DT_IMPACT_COLOR>Impact"
+          "+125% <DT_IMPACT_COLOR>Impact"
         ]
       },
       {
@@ -211871,7 +213418,27 @@
       },
       {
         "stats": [
-          "+165% <DT_IMPACT_COLOR>Impact"
+          "+175% <DT_IMPACT_COLOR>Impact"
+        ]
+      },
+      {
+        "stats": [
+          "+200% <DT_IMPACT_COLOR>Impact"
+        ]
+      },
+      {
+        "stats": [
+          "+225% <DT_IMPACT_COLOR>Impact"
+        ]
+      },
+      {
+        "stats": [
+          "+250% <DT_IMPACT_COLOR>Impact"
+        ]
+      },
+      {
+        "stats": [
+          "+275% <DT_IMPACT_COLOR>Impact"
         ]
       }
     ],
@@ -211966,22 +213533,12 @@
     "levelStats": [
       {
         "stats": [
-          "+15% <DT_IMPACT_COLOR>Impact"
+          "+25% <DT_IMPACT_COLOR>Impact"
         ]
       },
       {
         "stats": [
-          "+30% <DT_IMPACT_COLOR>Impact"
-        ]
-      },
-      {
-        "stats": [
-          "+45% <DT_IMPACT_COLOR>Impact"
-        ]
-      },
-      {
-        "stats": [
-          "+60% <DT_IMPACT_COLOR>Impact"
+          "+50% <DT_IMPACT_COLOR>Impact"
         ]
       },
       {
@@ -211991,7 +213548,17 @@
       },
       {
         "stats": [
-          "+90% <DT_IMPACT_COLOR>Impact"
+          "+100% <DT_IMPACT_COLOR>Impact"
+        ]
+      },
+      {
+        "stats": [
+          "+125% <DT_IMPACT_COLOR>Impact"
+        ]
+      },
+      {
+        "stats": [
+          "+150% <DT_IMPACT_COLOR>Impact"
         ]
       }
     ],
@@ -214820,22 +216387,12 @@
     "levelStats": [
       {
         "stats": [
-          "+15% <DT_SLASH_COLOR>Slash"
+          "+25% <DT_SLASH_COLOR>Slash"
         ]
       },
       {
         "stats": [
-          "+30% <DT_SLASH_COLOR>Slash"
-        ]
-      },
-      {
-        "stats": [
-          "+45% <DT_SLASH_COLOR>Slash"
-        ]
-      },
-      {
-        "stats": [
-          "+60% <DT_SLASH_COLOR>Slash"
+          "+50% <DT_SLASH_COLOR>Slash"
         ]
       },
       {
@@ -214845,22 +216402,12 @@
       },
       {
         "stats": [
-          "+90% <DT_SLASH_COLOR>Slash"
+          "+100% <DT_SLASH_COLOR>Slash"
         ]
       },
       {
         "stats": [
-          "+105% <DT_SLASH_COLOR>Slash"
-        ]
-      },
-      {
-        "stats": [
-          "+120% <DT_SLASH_COLOR>Slash"
-        ]
-      },
-      {
-        "stats": [
-          "+135% <DT_SLASH_COLOR>Slash"
+          "+125% <DT_SLASH_COLOR>Slash"
         ]
       },
       {
@@ -214870,7 +216417,27 @@
       },
       {
         "stats": [
-          "+165% <DT_SLASH_COLOR>Slash"
+          "+175% <DT_SLASH_COLOR>Slash"
+        ]
+      },
+      {
+        "stats": [
+          "+200% <DT_SLASH_COLOR>Slash"
+        ]
+      },
+      {
+        "stats": [
+          "+225% <DT_SLASH_COLOR>Slash"
+        ]
+      },
+      {
+        "stats": [
+          "+250% <DT_SLASH_COLOR>Slash"
+        ]
+      },
+      {
+        "stats": [
+          "+275% <DT_SLASH_COLOR>Slash"
         ]
       }
     ],
@@ -214971,22 +216538,12 @@
     "levelStats": [
       {
         "stats": [
-          "+15% <DT_SLASH_COLOR>Slash"
+          "+25% <DT_SLASH_COLOR>Slash"
         ]
       },
       {
         "stats": [
-          "+30% <DT_SLASH_COLOR>Slash"
-        ]
-      },
-      {
-        "stats": [
-          "+45% <DT_SLASH_COLOR>Slash"
-        ]
-      },
-      {
-        "stats": [
-          "+60% <DT_SLASH_COLOR>Slash"
+          "+50% <DT_SLASH_COLOR>Slash"
         ]
       },
       {
@@ -214996,7 +216553,17 @@
       },
       {
         "stats": [
-          "+90% <DT_SLASH_COLOR>Slash"
+          "+100% <DT_SLASH_COLOR>Slash"
+        ]
+      },
+      {
+        "stats": [
+          "+125% <DT_SLASH_COLOR>Slash"
+        ]
+      },
+      {
+        "stats": [
+          "+150% <DT_SLASH_COLOR>Slash"
         ]
       }
     ],
@@ -215237,37 +216804,37 @@
     "levelStats": [
       {
         "stats": [
-          "+15% <DT_IMPACT_COLOR>Impact",
+          "+20% <DT_IMPACT_COLOR>Impact",
           "+10% Status Chance"
         ]
       },
       {
         "stats": [
-          "+30% <DT_IMPACT_COLOR>Impact",
+          "+40% <DT_IMPACT_COLOR>Impact",
           "+20% Status Chance"
         ]
       },
       {
         "stats": [
-          "+45% <DT_IMPACT_COLOR>Impact",
+          "+60% <DT_IMPACT_COLOR>Impact",
           "+30% Status Chance"
         ]
       },
       {
         "stats": [
-          "+60% <DT_IMPACT_COLOR>Impact",
+          "+80% <DT_IMPACT_COLOR>Impact",
           "+40% Status Chance"
         ]
       },
       {
         "stats": [
-          "+75% <DT_IMPACT_COLOR>Impact",
+          "+100% <DT_IMPACT_COLOR>Impact",
           "+50% Status Chance"
         ]
       },
       {
         "stats": [
-          "+90% <DT_IMPACT_COLOR>Impact",
+          "+120% <DT_IMPACT_COLOR>Impact",
           "+60% Status Chance"
         ]
       }
@@ -215358,37 +216925,37 @@
     "levelStats": [
       {
         "stats": [
-          "+15% <DT_IMPACT_COLOR>Impact",
+          "+20% <DT_IMPACT_COLOR>Impact",
           "+10% Status Chance"
         ]
       },
       {
         "stats": [
-          "+30% <DT_IMPACT_COLOR>Impact",
+          "+40% <DT_IMPACT_COLOR>Impact",
           "+20% Status Chance"
         ]
       },
       {
         "stats": [
-          "+45% <DT_IMPACT_COLOR>Impact",
+          "+60% <DT_IMPACT_COLOR>Impact",
           "+30% Status Chance"
         ]
       },
       {
         "stats": [
-          "+60% <DT_IMPACT_COLOR>Impact",
+          "+80% <DT_IMPACT_COLOR>Impact",
           "+40% Status Chance"
         ]
       },
       {
         "stats": [
-          "+75% <DT_IMPACT_COLOR>Impact",
+          "+100% <DT_IMPACT_COLOR>Impact",
           "+50% Status Chance"
         ]
       },
       {
         "stats": [
-          "+90% <DT_IMPACT_COLOR>Impact",
+          "+120% <DT_IMPACT_COLOR>Impact",
           "+60% Status Chance"
         ]
       }
@@ -218417,6 +219984,594 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Upgrades/Mods/Archwing/Rifle/ArchwingWeaponTauDamageMod",
+    "name": "Sensate Barrel",
+    "polarity": "naramon",
+    "rarity": "Uncommon",
+    "codexSecret": false,
+    "baseDrain": 4,
+    "fusionLimit": 5,
+    "compatName": "Archgun",
+    "type": "Arch-Gun Mod",
+    "levelStats": [
+      {
+        "stats": [
+          "+20% <DT_SENTIENT_COLOR>Tau Damage"
+        ]
+      },
+      {
+        "stats": [
+          "+40% <DT_SENTIENT_COLOR>Tau Damage"
+        ]
+      },
+      {
+        "stats": [
+          "+60% <DT_SENTIENT_COLOR>Tau Damage"
+        ]
+      },
+      {
+        "stats": [
+          "+80% <DT_SENTIENT_COLOR>Tau Damage"
+        ]
+      },
+      {
+        "stats": [
+          "+100% <DT_SENTIENT_COLOR>Tau Damage"
+        ]
+      },
+      {
+        "stats": [
+          "+120% <DT_SENTIENT_COLOR>Tau Damage"
+        ]
+      }
+    ],
+    "imageName": "ArchwingWeaponElectricityDamageModRifle.jpg",
+    "category": "Mods",
+    "drops": [
+      {
+        "location": "Drowner Raknolyst",
+        "type": "Sensate Barrel",
+        "chance": 0.13,
+        "rarity": "Rare"
+      }
+    ],
+    "tradable": true,
+    "wikiAvailable": true,
+    "wikiaThumbnail": "https://wiki.warframe.com/images/SensateBarrelMod.png?d54b8",
+    "wikiaUrl": "https://wiki.warframe.com/w/Sensate_Barrel",
+    "transmutable": false,
+    "introduced": {
+      "name": "Update 45",
+      "url": "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
+      "aliases": [
+        "45",
+        "45.0",
+        "Warframe: Tau"
+      ],
+      "parent": "45",
+      "date": "2026-12-09"
+    },
+    "releaseDate": "2026-12-09",
+    "isPrime": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Mods/Sentinel/Kubrow/KubrowTauMod",
+    "name": "Sensate Claws",
+    "polarity": "naramon",
+    "rarity": "Rare",
+    "codexSecret": false,
+    "baseDrain": 4,
+    "fusionLimit": 5,
+    "compatName": "Claws",
+    "type": "Companion Mod",
+    "levelStats": [
+      {
+        "stats": [
+          "+15% <DT_SENTIENT_COLOR>Tau Damage"
+        ]
+      },
+      {
+        "stats": [
+          "+30% <DT_SENTIENT_COLOR>Tau Damage"
+        ]
+      },
+      {
+        "stats": [
+          "+45% <DT_SENTIENT_COLOR>Tau Damage"
+        ]
+      },
+      {
+        "stats": [
+          "+60% <DT_SENTIENT_COLOR>Tau Damage"
+        ]
+      },
+      {
+        "stats": [
+          "+75% <DT_SENTIENT_COLOR>Tau Damage"
+        ]
+      },
+      {
+        "stats": [
+          "+90% <DT_SENTIENT_COLOR>Tau Damage"
+        ]
+      }
+    ],
+    "imageName": "WeaponTauDamageModMods.jpg",
+    "category": "Mods",
+    "drops": [
+      {
+        "location": "Alliance Clotholyst",
+        "type": "Sensate Claws",
+        "chance": 0.02,
+        "rarity": "Legendary"
+      },
+      {
+        "location": "Drowner Aerofolis",
+        "type": "Sensate Claws",
+        "chance": 0.02,
+        "rarity": "Legendary"
+      },
+      {
+        "location": "Drowner Aeroglabe",
+        "type": "Sensate Claws",
+        "chance": 0.02,
+        "rarity": "Legendary"
+      },
+      {
+        "location": "Drowner Aerospira",
+        "type": "Sensate Claws",
+        "chance": 0.02,
+        "rarity": "Legendary"
+      },
+      {
+        "location": "Drowner Clotholyst",
+        "type": "Sensate Claws",
+        "chance": 0.02,
+        "rarity": "Legendary"
+      },
+      {
+        "location": "Drowner Raknolyst",
+        "type": "Sensate Claws",
+        "chance": 0.02,
+        "rarity": "Legendary"
+      },
+      {
+        "location": "Drowner Stevidact",
+        "type": "Sensate Claws",
+        "chance": 0.02,
+        "rarity": "Legendary"
+      }
+    ],
+    "tradable": true,
+    "wikiAvailable": true,
+    "wikiaThumbnail": "https://wiki.warframe.com/images/SensateClawsMod.png?cea74",
+    "wikiaUrl": "https://wiki.warframe.com/w/Sensate_Claws",
+    "transmutable": false,
+    "introduced": {
+      "name": "Update 45",
+      "url": "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
+      "aliases": [
+        "45",
+        "45.0",
+        "Warframe: Tau"
+      ],
+      "parent": "45",
+      "date": "2026-12-09"
+    },
+    "releaseDate": "2026-12-09",
+    "isPrime": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Mods/Archwing/Melee/ArchwingWeaponTauDamageMod",
+    "name": "Sensate Edge",
+    "polarity": "naramon",
+    "rarity": "Uncommon",
+    "codexSecret": false,
+    "baseDrain": 4,
+    "fusionLimit": 5,
+    "compatName": "Archmelee",
+    "type": "Arch-Melee Mod",
+    "levelStats": [
+      {
+        "stats": [
+          "+20% <DT_SENTIENT_COLOR>Tau Damage"
+        ]
+      },
+      {
+        "stats": [
+          "+40% <DT_SENTIENT_COLOR>Tau Damage"
+        ]
+      },
+      {
+        "stats": [
+          "+60% <DT_SENTIENT_COLOR>Tau Damage"
+        ]
+      },
+      {
+        "stats": [
+          "+80% <DT_SENTIENT_COLOR>Tau Damage"
+        ]
+      },
+      {
+        "stats": [
+          "+100% <DT_SENTIENT_COLOR>Tau Damage"
+        ]
+      },
+      {
+        "stats": [
+          "+120% <DT_SENTIENT_COLOR>Tau Damage"
+        ]
+      }
+    ],
+    "imageName": "ArchwingWeaponFireDamageModMelee.jpg",
+    "category": "Mods",
+    "drops": [
+      {
+        "location": "Drowner Aerofolis",
+        "type": "Sensate Edge",
+        "chance": 0.13,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Drowner Aeroglabe",
+        "type": "Sensate Edge",
+        "chance": 0.13,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Drowner Aerospira",
+        "type": "Sensate Edge",
+        "chance": 0.13,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Drowner Stevidact",
+        "type": "Sensate Edge",
+        "chance": 0.13,
+        "rarity": "Rare"
+      }
+    ],
+    "tradable": true,
+    "wikiAvailable": true,
+    "wikiaThumbnail": "https://wiki.warframe.com/images/SensateEdgeMod.png?d54b8",
+    "wikiaUrl": "https://wiki.warframe.com/w/Sensate_Edge",
+    "transmutable": false,
+    "introduced": {
+      "name": "Update 45",
+      "url": "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
+      "aliases": [
+        "45",
+        "45.0",
+        "Warframe: Tau"
+      ],
+      "parent": "45",
+      "date": "2026-12-09"
+    },
+    "releaseDate": "2026-12-09",
+    "isPrime": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Mods/Rifle/WeaponTauDamageMod",
+    "name": "Sensate Rounds",
+    "polarity": "naramon",
+    "rarity": "Uncommon",
+    "codexSecret": false,
+    "baseDrain": 6,
+    "fusionLimit": 5,
+    "compatName": "Rifle",
+    "type": "Primary Mod",
+    "levelStats": [
+      {
+        "stats": [
+          "+15% <DT_SENTIENT_COLOR>Tau Damage"
+        ]
+      },
+      {
+        "stats": [
+          "+30% <DT_SENTIENT_COLOR>Tau Damage"
+        ]
+      },
+      {
+        "stats": [
+          "+45% <DT_SENTIENT_COLOR>Tau Damage"
+        ]
+      },
+      {
+        "stats": [
+          "+60% <DT_SENTIENT_COLOR>Tau Damage"
+        ]
+      },
+      {
+        "stats": [
+          "+75% <DT_SENTIENT_COLOR>Tau Damage"
+        ]
+      },
+      {
+        "stats": [
+          "+90% <DT_SENTIENT_COLOR>Tau Damage"
+        ]
+      }
+    ],
+    "imageName": "WeaponTauDamageModMods.jpg",
+    "category": "Mods",
+    "drops": [
+      {
+        "location": "Alliance Clotholyst",
+        "type": "Sensate Rounds",
+        "chance": 0.13,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Drowner Clotholyst",
+        "type": "Sensate Rounds",
+        "chance": 0.13,
+        "rarity": "Rare"
+      }
+    ],
+    "tradable": true,
+    "wikiAvailable": true,
+    "wikiaThumbnail": "https://wiki.warframe.com/images/SensateRoundsMod.png?cea74",
+    "wikiaUrl": "https://wiki.warframe.com/w/Sensate_Rounds",
+    "transmutable": false,
+    "introduced": {
+      "name": "Update 45",
+      "url": "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
+      "aliases": [
+        "45",
+        "45.0",
+        "Warframe: Tau"
+      ],
+      "parent": "45",
+      "date": "2026-12-09"
+    },
+    "releaseDate": "2026-12-09",
+    "isPrime": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Mods/Shotgun/WeaponTauDamageMod",
+    "name": "Sensate Shell",
+    "polarity": "naramon",
+    "rarity": "Uncommon",
+    "codexSecret": false,
+    "baseDrain": 6,
+    "fusionLimit": 5,
+    "compatName": "Shotgun",
+    "type": "Shotgun Mod",
+    "levelStats": [
+      {
+        "stats": [
+          "+15% <DT_SENTIENT_COLOR>Tau Damage"
+        ]
+      },
+      {
+        "stats": [
+          "+30% <DT_SENTIENT_COLOR>Tau Damage"
+        ]
+      },
+      {
+        "stats": [
+          "+45% <DT_SENTIENT_COLOR>Tau Damage"
+        ]
+      },
+      {
+        "stats": [
+          "+60% <DT_SENTIENT_COLOR>Tau Damage"
+        ]
+      },
+      {
+        "stats": [
+          "+75% <DT_SENTIENT_COLOR>Tau Damage"
+        ]
+      },
+      {
+        "stats": [
+          "+90% <DT_SENTIENT_COLOR>Tau Damage"
+        ]
+      }
+    ],
+    "imageName": "WeaponTauDamageMod.jpg",
+    "category": "Mods",
+    "drops": [
+      {
+        "location": "Drowner Aerofolis",
+        "type": "Sensate Shell",
+        "chance": 0.13,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Drowner Aeroglabe",
+        "type": "Sensate Shell",
+        "chance": 0.13,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Drowner Aerospira",
+        "type": "Sensate Shell",
+        "chance": 0.13,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Drowner Stevidact",
+        "type": "Sensate Shell",
+        "chance": 0.13,
+        "rarity": "Rare"
+      }
+    ],
+    "tradable": true,
+    "wikiAvailable": true,
+    "wikiaThumbnail": "https://wiki.warframe.com/images/SensateShellMod.png?d54b8",
+    "wikiaUrl": "https://wiki.warframe.com/w/Sensate_Shell",
+    "transmutable": false,
+    "introduced": {
+      "name": "Update 45",
+      "url": "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
+      "aliases": [
+        "45",
+        "45.0",
+        "Warframe: Tau"
+      ],
+      "parent": "45",
+      "date": "2026-12-09"
+    },
+    "releaseDate": "2026-12-09",
+    "isPrime": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Mods/Pistol/WeaponTauDamageMod",
+    "name": "Sensate Shot",
+    "polarity": "naramon",
+    "rarity": "Uncommon",
+    "codexSecret": false,
+    "baseDrain": 6,
+    "fusionLimit": 5,
+    "compatName": "Pistol",
+    "type": "Secondary Mod",
+    "levelStats": [
+      {
+        "stats": [
+          "+15% <DT_SENTIENT_COLOR>Tau Damage"
+        ]
+      },
+      {
+        "stats": [
+          "+30% <DT_SENTIENT_COLOR>Tau Damage"
+        ]
+      },
+      {
+        "stats": [
+          "+45% <DT_SENTIENT_COLOR>Tau Damage"
+        ]
+      },
+      {
+        "stats": [
+          "+60% <DT_SENTIENT_COLOR>Tau Damage"
+        ]
+      },
+      {
+        "stats": [
+          "+75% <DT_SENTIENT_COLOR>Tau Damage"
+        ]
+      },
+      {
+        "stats": [
+          "+90% <DT_SENTIENT_COLOR>Tau Damage"
+        ]
+      }
+    ],
+    "imageName": "WeaponTauDamageModMods.jpg",
+    "category": "Mods",
+    "drops": [
+      {
+        "location": "Drowner Raknolyst",
+        "type": "Sensate Shot",
+        "chance": 0.13,
+        "rarity": "Rare"
+      }
+    ],
+    "tradable": true,
+    "wikiAvailable": true,
+    "wikiaThumbnail": "https://wiki.warframe.com/images/SensateShotMod.png?d54b8",
+    "wikiaUrl": "https://wiki.warframe.com/w/Sensate_Shot",
+    "transmutable": false,
+    "introduced": {
+      "name": "Update 45",
+      "url": "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
+      "aliases": [
+        "45",
+        "45.0",
+        "Warframe: Tau"
+      ],
+      "parent": "45",
+      "date": "2026-12-09"
+    },
+    "releaseDate": "2026-12-09",
+    "isPrime": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Mods/Melee/WeaponTauDamageMod",
+    "name": "Sensate Strike",
+    "polarity": "naramon",
+    "rarity": "Uncommon",
+    "codexSecret": false,
+    "baseDrain": 6,
+    "fusionLimit": 5,
+    "compatName": "Melee",
+    "type": "Melee Mod",
+    "levelStats": [
+      {
+        "stats": [
+          "+15% <DT_SENTIENT_COLOR>Tau Damage"
+        ]
+      },
+      {
+        "stats": [
+          "+30% <DT_SENTIENT_COLOR>Tau Damage"
+        ]
+      },
+      {
+        "stats": [
+          "+45% <DT_SENTIENT_COLOR>Tau Damage"
+        ]
+      },
+      {
+        "stats": [
+          "+60% <DT_SENTIENT_COLOR>Tau Damage"
+        ]
+      },
+      {
+        "stats": [
+          "+75% <DT_SENTIENT_COLOR>Tau Damage"
+        ]
+      },
+      {
+        "stats": [
+          "+90% <DT_SENTIENT_COLOR>Tau Damage"
+        ]
+      }
+    ],
+    "imageName": "WeaponTauDamageModMods.jpg",
+    "category": "Mods",
+    "drops": [
+      {
+        "location": "Alliance Clotholyst",
+        "type": "Sensate Strike",
+        "chance": 0.13,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Drowner Clotholyst",
+        "type": "Sensate Strike",
+        "chance": 0.13,
+        "rarity": "Rare"
+      }
+    ],
+    "tradable": true,
+    "wikiAvailable": true,
+    "wikiaThumbnail": "https://wiki.warframe.com/images/SensateStrikeMod.png?d54b8",
+    "wikiaUrl": "https://wiki.warframe.com/w/Sensate_Strike",
+    "transmutable": false,
+    "introduced": {
+      "name": "Update 45",
+      "url": "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
+      "aliases": [
+        "45",
+        "45.0",
+        "Warframe: Tau"
+      ],
+      "parent": "45",
+      "date": "2026-12-09"
+    },
+    "releaseDate": "2026-12-09",
+    "isPrime": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Upgrades/Mods/Rifle/Event/Nightwave/NightwaveBattacorAugmentMod",
     "name": "Sentient Barrage",
     "polarity": "madurai",
@@ -218731,6 +220886,91 @@
       "date": "2023-05-24"
     },
     "releaseDate": "2023-05-24",
+    "isPrime": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Mods/Aura/PlayerOvershieldMaxAuraMod",
+    "name": "Sentient Training",
+    "polarity": "vazarin",
+    "rarity": "Uncommon",
+    "codexSecret": false,
+    "baseDrain": -2,
+    "fusionLimit": 5,
+    "compatName": "AURA",
+    "type": "Warframe Mod",
+    "levelStats": [
+      {
+        "stats": [
+          "Squad Receives +10% Overshield Capacity"
+        ]
+      },
+      {
+        "stats": [
+          "Squad Receives +20% Overshield Capacity"
+        ]
+      },
+      {
+        "stats": [
+          "Squad Receives +30% Overshield Capacity"
+        ]
+      },
+      {
+        "stats": [
+          "Squad Receives +40% Overshield Capacity"
+        ]
+      },
+      {
+        "stats": [
+          "Squad Receives +50% Overshield Capacity"
+        ]
+      },
+      {
+        "stats": [
+          "Squad Receives +60% Overshield Capacity"
+        ]
+      }
+    ],
+    "imageName": "PlayerOvershieldMaxAuraMod.jpg",
+    "category": "Mods",
+    "isAugment": true,
+    "drops": [
+      {
+        "location": "Drowner Alkonost",
+        "type": "Sentient Training",
+        "chance": 0.16,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Drowner Brachiolyst",
+        "type": "Sentient Training",
+        "chance": 0.16,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Drowner Soldato",
+        "type": "Sentient Training",
+        "chance": 0.16,
+        "rarity": "Rare"
+      }
+    ],
+    "tradable": true,
+    "wikiAvailable": true,
+    "wikiaThumbnail": "https://wiki.warframe.com/images/SentientTrainingMod.png?d54b8",
+    "wikiaUrl": "https://wiki.warframe.com/w/Sentient_Training",
+    "transmutable": false,
+    "introduced": {
+      "name": "Update 45",
+      "url": "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
+      "aliases": [
+        "45",
+        "45.0",
+        "Warframe: Tau"
+      ],
+      "parent": "45",
+      "date": "2026-12-09"
+    },
+    "releaseDate": "2026-12-09",
     "isPrime": false,
     "masterable": false
   },
@@ -227917,7 +230157,7 @@
     "polarity": "universal",
     "rarity": "Common",
     "codexSecret": true,
-    "baseDrain": 9,
+    "baseDrain": 0,
     "fusionLimit": 0,
     "upgradeEntries": [
       {
@@ -227926,7 +230166,7 @@
         "suffixTag": "cak",
         "upgradeValues": [
           {
-            "value": 0.01333,
+            "value": 0.02,
             "locTag": "|val|% <DT_PUNCTURE_COLOR>Puncture"
           }
         ]
@@ -228006,7 +230246,7 @@
         "suffixTag": "ton",
         "upgradeValues": [
           {
-            "value": 0.013333,
+            "value": 0.02,
             "locTag": "|val|% <DT_IMPACT_COLOR>Impact"
           }
         ]
@@ -228028,7 +230268,7 @@
         "suffixTag": "sus",
         "upgradeValues": [
           {
-            "value": 0.013333,
+            "value": 0.02,
             "locTag": "|val|% <DT_SLASH_COLOR>Slash"
           }
         ]
@@ -239726,22 +241966,12 @@
     "levelStats": [
       {
         "stats": [
-          "+15% <DT_SLASH_COLOR>Slash"
+          "+25% <DT_SLASH_COLOR>Slash"
         ]
       },
       {
         "stats": [
-          "+30% <DT_SLASH_COLOR>Slash"
-        ]
-      },
-      {
-        "stats": [
-          "+45% <DT_SLASH_COLOR>Slash"
-        ]
-      },
-      {
-        "stats": [
-          "+60% <DT_SLASH_COLOR>Slash"
+          "+50% <DT_SLASH_COLOR>Slash"
         ]
       },
       {
@@ -239751,22 +241981,12 @@
       },
       {
         "stats": [
-          "+90% <DT_SLASH_COLOR>Slash"
+          "+100% <DT_SLASH_COLOR>Slash"
         ]
       },
       {
         "stats": [
-          "+105% <DT_SLASH_COLOR>Slash"
-        ]
-      },
-      {
-        "stats": [
-          "+120% <DT_SLASH_COLOR>Slash"
-        ]
-      },
-      {
-        "stats": [
-          "+135% <DT_SLASH_COLOR>Slash"
+          "+125% <DT_SLASH_COLOR>Slash"
         ]
       },
       {
@@ -239776,7 +241996,27 @@
       },
       {
         "stats": [
-          "+165% <DT_SLASH_COLOR>Slash"
+          "+175% <DT_SLASH_COLOR>Slash"
+        ]
+      },
+      {
+        "stats": [
+          "+200% <DT_SLASH_COLOR>Slash"
+        ]
+      },
+      {
+        "stats": [
+          "+225% <DT_SLASH_COLOR>Slash"
+        ]
+      },
+      {
+        "stats": [
+          "+250% <DT_SLASH_COLOR>Slash"
+        ]
+      },
+      {
+        "stats": [
+          "+275% <DT_SLASH_COLOR>Slash"
         ]
       }
     ],
@@ -240201,22 +242441,12 @@
     "levelStats": [
       {
         "stats": [
-          "+15% <DT_SLASH_COLOR>Slash"
+          "+25% <DT_SLASH_COLOR>Slash"
         ]
       },
       {
         "stats": [
-          "+30% <DT_SLASH_COLOR>Slash"
-        ]
-      },
-      {
-        "stats": [
-          "+45% <DT_SLASH_COLOR>Slash"
-        ]
-      },
-      {
-        "stats": [
-          "+60% <DT_SLASH_COLOR>Slash"
+          "+50% <DT_SLASH_COLOR>Slash"
         ]
       },
       {
@@ -240226,7 +242456,17 @@
       },
       {
         "stats": [
-          "+90% <DT_SLASH_COLOR>Slash"
+          "+100% <DT_SLASH_COLOR>Slash"
+        ]
+      },
+      {
+        "stats": [
+          "+125% <DT_SLASH_COLOR>Slash"
+        ]
+      },
+      {
+        "stats": [
+          "+150% <DT_SLASH_COLOR>Slash"
         ]
       }
     ],
@@ -257966,22 +260206,12 @@
     "levelStats": [
       {
         "stats": [
-          "+15% <DT_PUNCTURE_COLOR>Puncture"
+          "+25% <DT_PUNCTURE_COLOR>Puncture"
         ]
       },
       {
         "stats": [
-          "+30% <DT_PUNCTURE_COLOR>Puncture"
-        ]
-      },
-      {
-        "stats": [
-          "+45% <DT_PUNCTURE_COLOR>Puncture"
-        ]
-      },
-      {
-        "stats": [
-          "+60% <DT_PUNCTURE_COLOR>Puncture"
+          "+50% <DT_PUNCTURE_COLOR>Puncture"
         ]
       },
       {
@@ -257991,22 +260221,12 @@
       },
       {
         "stats": [
-          "+90% <DT_PUNCTURE_COLOR>Puncture"
+          "+100% <DT_PUNCTURE_COLOR>Puncture"
         ]
       },
       {
         "stats": [
-          "+105% <DT_PUNCTURE_COLOR>Puncture"
-        ]
-      },
-      {
-        "stats": [
-          "+120% <DT_PUNCTURE_COLOR>Puncture"
-        ]
-      },
-      {
-        "stats": [
-          "+135% <DT_PUNCTURE_COLOR>Puncture"
+          "+125% <DT_PUNCTURE_COLOR>Puncture"
         ]
       },
       {
@@ -258016,7 +260236,27 @@
       },
       {
         "stats": [
-          "+165% <DT_PUNCTURE_COLOR>Puncture"
+          "+175% <DT_PUNCTURE_COLOR>Puncture"
+        ]
+      },
+      {
+        "stats": [
+          "+200% <DT_PUNCTURE_COLOR>Puncture"
+        ]
+      },
+      {
+        "stats": [
+          "+225% <DT_PUNCTURE_COLOR>Puncture"
+        ]
+      },
+      {
+        "stats": [
+          "+250% <DT_PUNCTURE_COLOR>Puncture"
+        ]
+      },
+      {
+        "stats": [
+          "+275% <DT_PUNCTURE_COLOR>Puncture"
         ]
       }
     ],
@@ -258092,22 +260332,12 @@
     "levelStats": [
       {
         "stats": [
-          "+15% <DT_PUNCTURE_COLOR>Puncture"
+          "+25% <DT_PUNCTURE_COLOR>Puncture"
         ]
       },
       {
         "stats": [
-          "+30% <DT_PUNCTURE_COLOR>Puncture"
-        ]
-      },
-      {
-        "stats": [
-          "+45% <DT_PUNCTURE_COLOR>Puncture"
-        ]
-      },
-      {
-        "stats": [
-          "+60% <DT_PUNCTURE_COLOR>Puncture"
+          "+50% <DT_PUNCTURE_COLOR>Puncture"
         ]
       },
       {
@@ -258117,7 +260347,17 @@
       },
       {
         "stats": [
-          "+90% <DT_PUNCTURE_COLOR>Puncture"
+          "+100% <DT_PUNCTURE_COLOR>Puncture"
+        ]
+      },
+      {
+        "stats": [
+          "+125% <DT_PUNCTURE_COLOR>Puncture"
+        ]
+      },
+      {
+        "stats": [
+          "+150% <DT_PUNCTURE_COLOR>Puncture"
         ]
       }
     ],
@@ -259656,32 +261896,38 @@
     "levelStats": [
       {
         "stats": [
-          "+20% <DT_SLASH_COLOR>Slash"
+          "+30% <DT_SLASH_COLOR>Slash",
+          "+7.5% Status Duration"
         ]
       },
       {
         "stats": [
-          "+40% <DT_SLASH_COLOR>Slash"
+          "+60% <DT_SLASH_COLOR>Slash",
+          "+15% Status Duration"
         ]
       },
       {
         "stats": [
-          "+60% <DT_SLASH_COLOR>Slash"
+          "+90% <DT_SLASH_COLOR>Slash",
+          "+22.5% Status Duration"
         ]
       },
       {
         "stats": [
-          "+80% <DT_SLASH_COLOR>Slash"
+          "+120% <DT_SLASH_COLOR>Slash",
+          "+30% Status Duration"
         ]
       },
       {
         "stats": [
-          "+100% <DT_SLASH_COLOR>Slash"
+          "+150% <DT_SLASH_COLOR>Slash",
+          "+37.5% Status Duration"
         ]
       },
       {
         "stats": [
-          "+120% <DT_SLASH_COLOR>Slash"
+          "+180% <DT_SLASH_COLOR>Slash",
+          "+45% Status Duration"
         ]
       }
     ],
@@ -272931,67 +275177,67 @@
       {
         "stats": [
           "+9% Armor",
-          "+1% <DT_SENTIENT>Tau Resistance"
+          "+1% <DT_SENTIENT_COLOR>Tau Resistance"
         ]
       },
       {
         "stats": [
           "+18% Armor",
-          "+2% <DT_SENTIENT>Tau Resistance"
+          "+2% <DT_SENTIENT_COLOR>Tau Resistance"
         ]
       },
       {
         "stats": [
           "+27% Armor",
-          "+3% <DT_SENTIENT>Tau Resistance"
+          "+3% <DT_SENTIENT_COLOR>Tau Resistance"
         ]
       },
       {
         "stats": [
           "+36% Armor",
-          "+4% <DT_SENTIENT>Tau Resistance"
+          "+4% <DT_SENTIENT_COLOR>Tau Resistance"
         ]
       },
       {
         "stats": [
           "+45% Armor",
-          "+5% <DT_SENTIENT>Tau Resistance"
+          "+5% <DT_SENTIENT_COLOR>Tau Resistance"
         ]
       },
       {
         "stats": [
           "+55% Armor",
-          "+6% <DT_SENTIENT>Tau Resistance"
+          "+6% <DT_SENTIENT_COLOR>Tau Resistance"
         ]
       },
       {
         "stats": [
           "+64% Armor",
-          "+7% <DT_SENTIENT>Tau Resistance"
+          "+7% <DT_SENTIENT_COLOR>Tau Resistance"
         ]
       },
       {
         "stats": [
           "+73% Armor",
-          "+8% <DT_SENTIENT>Tau Resistance"
+          "+8% <DT_SENTIENT_COLOR>Tau Resistance"
         ]
       },
       {
         "stats": [
           "+82% Armor",
-          "+9% <DT_SENTIENT>Tau Resistance"
+          "+9% <DT_SENTIENT_COLOR>Tau Resistance"
         ]
       },
       {
         "stats": [
           "+91% Armor",
-          "+10% <DT_SENTIENT>Tau Resistance"
+          "+10% <DT_SENTIENT_COLOR>Tau Resistance"
         ]
       },
       {
         "stats": [
           "+100% Armor",
-          "+11% <DT_SENTIENT>Tau Resistance"
+          "+11% <DT_SENTIENT_COLOR>Tau Resistance"
         ]
       }
     ],
@@ -273045,67 +275291,67 @@
       {
         "stats": [
           "+4% Ability Strength",
-          "+1% <DT_SENTIENT>Tau Resistance"
+          "+1% <DT_SENTIENT_COLOR>Tau Resistance"
         ]
       },
       {
         "stats": [
           "+8% Ability Strength",
-          "+2% <DT_SENTIENT>Tau Resistance"
+          "+2% <DT_SENTIENT_COLOR>Tau Resistance"
         ]
       },
       {
         "stats": [
           "+12% Ability Strength",
-          "+3% <DT_SENTIENT>Tau Resistance"
+          "+3% <DT_SENTIENT_COLOR>Tau Resistance"
         ]
       },
       {
         "stats": [
           "+16% Ability Strength",
-          "+4% <DT_SENTIENT>Tau Resistance"
+          "+4% <DT_SENTIENT_COLOR>Tau Resistance"
         ]
       },
       {
         "stats": [
           "+20% Ability Strength",
-          "+5% <DT_SENTIENT>Tau Resistance"
+          "+5% <DT_SENTIENT_COLOR>Tau Resistance"
         ]
       },
       {
         "stats": [
           "+24% Ability Strength",
-          "+6% <DT_SENTIENT>Tau Resistance"
+          "+6% <DT_SENTIENT_COLOR>Tau Resistance"
         ]
       },
       {
         "stats": [
           "+28% Ability Strength",
-          "+7% <DT_SENTIENT>Tau Resistance"
+          "+7% <DT_SENTIENT_COLOR>Tau Resistance"
         ]
       },
       {
         "stats": [
           "+32% Ability Strength",
-          "+8% <DT_SENTIENT>Tau Resistance"
+          "+8% <DT_SENTIENT_COLOR>Tau Resistance"
         ]
       },
       {
         "stats": [
           "+36% Ability Strength",
-          "+9% <DT_SENTIENT>Tau Resistance"
+          "+9% <DT_SENTIENT_COLOR>Tau Resistance"
         ]
       },
       {
         "stats": [
           "+40% Ability Strength",
-          "+10% <DT_SENTIENT>Tau Resistance"
+          "+10% <DT_SENTIENT_COLOR>Tau Resistance"
         ]
       },
       {
         "stats": [
           "+44% Ability Strength",
-          "+11% <DT_SENTIENT>Tau Resistance"
+          "+11% <DT_SENTIENT_COLOR>Tau Resistance"
         ]
       }
     ],
@@ -273159,67 +275405,67 @@
       {
         "stats": [
           "+9% Health",
-          "+1% <DT_SENTIENT>Tau Resistance"
+          "+1% <DT_SENTIENT_COLOR>Tau Resistance"
         ]
       },
       {
         "stats": [
           "+18% Health",
-          "+2% <DT_SENTIENT>Tau Resistance"
+          "+2% <DT_SENTIENT_COLOR>Tau Resistance"
         ]
       },
       {
         "stats": [
           "+27% Health",
-          "+3% <DT_SENTIENT>Tau Resistance"
+          "+3% <DT_SENTIENT_COLOR>Tau Resistance"
         ]
       },
       {
         "stats": [
           "+36% Health",
-          "+4% <DT_SENTIENT>Tau Resistance"
+          "+4% <DT_SENTIENT_COLOR>Tau Resistance"
         ]
       },
       {
         "stats": [
           "+45% Health",
-          "+5% <DT_SENTIENT>Tau Resistance"
+          "+5% <DT_SENTIENT_COLOR>Tau Resistance"
         ]
       },
       {
         "stats": [
           "+55% Health",
-          "+6% <DT_SENTIENT>Tau Resistance"
+          "+6% <DT_SENTIENT_COLOR>Tau Resistance"
         ]
       },
       {
         "stats": [
           "+64% Health",
-          "+7% <DT_SENTIENT>Tau Resistance"
+          "+7% <DT_SENTIENT_COLOR>Tau Resistance"
         ]
       },
       {
         "stats": [
           "+73% Health",
-          "+8% <DT_SENTIENT>Tau Resistance"
+          "+8% <DT_SENTIENT_COLOR>Tau Resistance"
         ]
       },
       {
         "stats": [
           "+82% Health",
-          "+9% <DT_SENTIENT>Tau Resistance"
+          "+9% <DT_SENTIENT_COLOR>Tau Resistance"
         ]
       },
       {
         "stats": [
           "+91% Health",
-          "+10% <DT_SENTIENT>Tau Resistance"
+          "+10% <DT_SENTIENT_COLOR>Tau Resistance"
         ]
       },
       {
         "stats": [
           "+100% Health",
-          "+11% <DT_SENTIENT>Tau Resistance"
+          "+11% <DT_SENTIENT_COLOR>Tau Resistance"
         ]
       }
     ],
@@ -273349,6 +275595,61 @@
     "imageName": "FocusIcon62.jpg",
     "category": "Mods",
     "tradable": false,
+    "isPrime": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Powersuits/Sandman/SandmanPassiveAugmentCard",
+    "name": "Undying Rampage",
+    "polarity": "zenurik",
+    "rarity": "Rare",
+    "codexSecret": false,
+    "baseDrain": 6,
+    "fusionLimit": 3,
+    "compatName": "Inaros",
+    "type": "Warframe Mod",
+    "levelStats": [
+      {
+        "stats": [
+          "Passive Augment: on Melee Kill, Inaros sacrifices <LOWER_IS_BETTER>2% Max Health to gain 10% Melee Damage. On Bleedout, the revive meter is refilled by the amount of Health sacrificed."
+        ]
+      },
+      {
+        "stats": [
+          "Passive Augment: on Melee Kill, Inaros sacrifices <LOWER_IS_BETTER>2% Max Health to gain 13% Melee Damage. On Bleedout, the revive meter is refilled by the amount of Health sacrificed."
+        ]
+      },
+      {
+        "stats": [
+          "Passive Augment: on Melee Kill, Inaros sacrifices <LOWER_IS_BETTER>2% Max Health to gain 16% Melee Damage. On Bleedout, the revive meter is refilled by the amount of Health sacrificed."
+        ]
+      },
+      {
+        "stats": [
+          "Passive Augment: on Melee Kill, Inaros sacrifices <LOWER_IS_BETTER>2% Max Health to gain 20% Melee Damage. On Bleedout, the revive meter is refilled by the amount of Health sacrificed."
+        ]
+      }
+    ],
+    "imageName": "SandmanPassiveAugmentCard.jpg",
+    "category": "Mods",
+    "isAugment": true,
+    "tradable": true,
+    "wikiAvailable": true,
+    "wikiaThumbnail": "https://wiki.warframe.com/images/UndyingRampageMod.png?d54b8",
+    "wikiaUrl": "https://wiki.warframe.com/w/Undying_Rampage",
+    "transmutable": false,
+    "introduced": {
+      "name": "Update 45",
+      "url": "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
+      "aliases": [
+        "45",
+        "45.0",
+        "Warframe: Tau"
+      ],
+      "parent": "45",
+      "date": "2026-12-09"
+    },
+    "releaseDate": "2026-12-09",
     "isPrime": false,
     "masterable": false
   },
@@ -274024,7 +276325,7 @@
     "polarity": "universal",
     "rarity": "Common",
     "codexSecret": true,
-    "baseDrain": 9,
+    "baseDrain": 0,
     "fusionLimit": 0,
     "excludeFromCodex": true,
     "upgradeEntries": [
@@ -274052,7 +276353,7 @@
     "polarity": "universal",
     "rarity": "Common",
     "codexSecret": true,
-    "baseDrain": 9,
+    "baseDrain": 0,
     "fusionLimit": 0,
     "excludeFromCodex": true,
     "upgradeEntries": [
@@ -274080,7 +276381,7 @@
     "polarity": "universal",
     "rarity": "Common",
     "codexSecret": true,
-    "baseDrain": 9,
+    "baseDrain": 0,
     "fusionLimit": 0,
     "excludeFromCodex": true,
     "upgradeEntries": [
@@ -274109,7 +276410,7 @@
     "polarity": "universal",
     "rarity": "Common",
     "codexSecret": true,
-    "baseDrain": 9,
+    "baseDrain": 0,
     "fusionLimit": 0,
     "excludeFromCodex": true,
     "upgradeEntries": [
@@ -274138,7 +276439,7 @@
     "polarity": "universal",
     "rarity": "Common",
     "codexSecret": true,
-    "baseDrain": 9,
+    "baseDrain": 0,
     "fusionLimit": 0,
     "excludeFromCodex": true,
     "upgradeEntries": [
@@ -274167,7 +276468,7 @@
     "polarity": "universal",
     "rarity": "Common",
     "codexSecret": true,
-    "baseDrain": 9,
+    "baseDrain": 0,
     "fusionLimit": 0,
     "excludeFromCodex": true,
     "upgradeEntries": [
@@ -274196,7 +276497,7 @@
     "polarity": "universal",
     "rarity": "Common",
     "codexSecret": true,
-    "baseDrain": 9,
+    "baseDrain": 0,
     "fusionLimit": 0,
     "excludeFromCodex": true,
     "upgradeEntries": [
@@ -274225,7 +276526,7 @@
     "polarity": "universal",
     "rarity": "Common",
     "codexSecret": true,
-    "baseDrain": 9,
+    "baseDrain": 0,
     "fusionLimit": 0,
     "excludeFromCodex": true,
     "upgradeEntries": [
@@ -274254,7 +276555,7 @@
     "polarity": "universal",
     "rarity": "Common",
     "codexSecret": true,
-    "baseDrain": 9,
+    "baseDrain": 0,
     "fusionLimit": 0,
     "excludeFromCodex": true,
     "upgradeEntries": [
@@ -274283,7 +276584,7 @@
     "polarity": "universal",
     "rarity": "Common",
     "codexSecret": true,
-    "baseDrain": 9,
+    "baseDrain": 0,
     "fusionLimit": 0,
     "excludeFromCodex": true,
     "upgradeEntries": [
@@ -287226,7 +289527,7 @@
     "polarity": "universal",
     "rarity": "Common",
     "codexSecret": true,
-    "baseDrain": 9,
+    "baseDrain": 0,
     "fusionLimit": 0,
     "upgradeEntries": [
       {
@@ -287246,7 +289547,7 @@
         "suffixTag": "cak",
         "upgradeValues": [
           {
-            "value": 0.0133,
+            "value": 0.02,
             "locTag": "|val|% <DT_PUNCTURE_COLOR>Puncture"
           }
         ]
@@ -287257,7 +289558,7 @@
         "suffixTag": "ton",
         "upgradeValues": [
           {
-            "value": 0.0133,
+            "value": 0.02,
             "locTag": "|val|% <DT_IMPACT_COLOR>Impact"
           }
         ]
@@ -287268,7 +289569,7 @@
         "suffixTag": "sus",
         "upgradeValues": [
           {
-            "value": 0.0133,
+            "value": 0.02,
             "locTag": "|val|% <DT_SLASH_COLOR>Slash"
           }
         ]
@@ -297855,22 +300156,12 @@
     "levelStats": [
       {
         "stats": [
-          "+15% <DT_SLASH_COLOR>Slash"
+          "+25% <DT_SLASH_COLOR>Slash"
         ]
       },
       {
         "stats": [
-          "+30% <DT_SLASH_COLOR>Slash"
-        ]
-      },
-      {
-        "stats": [
-          "+45% <DT_SLASH_COLOR>Slash"
-        ]
-      },
-      {
-        "stats": [
-          "+60% <DT_SLASH_COLOR>Slash"
+          "+50% <DT_SLASH_COLOR>Slash"
         ]
       },
       {
@@ -297880,7 +300171,17 @@
       },
       {
         "stats": [
-          "+90% <DT_SLASH_COLOR>Slash"
+          "+100% <DT_SLASH_COLOR>Slash"
+        ]
+      },
+      {
+        "stats": [
+          "+125% <DT_SLASH_COLOR>Slash"
+        ]
+      },
+      {
+        "stats": [
+          "+150% <DT_SLASH_COLOR>Slash"
         ]
       }
     ],

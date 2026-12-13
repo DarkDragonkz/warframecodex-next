@@ -23,6 +23,9 @@
       0,
       0,
       0,
+      0,
+      0,
+      0,
       0
     ],
     "totalDamage": 435.99997,
@@ -34,7 +37,7 @@
     "masteryReq": 3,
     "productCategory": "SpaceMelee",
     "slot": 5,
-    "omegaAttenuation": 0.5,
+    "omegaAttenuation": 1.2,
     "blockingAngle": 90,
     "comboDuration": 5,
     "followThrough": 0.69999999,
@@ -131,7 +134,7 @@
       "parent": "18.15",
       "date": "2016-07-08"
     },
-    "disposition": 1,
+    "disposition": 4,
     "releaseDate": "2016-07-08",
     "isPrime": false,
     "masterable": true
@@ -160,6 +163,9 @@
       0,
       0,
       0,
+      0,
+      0,
+      0,
       0
     ],
     "totalDamage": 376,
@@ -171,7 +177,7 @@
     "masteryReq": 8,
     "productCategory": "SpaceMelee",
     "slot": 5,
-    "omegaAttenuation": 0.5,
+    "omegaAttenuation": 1.2,
     "blockingAngle": 90,
     "comboDuration": 5,
     "followThrough": 0.69999999,
@@ -266,7 +272,7 @@
       "parent": "15.7",
       "date": "2014-12-19"
     },
-    "disposition": 1,
+    "disposition": 4,
     "releaseDate": "2014-12-19",
     "isPrime": false,
     "masterable": true
@@ -295,6 +301,9 @@
       0,
       0,
       0,
+      0,
+      0,
+      0,
       0
     ],
     "totalDamage": 392,
@@ -306,7 +315,7 @@
     "masteryReq": 4,
     "productCategory": "SpaceMelee",
     "slot": 5,
-    "omegaAttenuation": 0.5,
+    "omegaAttenuation": 1.2,
     "blockingAngle": 90,
     "comboDuration": 5,
     "followThrough": 0.69999999,
@@ -402,7 +411,7 @@
       "parent": "17.5",
       "date": "2015-10-01"
     },
-    "disposition": 1,
+    "disposition": 4,
     "releaseDate": "2015-10-01",
     "isPrime": false,
     "masterable": true
@@ -431,6 +440,9 @@
       0,
       0,
       0,
+      0,
+      0,
+      0,
       0
     ],
     "totalDamage": 445,
@@ -442,7 +454,7 @@
     "masteryReq": 7,
     "productCategory": "SpaceMelee",
     "slot": 5,
-    "omegaAttenuation": 0.5,
+    "omegaAttenuation": 1.2,
     "blockingAngle": 90,
     "comboDuration": 5,
     "followThrough": 0.69999999,
@@ -542,7 +554,7 @@
       "parent": "17.2",
       "date": "2015-08-19"
     },
-    "disposition": 1,
+    "disposition": 4,
     "releaseDate": "2015-08-19",
     "isPrime": false,
     "masterable": true
@@ -571,6 +583,9 @@
       0,
       0,
       0,
+      0,
+      0,
+      0,
       0
     ],
     "totalDamage": 412,
@@ -582,7 +597,7 @@
     "masteryReq": 1,
     "productCategory": "SpaceMelee",
     "slot": 5,
-    "omegaAttenuation": 0.5,
+    "omegaAttenuation": 1.2,
     "blockingAngle": 90,
     "comboDuration": 5,
     "followThrough": 0.69999999,
@@ -680,7 +695,7 @@
       "parent": "15.0",
       "date": "2014-10-24"
     },
-    "disposition": 1,
+    "disposition": 4,
     "releaseDate": "2014-10-24",
     "isPrime": false,
     "masterable": true
@@ -709,6 +724,9 @@
       0,
       0,
       0,
+      0,
+      0,
+      0,
       0
     ],
     "totalDamage": 394,
@@ -720,7 +738,7 @@
     "masteryReq": 8,
     "productCategory": "SpaceMelee",
     "slot": 5,
-    "omegaAttenuation": 0.5,
+    "omegaAttenuation": 1.2,
     "blockingAngle": 90,
     "comboDuration": 5,
     "followThrough": 0.69999999,
@@ -791,7 +809,7 @@
       "parent": "15.13",
       "date": "2015-02-06"
     },
-    "disposition": 1,
+    "disposition": 4,
     "releaseDate": "2015-02-06",
     "isPrime": false,
     "masterable": true
@@ -820,6 +838,9 @@
       0,
       0,
       0,
+      0,
+      0,
+      0,
       0
     ],
     "totalDamage": 449.99997,
@@ -831,7 +852,7 @@
     "masteryReq": 6,
     "productCategory": "SpaceMelee",
     "slot": 5,
-    "omegaAttenuation": 0.5,
+    "omegaAttenuation": 1.2,
     "blockingAngle": 90,
     "comboDuration": 5,
     "followThrough": 0.69999999,
@@ -931,7 +952,7 @@
       "parent": "15.2",
       "date": "2014-11-13"
     },
-    "disposition": 1,
+    "disposition": 4,
     "releaseDate": "2014-11-13",
     "isPrime": false,
     "masterable": true
@@ -960,6 +981,9 @@
       0,
       0,
       0,
+      0,
+      0,
+      0,
       0
     ],
     "totalDamage": 470,
@@ -971,7 +995,7 @@
     "masteryReq": 0,
     "productCategory": "SpaceMelee",
     "slot": 5,
-    "omegaAttenuation": 0.5,
+    "omegaAttenuation": 1.2,
     "blockingAngle": 90,
     "comboDuration": 5,
     "followThrough": 0.69999999,
@@ -1071,7 +1095,7 @@
       "parent": "15.0",
       "date": "2014-10-24"
     },
-    "disposition": 1,
+    "disposition": 4,
     "releaseDate": "2014-10-24",
     "isPrime": false,
     "masterable": true

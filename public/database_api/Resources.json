@@ -280,6 +280,17 @@
     ]
   },
   {
+    "uniqueName": "/Lotus/Types/Gameplay/TauPerita/Resources/TauPeritaResourceRare",
+    "name": "Anarch Inductor",
+    "description": "Powerful, if crude, energy filters used in cobbled-together Dazannah technology.",
+    "codexSecret": false,
+    "type": "Resource",
+    "imageName": "TauPeritaResourceRare.png",
+    "category": "Resources",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Types/Items/Events/AmbulasDataFragment",
     "name": "Animo Nav Beacon",
     "description": "Used to locate the Ambulas production facility.\n\nThis resource is dropped from Ambulas Units.",
@@ -842,7 +853,7 @@
     "name": "Axidrol Alloy",
     "description": "A compound formed from Axidite.\n\nBlueprint sold by Smokefinger in Fortuna on Venus.",
     "codexSecret": false,
-    "itemCount": 45,
+    "itemCount": 30,
     "parents": [
       "Alcrom Core",
       "Bad Baby",
@@ -1286,7 +1297,7 @@
     "name": "Calda Toroid",
     "description": "A device of undetermined function and origin. Prized by Vox Solaris and the Quills.\n\nEarn Calda Toroids from enemies located at the Enrichment Labs in the Orb Vallis and from Scyto Raknoids. They can also be found as pick-ups in caves located around the Orb Vallis (Venus).",
     "codexSecret": false,
-    "itemCount": 2,
+    "itemCount": 3,
     "parents": [
       "Dissic Scaffold",
       "Exard Scaffold",
@@ -1356,7 +1367,7 @@
     "name": "Carbides",
     "description": "Resilient components used to reinforce the plated sheets of metal strapped to Grineer Ships.\n\nLocation: Eximus units in the Grineer Shipyard Tileset, and Railjack missions in Earth, Saturn, and Veil Proximas",
     "codexSecret": false,
-    "itemCount": 2000,
+    "itemCount": 800,
     "parents": [
       "Basmu",
       "Protea Telema Helmet"
@@ -1746,6 +1757,218 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceChimericDistillate",
+    "name": "Chimeric Distillate",
+    "description": "A rare and sought-after compound that promotes the growth of Sentient neural connections, increasing profundity of thought and individual volition.\n\nAcquired from Bounties and Missions on Fornax (Tau).",
+    "codexSecret": false,
+    "itemCount": 10,
+    "parents": [
+      "Brysko",
+      "Kigah Signa",
+      "Sclera Tint Eyedrops",
+      "Sump Shawl Syandana",
+      "Sump Signa",
+      "Sump Warbanner Syandana"
+    ],
+    "type": "Resource",
+    "imageName": "TauFornaxResourceChimericDistillate.png",
+    "category": "Resources",
+    "tradable": false,
+    "masterable": false,
+    "parentUniqueNames": [
+      "/Lotus/Powersuits/Brysko/Brysko",
+      "/Lotus/Types/StoreItems/SuitCustomizations/OperatorScleraTinter",
+      "/Lotus/Upgrades/Skins/Armor/SumpDaxSet/SumpDaxShawlArmourC",
+      "/Lotus/Upgrades/Skins/Crowns/SumpDaxCrown",
+      "/Lotus/Upgrades/Skins/Crowns/SumpKigahCrown",
+      "/Lotus/Upgrades/Skins/Scarves/SumpDaxDoubleWarbanner"
+    ]
+  },
+  {
+    "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceChips",
+    "name": "Chips",
+    "description": "Chips are the most commonly accepted tender in Fornax, proving that The Lastbloom Lounge has cornered the market on trade.\n\nAcquired from Bounties and Missions on Fornax (Tau).",
+    "codexSecret": false,
+    "itemCount": 1000,
+    "parents": [
+      "Sump Shawl Syandana",
+      "Sump Signa"
+    ],
+    "type": "Resource",
+    "imageName": "TauFornaxChips.png",
+    "category": "Resources",
+    "drops": [
+      {
+        "location": "Fornax/Manifold 90-Bf To Lastbloom Lounge (Mayhem), Rotation C",
+        "type": "4000X Chips",
+        "chance": 10,
+        "rarity": "Uncommon"
+      },
+      {
+        "location": "Fornax/Racket (Racket), Rotation C",
+        "type": "4000X Chips",
+        "chance": 10,
+        "rarity": "Uncommon"
+      },
+      {
+        "location": "Fornax/Survival, Rotation C",
+        "type": "4000X Chips",
+        "chance": 10,
+        "rarity": "Uncommon"
+      },
+      {
+        "location": "Fornax/Lastbloom Lounge To Manifold 90-Bf (Assassination), Rotation C",
+        "type": "4000X Chips",
+        "chance": 11.19,
+        "rarity": "Uncommon"
+      },
+      {
+        "location": "Fornax/Mayhem (Mayhem), Rotation C",
+        "type": "4000X Chips",
+        "chance": 11.19,
+        "rarity": "Uncommon"
+      },
+      {
+        "location": "Fornax/Manifold 90-Bf To Elder Rustgarden (Survival), Rotation A",
+        "type": "1000X Chips",
+        "chance": 11.54,
+        "rarity": "Uncommon"
+      },
+      {
+        "location": "Fornax/Void Cascade (Void Cascade), Rotation A",
+        "type": "1000X Chips",
+        "chance": 11.54,
+        "rarity": "Uncommon"
+      },
+      {
+        "location": "Fornax/Manifold 90-Bf To Lastbloom Lounge (Mayhem), Rotation A",
+        "type": "1000X Chips",
+        "chance": 11.63,
+        "rarity": "Uncommon"
+      },
+      {
+        "location": "Fornax/Racket (Racket), Rotation A",
+        "type": "1000X Chips",
+        "chance": 11.63,
+        "rarity": "Uncommon"
+      },
+      {
+        "location": "Fornax/Survival, Rotation A",
+        "type": "1000X Chips",
+        "chance": 11.63,
+        "rarity": "Uncommon"
+      },
+      {
+        "location": "Fornax/Manifold 90-Bf To Elder Rustgarden (Survival), Rotation B",
+        "type": "2000X Chips",
+        "chance": 11.76,
+        "rarity": "Uncommon"
+      },
+      {
+        "location": "Fornax/Void Cascade (Void Cascade), Rotation B",
+        "type": "2000X Chips",
+        "chance": 11.76,
+        "rarity": "Uncommon"
+      },
+      {
+        "location": "Fornax/Lastbloom Lounge To Manifold 90-Bf (Assassination), Rotation A",
+        "type": "1000X Chips",
+        "chance": 11.81,
+        "rarity": "Uncommon"
+      },
+      {
+        "location": "Fornax/Mayhem (Mayhem), Rotation A",
+        "type": "1000X Chips",
+        "chance": 11.81,
+        "rarity": "Uncommon"
+      },
+      {
+        "location": "Fornax/Manifold 90-Bf To Lastbloom Lounge (Mayhem), Rotation B",
+        "type": "2000X Chips",
+        "chance": 12,
+        "rarity": "Uncommon"
+      },
+      {
+        "location": "Fornax/Racket (Racket), Rotation B",
+        "type": "2000X Chips",
+        "chance": 12,
+        "rarity": "Uncommon"
+      },
+      {
+        "location": "Fornax/Survival, Rotation B",
+        "type": "2000X Chips",
+        "chance": 12,
+        "rarity": "Uncommon"
+      },
+      {
+        "location": "Fornax/Lastbloom Lounge To Manifold 90-Bf (Assassination), Rotation B",
+        "type": "2000X Chips",
+        "chance": 12.5,
+        "rarity": "Uncommon"
+      },
+      {
+        "location": "Fornax/Mayhem (Mayhem), Rotation B",
+        "type": "2000X Chips",
+        "chance": 12.5,
+        "rarity": "Uncommon"
+      },
+      {
+        "location": "Fornax/Lastbloom Lounge To Manifold 90-Bf (Assassination), Rotation A",
+        "type": "5000X Chips",
+        "chance": 33.33,
+        "rarity": "Common"
+      },
+      {
+        "location": "Fornax/Spy (Spy), Rotation A",
+        "type": "5000X Chips",
+        "chance": 33.33,
+        "rarity": "Common"
+      },
+      {
+        "location": "Fornax/Lastbloom Lounge To Manifold 90-Bf (Assassination), Rotation C",
+        "type": "10000X Chips",
+        "chance": 5.38,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Fornax/Spy (Spy), Rotation C",
+        "type": "10000X Chips",
+        "chance": 5.38,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Fornax/Assassination (Assassination)",
+        "type": "5000X Chips",
+        "chance": 6.11,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Fornax/Elder Rustgarden To Lastbloom Lounge (Racket)",
+        "type": "5000X Chips",
+        "chance": 6.11,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Fornax/Manifold 90-Bf To Elder Rustgarden (Survival), Rotation C",
+        "type": "4000X Chips",
+        "chance": 9.55,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Fornax/Void Cascade (Void Cascade), Rotation C",
+        "type": "4000X Chips",
+        "chance": 9.55,
+        "rarity": "Rare"
+      }
+    ],
+    "tradable": false,
+    "masterable": false,
+    "parentUniqueNames": [
+      "/Lotus/Upgrades/Skins/Armor/SumpDaxSet/SumpDaxShawlArmourC",
+      "/Lotus/Upgrades/Skins/Crowns/SumpDaxCrown"
+    ]
+  },
+  {
     "uniqueName": "/Lotus/Types/Gameplay/1999Wf/Resources/HexDogTagArthur",
     "name": "Chuggin' Along Sixpack",
     "description": "A set of liquid comfort perfect for anyone who deserves a moment to unwind. Ideal for someone carrying the weight of the world on their shoulders. Trade this Hex Treasure with Lettie to earn standing with The Hex.\n\nLocation: 1999 (Höllvania)",
@@ -1769,7 +1992,7 @@
     "name": "Condroc Wing",
     "description": "The talon on a condroc's wing is sharp enough to tear through bone.\n\nLocation: Plains of Eidolon on Earth",
     "codexSecret": false,
-    "itemCount": 5,
+    "itemCount": 15,
     "parents": [
       "Ekwana Ii Jai",
       "Ekwana Ii Ruhang",
@@ -2892,6 +3115,114 @@
     ]
   },
   {
+    "uniqueName": "/Lotus/Types/Gameplay/TauPerita/Resources/TauPeritaResourceUncommon",
+    "name": "Distilled Lashali",
+    "description": "Nutrient-rich sediment from Perita dissolved into a concentrated solution.\n\nLocation: Perita Missions (Tau)",
+    "codexSecret": false,
+    "itemCount": 100,
+    "parents": [
+      "Kigah Signa",
+      "Sclera Tint Eyedrops",
+      "Skaut Prime Skin",
+      "Sump Shawl Syandana",
+      "Sump Signa",
+      "Sump Warbanner Syandana"
+    ],
+    "type": "Resource",
+    "imageName": "TauPeritaResourceUncommon.png",
+    "category": "Resources",
+    "drops": [
+      {
+        "location": "Sump Arcus",
+        "type": "Distilled Lashali",
+        "chance": 0.15,
+        "rarity": "Common"
+      },
+      {
+        "location": "Sump Bloodeye",
+        "type": "Distilled Lashali",
+        "chance": 0.15,
+        "rarity": "Common"
+      },
+      {
+        "location": "Sump Breachgunner",
+        "type": "Distilled Lashali",
+        "chance": 0.15,
+        "rarity": "Common"
+      },
+      {
+        "location": "Sump Bushi",
+        "type": "Distilled Lashali",
+        "chance": 0.15,
+        "rarity": "Common"
+      },
+      {
+        "location": "Sump Feldsher",
+        "type": "Distilled Lashali",
+        "chance": 0.15,
+        "rarity": "Common"
+      },
+      {
+        "location": "Sump Fusilier",
+        "type": "Distilled Lashali",
+        "chance": 0.15,
+        "rarity": "Common"
+      },
+      {
+        "location": "Sump Marauder",
+        "type": "Distilled Lashali",
+        "chance": 0.15,
+        "rarity": "Common"
+      },
+      {
+        "location": "Sump Sandstalker",
+        "type": "Distilled Lashali",
+        "chance": 0.15,
+        "rarity": "Common"
+      },
+      {
+        "location": "Sump Yabusame",
+        "type": "Distilled Lashali",
+        "chance": 0.15,
+        "rarity": "Common"
+      },
+      {
+        "location": "Support Drone",
+        "type": "Distilled Lashali",
+        "chance": 0.15,
+        "rarity": "Common"
+      },
+      {
+        "location": "Sump Captor",
+        "type": "Distilled Lashali",
+        "chance": 100,
+        "rarity": "Common"
+      },
+      {
+        "location": "Sump Cataphract",
+        "type": "Distilled Lashali",
+        "chance": 100,
+        "rarity": "Common"
+      },
+      {
+        "location": "Sump Grenadier",
+        "type": "Distilled Lashali",
+        "chance": 100,
+        "rarity": "Common"
+      }
+    ],
+    "tradable": false,
+    "masterable": false,
+    "parentUniqueNames": [
+      "/Lotus/Types/StoreItems/SuitCustomizations/OperatorScleraTinter",
+      "/Lotus/Upgrades/Skins/Armor/SumpDaxSet/SumpDaxShawlArmourC",
+      "/Lotus/Upgrades/Skins/Crowns/SumpDaxCrown",
+      "/Lotus/Upgrades/Skins/Crowns/SumpKigahCrown",
+      "/Lotus/Upgrades/Skins/Liset/GrineerShip/LisetGrineerShipPrimeSkin",
+      "/Lotus/Upgrades/Skins/Scarves/SumpDaxDoubleWarbanner"
+    ]
+  },
+  {
     "uniqueName": "/Lotus/Types/Gameplay/DuviriMITW/Resources/DuviriMurmurItemEvent",
     "name": "Dominus Aureus",
     "description": "Stolen golden seals emblematic of royal authority in Duviri. Return them to restore Dominus Thrax to the throne.\n\nObtained by completing Isleweaver missions in Duviri during Operation: Eight Claw",
@@ -2981,7 +3312,7 @@
     "name": "Echo Voca",
     "description": "The quietest and most elusive of Voidtongue utterances. Sought after but never found by Albrecht.\n\nLocation: Albrecht's Laboratories (Deimos)",
     "codexSecret": false,
-    "itemCount": 2,
+    "itemCount": 1,
     "parents": [
       "Grimoire",
       "Mandonel",
@@ -3246,7 +3577,7 @@
     "name": "Entrati Lanthorn",
     "description": "A ceremonial beacon used to map Void locations on to real space.\n\nLocation: Albrecht's Laboratories (Deimos) and Zariman",
     "codexSecret": false,
-    "itemCount": 5,
+    "itemCount": 10,
     "parents": [
       "Alternox",
       "Ekhein",
@@ -3814,7 +4145,7 @@
     "name": "Fieldron",
     "description": "ClanTech weaponized containment field to contain superheated substances.\n\nLocation: Clan Research (Energy Lab in the Dojo) and Corpus Invasion Rewards",
     "codexSecret": false,
-    "itemCount": 10,
+    "itemCount": 7,
     "parents": [
       "Amprex",
       "Antiserum Injector",
@@ -3935,6 +4266,61 @@
     "codexSecret": false,
     "type": "Resource",
     "imageName": "QuillsRarePickup.png",
+    "category": "Resources",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxDogTagAce",
+    "name": "Fornax Alliance Ace Card",
+    "description": "The Ace of Moons. Members of the Fornax Alliance will flash a Portau card bearing their mark to show they can be trusted. Trade with Garvon to earn Fornax Alliance Standing.\n\nLocation: Tau (Fornax)",
+    "codexSecret": false,
+    "type": "Resource",
+    "imageName": "TauFornaxDogTagAce.png",
+    "category": "Resources",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxDogTagJack",
+    "name": "Fornax Alliance Jack Card",
+    "description": "Members of the Fornax Alliance will flash a Portau card bearing their mark to show they can be trusted. Trade with Garvon to earn Fornax Alliance Standing.\n\nThe first Portau cards were looted from the Dax and defaced, a tradition that continues to this day. Executor Tormis, the first Orokin pioneer to enter Tau, is depicted as the Jack. \n\nLocation: Tau (Fornax)",
+    "codexSecret": false,
+    "type": "Resource",
+    "imageName": "TauFornaxDogTagJack.png",
+    "category": "Resources",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxDogTagJoker",
+    "name": "Fornax Alliance Joker Card",
+    "description": "Members of the Fornax Alliance will flash a Portau card bearing their mark to show they can be trusted. Trade with Garvon to earn Fornax Alliance Standing.\n\nExecutor Ballas, known for his inconsistent loyalties, is depicted as the Joker, his face scratched off in scorn.\n\nLocation: Tau (Fornax)",
+    "codexSecret": false,
+    "type": "Resource",
+    "imageName": "TauFornaxDogTagJoker.png",
+    "category": "Resources",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxDogTagKing",
+    "name": "Fornax Alliance King Card",
+    "description": "Members of the Fornax Alliance will flash a Portau card bearing their mark to show they can be trusted. Trade with Garvon to earn Fornax Alliance Standing.\n\nThis card features Executor Tuvul, patron of the ill-fated Zariman program, is depicted as the King. \n\nLocation: Tau (Fornax)",
+    "codexSecret": false,
+    "type": "Resource",
+    "imageName": "TauFornaxDogTagKing.png",
+    "category": "Resources",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxDogTagQueen",
+    "name": "Fornax Alliance Queen Card",
+    "description": "Members of the Fornax Alliance will flash a Portau card bearing their mark to show they can be trusted. Trade with Garvon to earn Fornax Alliance Standing.\n\nExecutor Nitokh, who aspired to govern Tau as her own, is pictured here as the queen but her visage has long since been scratched away. \n\nLocation: Tau (Fornax)",
+    "codexSecret": false,
+    "type": "Resource",
+    "imageName": "TauFornaxDogTagQueen.png",
     "category": "Resources",
     "tradable": false,
     "masterable": false
@@ -4583,7 +4969,7 @@
     "name": "Hespazym Alloy",
     "description": "A compound formed from Hesperon.\n\nBlueprint sold by Smokefinger in Fortuna on Venus.",
     "codexSecret": false,
-    "itemCount": 50,
+    "itemCount": 30,
     "parents": [
       "Dissic Scaffold",
       "Exard Scaffold",
@@ -4701,6 +5087,32 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceHiveDrownedCore",
+    "name": "Hive-Drowned Core",
+    "description": "All that remains of a Sentient who has been lost to the black rain. Visually similar to a regular Sentient core but showing signs of black rain corruption.\n\nAcquired from Vulchies and Hive-Drowned enemies on Fornax (Tau).",
+    "codexSecret": false,
+    "itemCount": 500,
+    "parents": [
+      "Kigah Signa",
+      "Sclera Tint Eyedrops",
+      "Sump Shawl Syandana",
+      "Sump Signa",
+      "Sump Warbanner Syandana"
+    ],
+    "type": "Resource",
+    "imageName": "TauFornaxResourceHiveDrownedCore.png",
+    "category": "Resources",
+    "tradable": false,
+    "masterable": false,
+    "parentUniqueNames": [
+      "/Lotus/Types/StoreItems/SuitCustomizations/OperatorScleraTinter",
+      "/Lotus/Upgrades/Skins/Armor/SumpDaxSet/SumpDaxShawlArmourC",
+      "/Lotus/Upgrades/Skins/Crowns/SumpDaxCrown",
+      "/Lotus/Upgrades/Skins/Crowns/SumpKigahCrown",
+      "/Lotus/Upgrades/Skins/Scarves/SumpDaxDoubleWarbanner"
+    ]
+  },
+  {
     "uniqueName": "/Lotus/Types/Gameplay/1999Wf/Resources/1999ResourceCommonB",
     "name": "Höllvanian Pitchweave Fragment",
     "description": "An Efervon-resistant material used to craft Scaldra uniforms.\n\nLocation: 1999 (Höllvania)",
@@ -4772,6 +5184,24 @@
     "category": "Resources",
     "tradable": false,
     "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceHydraulysticFluid",
+    "name": "Hydraulystic Fluid",
+    "description": "Essential for Vehiculyst health, this smooth liquid is prized among the Junkyard denizens. Can be harvested from willing donors or salvaged from the remains of the fallen.\n\nAcquired from Bounties and Missions on Fornax (Tau).",
+    "codexSecret": false,
+    "itemCount": 100,
+    "parents": [
+      "Skaut Prime Skin"
+    ],
+    "type": "Resource",
+    "imageName": "TauFornaxResourceHydraulysticFluid.png",
+    "category": "Resources",
+    "tradable": false,
+    "masterable": false,
+    "parentUniqueNames": [
+      "/Lotus/Upgrades/Skins/Liset/GrineerShip/LisetGrineerShipPrimeSkin"
+    ]
   },
   {
     "uniqueName": "/Lotus/Types/Gameplay/Tau/Resources/CoHResourceCommonItem",
@@ -5464,6 +5894,26 @@
     ]
   },
   {
+    "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceLastbloomSignet",
+    "name": "Lastbloom Signet",
+    "description": "An ornamental token issued by the Lastbloom Lounge in commemoration of legendary wins or exceptional performances. Highly prized among the casino elite.\n\nAcquired from Bounties and Missions on Fornax (Tau).",
+    "codexSecret": false,
+    "itemCount": 100,
+    "parents": [
+      "Kigah Signa",
+      "Skaut Prime Skin"
+    ],
+    "type": "Resource",
+    "imageName": "TauFornaxResourceLastbloomSignet.png",
+    "category": "Resources",
+    "tradable": false,
+    "masterable": false,
+    "parentUniqueNames": [
+      "/Lotus/Upgrades/Skins/Crowns/SumpKigahCrown",
+      "/Lotus/Upgrades/Skins/Liset/GrineerShip/LisetGrineerShipPrimeSkin"
+    ]
+  },
+  {
     "uniqueName": "/Lotus/Types/Gameplay/Tau/Resources/TwelveResourceUncommonItem",
     "name": "Laudavi",
     "description": "Awarded to soldiers during the The Old War for distinction in battle.\n\nLocation: Obtained from crates and enemies in Perita Rebellion missions (Dark Refractory).",
@@ -5633,7 +6083,7 @@
     "name": "Lunar Pitcher",
     "description": "This carnivorous plant can be found growing in the wilderness on Lua. \n\nLocation: Obtained by gathering Lunar Pitcher plants that grow on Lua",
     "codexSecret": false,
-    "itemCount": 50,
+    "itemCount": 6,
     "parents": [
       "Seeding Step Ephemera",
       "Twilight Apothic"
@@ -5824,7 +6274,7 @@
     "name": "Marquise Veridos",
     "description": "Polished and cut to perfection.\n\nBlueprint sold by Old Man Suumbaat in Cetus on Earth.",
     "codexSecret": false,
-    "itemCount": 20,
+    "itemCount": 10,
     "parents": [
       "Advanced Nosam Cutter",
       "Cyath",
@@ -6190,7 +6640,7 @@
     "name": "Mutagen Mass",
     "description": "This living mass can produce weaponized toxins for weaponry.\n\nLocation: Clan Research (Bio Lab in the Dojo) and Infested Outbreak Invasion Rewards",
     "codexSecret": false,
-    "itemCount": 6,
+    "itemCount": 5,
     "parents": [
       "Acrid",
       "Bubonico",
@@ -6271,7 +6721,7 @@
   {
     "uniqueName": "/Lotus/Types/Items/Research/BioFragment",
     "name": "Mutagen Sample",
-    "description": "These samples could advance our knowledge of biological research.\n\nLocation: Eris and Deimos",
+    "description": "These samples could advance our knowledge of biological research.\n\nLocation: Eris Mortem and Deimos",
     "codexSecret": false,
     "itemCount": 10,
     "parents": [
@@ -6687,7 +7137,7 @@
     "name": "Nullstones",
     "description": "Nullstones do not conform to several laws of physics, making them highly prized for optimizing sensitive components.\n\nLocation: Railjack Missions",
     "codexSecret": false,
-    "itemCount": 5,
+    "itemCount": 1,
     "parents": [
       "Basmu",
       "Nautilus",
@@ -7728,7 +8178,7 @@
   {
     "uniqueName": "/Lotus/Types/Items/RailjackMiscItems/PustrelsRailjackItem",
     "name": "Pustrels",
-    "description": "A parasitic growth that often infects Eximus units operating in Infested environs.\n\nLocation: Eris",
+    "description": "A parasitic growth that often infects Eximus units operating in Infested environs.\n\nLocation: Eris Mortem",
     "codexSecret": false,
     "buildPrice": 1000,
     "buildTime": 120,
@@ -8455,6 +8905,26 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceSentientVitalizer",
+    "name": "Sentient Vitalizer",
+    "description": "The perfect vitality source for the Sentient on the go. Provides a top-up to flagging energy cells. Can easily be jury-rigged into a power source for other projects.\n\nAcquired from Bounties and Missions on Fornax (Tau).",
+    "codexSecret": false,
+    "itemCount": 500,
+    "parents": [
+      "Sclera Tint Eyedrops",
+      "Sump Warbanner Syandana"
+    ],
+    "type": "Resource",
+    "imageName": "TauFornaxResourceSentientVitalizer.png",
+    "category": "Resources",
+    "tradable": false,
+    "masterable": false,
+    "parentUniqueNames": [
+      "/Lotus/Types/StoreItems/SuitCustomizations/OperatorScleraTinter",
+      "/Lotus/Upgrades/Skins/Scarves/SumpDaxDoubleWarbanner"
+    ]
+  },
+  {
     "uniqueName": "/Lotus/Types/Items/Gems/Eidolon/EidolonGemAItem",
     "name": "Sentirum",
     "description": "A rare Eidolon Gem, created from the fossilized blood of an ancient Sentient.\n\nLocation: Plains of Eidolon (Earth) from Blue Mining Veins and Thumper Bulls. This Rare Gem can only be mined by the Advanced Nosam Cutter or Sunpoint Plasma Drill.",
@@ -8723,7 +9193,7 @@
     "name": "Sola Toroid",
     "description": "A device of undetermined function and origin. Prized by Vox Solaris and the Quills.\n\nEarn Sola Toroids from enemies located at the Temple of Profit in the Orb Vallis and from Kyta Raknoids. They can also be found as pick-ups in caves located around the Orb Vallis (Venus).",
     "codexSecret": false,
-    "itemCount": 5,
+    "itemCount": 3,
     "parents": [
       "Cela Bracket",
       "Certus Brace",
@@ -9171,6 +9641,17 @@
     "excludeFromCodex": true,
     "type": "Resource",
     "imageName": "ComponentRubedo.png",
+    "category": "Resources",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxDogTagBase",
+    "name": "Taufornaxdogtagbase",
+    "description": "",
+    "codexSecret": false,
+    "type": "Resource",
+    "imageName": "GenericComponent.png",
     "category": "Resources",
     "tradable": false,
     "masterable": false
@@ -9638,7 +10119,7 @@
     "name": "Thermal Sludge",
     "description": "A by-product from the Weeping Towers terraforming processes.\n\nLocation: Orb Vallis on Venus",
     "codexSecret": false,
-    "itemCount": 75,
+    "itemCount": 20,
     "parents": [
       "Aegron Gyro",
       "Bad Baby",
@@ -9743,7 +10224,7 @@
     "name": "Thrax Plasm",
     "description": "Found in the remnants of Thrax Void manifestations, this plasm has several surprisingly practical applications.\n\nLocation: Zariman",
     "codexSecret": false,
-    "itemCount": 300,
+    "itemCount": 600,
     "parents": [
       "Aeolak",
       "Alternox",
@@ -11076,11 +11557,29 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceUniversalAmniotika",
+    "name": "Universal Amniotika",
+    "description": "Used both in the gestation of Hunhullus-scale entities and the production of Neolysts, this fluid sustains and empowers developing Sentient lifeforms.\n\nAcquired from Bounties and Missions on Fornax (Tau).",
+    "codexSecret": false,
+    "itemCount": 100,
+    "parents": [
+      "Skaut Prime Skin"
+    ],
+    "type": "Resource",
+    "imageName": "TauFornaxResourceUniversalAmniotika.png",
+    "category": "Resources",
+    "tradable": false,
+    "masterable": false,
+    "parentUniqueNames": [
+      "/Lotus/Upgrades/Skins/Liset/GrineerShip/LisetGrineerShipPrimeSkin"
+    ]
+  },
+  {
     "uniqueName": "/Lotus/Types/Gameplay/Venus/Resources/ArachnoidMicroidItem",
     "name": "Vega Toroid",
     "description": "A device of undetermined function and origin. Prized by Vox Solaris and the Quills.\n\nEarn Vega Toroids from enemies located at the Spaceport in the Orb Vallis and from Mite Raknoids. They can also be found as pick-ups in caves located around the Orb Vallis (Venus).",
     "codexSecret": false,
-    "itemCount": 5,
+    "itemCount": 3,
     "parents": [
       "Cantic Prism",
       "Haztech Pauldrons",
@@ -11142,7 +11641,7 @@
     "name": "Venerdo Alloy",
     "description": "A compound formed from Venerol.\n\nBlueprint sold by Smokefinger in Fortuna on Venus.",
     "codexSecret": false,
-    "itemCount": 40,
+    "itemCount": 30,
     "parents": [
       "Adlet Core",
       "Arc Twelve",
@@ -11417,7 +11916,7 @@
     "name": "Voidgel Orb",
     "description": "A sample of ambient Void energy distilled into a neutral state.\n\nLocation: Zariman",
     "codexSecret": false,
-    "itemCount": 45,
+    "itemCount": 30,
     "parents": [
       "Felarx",
       "Gyre Automaton Helmet",
@@ -11519,7 +12018,7 @@
     "name": "Voidplume Pinion",
     "description": "A Void Angel's living feather, ripped out in combat.\n\nLocation: Zariman",
     "codexSecret": false,
-    "itemCount": 5,
+    "itemCount": 10,
     "parents": [
       "Felarx",
       "Innodem",

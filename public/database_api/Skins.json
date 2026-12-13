@@ -485,6 +485,50 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PlayingCardAceBloom",
+    "name": "Ace Of Blooms Decoration",
+    "description": "An individual Portau card. Somewhere, someone’s deck is short one card.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "PlayingCardAceBloom.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PlayingCardAceCore",
+    "name": "Ace Of Cores Decoration",
+    "description": "An individual Portau card. Somewhere, someone’s deck is short one card.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "PlayingCardAceCore.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PlayingCardAceMoon",
+    "name": "Ace Of Moons Decoration",
+    "description": "An individual Portau card. Somewhere, someone’s deck is short one card.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "PlayingCardAceMoon.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PlayingCardAceSun",
+    "name": "Ace Of Suns Decoration",
+    "description": "An individual Portau card. Somewhere, someone’s deck is short one card.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "PlayingCardAceSun.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Upgrades/Skins/Crowns/SWachetaSignaCrown",
     "name": "Acheta Signa",
     "codexSecret": false,
@@ -567,6 +611,17 @@
     "excludeFromCodex": true,
     "type": "Note Packs",
     "imageName": "SoundPackTennoA.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/Plushies/PlushyAdis",
+    "name": "Adis Floof Bloom",
+    "description": "Remember the We. Embrace an old friend as he once was.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "PlushyAdis.png",
     "category": "Skins",
     "tradable": false,
     "masterable": false
@@ -1895,6 +1950,28 @@
     "codexSecret": false,
     "type": "Ship Decoration",
     "imageName": "WitWSupporterPoster.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/AlbrechtsDesk",
+    "name": "Albrecht's Workbench Decoration",
+    "description": "A replica of Albrecht’s workbench from his Sanctum Novum, where he created Brysko, along with many other esoteric devices.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "AlbrechtsDesk.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/AlbrechtsChair",
+    "name": "Albrecht's Workstool Decoration",
+    "description": "Unsettlingly lifelike, but this replica of Albrecht’s favorite stool is not going to walk away.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "AlbrechtsChair.png",
     "category": "Skins",
     "tradable": false,
     "masterable": false
@@ -4092,6 +4169,17 @@
     "parentUniqueNames": [
       "/Lotus/Upgrades/Skins/Rhino/RhinoHelmetAltStatless"
     ]
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/EntratiLabs/ORKxLabProtoRoomBookK",
+    "name": "Arcane Tome",
+    "description": "A book with an intricate cover suggesting the mysteries of the cosmos.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "ORKxLabProtoRoomBookK.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
   },
   {
     "uniqueName": "/Lotus/Upgrades/Skins/Rhino/RhinoHelmetAltB",
@@ -8138,6 +8226,17 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/SentientDrugCrate",
+    "name": "Bloom Consignment Crate Decoration",
+    "description": "These consignment crates, now empty, can be safely placed around your Orbiter with no fear of reprisal from the Hunra.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "LisetDecoSentientDrugCrate.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Types/Items/ShipDecos/LisetPropCetusStallSignA",
     "name": "Blue Cetus Sign",
     "description": "A sign, daubed with blue pigment and crafted from reclaimed driftwood. A common feature of the streets and byways of Cetus.",
@@ -8616,6 +8715,17 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/OSTFruitCNew",
+    "name": "Borgon Tuber",
+    "description": "Tangy with just a hint of bitterness, this Ostron staple is frequently served in spicy dishes.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "OstFruitCNew.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Types/Items/ShipDecos/LisetPropCetusVegBasketC",
     "name": "Bountiful Fruit Basket",
     "description": "A large seagrass basket filled with seasonal fruits from the markets of Cetus.",
@@ -9066,6 +9176,17 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/CommunityKullervoPrimeStyanaxPrimeDisplay",
+    "name": "Brothers In Arms Prime Display",
+    "description": "This display honors two warriors forever bonded through combat. Created by community artist Kirdy.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "CommunityKullervoPrimeStyanaxPrimeDisplay.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Upgrades/Skins/Operator/EyeBrows/EyeBrowDC",
     "name": "Brow 61-T",
     "codexSecret": false,
@@ -9294,6 +9415,183 @@
     "description": "Rediscover the brutal power of the earliest Necramech designs with this skin. Bruntspar is - in Father's words - 'not out to play nice and make friends.'",
     "type": "Skin",
     "imageName": "NecraMechCSkin.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/Brysko/BryskoAgileAnims",
+    "name": "Brysko Agile Animation Set",
+    "codexSecret": false,
+    "excludeFromCodex": true,
+    "description": "The Agile Animation Set for Brysko.",
+    "type": "Skin",
+    "imageName": "BryskoAgile.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/Brysko/UnlockBryskoAgile",
+    "name": "Brysko Agile Animation Set",
+    "description": "This item lets you use Brysko's agile animation set with any Warframe of your choosing.",
+    "codexSecret": true,
+    "excludeFromCodex": true,
+    "type": "Skin",
+    "imageName": "BryskoAgile.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/Tau/CommunityTauPremiumPortrait",
+    "name": "Brysko And Laika Community Display",
+    "description": "An ornate display showcasing Brysko and his hound Laika in Fornax by Community Artist ZliDe.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "CommunityTauPremiumDisplay.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/Emotes/LegendaryBryskoEmote",
+    "name": "Brysko Chimera Emote",
+    "description": "Dynamically switch between Brysko's Warframe and Chimera appearance with this emote at any time, even during missions.",
+    "codexSecret": false,
+    "excludeFromCodex": true,
+    "type": "Emotes",
+    "imageName": "GeminiBryskoEmotes.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/Brysko/BryskoChimeraHelmet",
+    "name": "Brysko Chimera Helmet",
+    "codexSecret": false,
+    "description": "Brysko Chimera's signature helmet.",
+    "type": "Skin",
+    "imageName": "BryskoChimeraHelmet.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/Brysko/BryskoChimeraSkin",
+    "name": "Brysko Chimera Skin",
+    "codexSecret": false,
+    "description": "Albrecht Entrati's sentient hybrid Warframe Brysko has a lot on his mind. Grant the Tau-weary detective an inner-voice of his own with this Chimera Skin.",
+    "type": "Skin",
+    "imageName": "BryskoChimeraSkin.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/Brysko/BryskoHelmet",
+    "name": "Brysko Helmet",
+    "codexSecret": false,
+    "excludeFromCodex": true,
+    "description": "The standard issue helmet for the Brysko Warframe.",
+    "type": "Skin",
+    "imageName": "BryskoHelmet.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/Brysko/BryskoNobleAnims",
+    "name": "Brysko Noble Animation Set",
+    "codexSecret": false,
+    "excludeFromCodex": true,
+    "description": "The Noble Animation Set for Brysko.",
+    "type": "Skin",
+    "imageName": "BryskoNoble.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/Brysko/UnlockBryskoNoble",
+    "name": "Brysko Noble Animation Set",
+    "description": "This item lets you use Brysko's noble animation set with any Warframe of your choosing.",
+    "codexSecret": true,
+    "excludeFromCodex": true,
+    "type": "Skin",
+    "imageName": "BryskoNoble.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TarotCardBrysko",
+    "name": "Brysko Prex",
+    "description": "The Last Frame of Fornax",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "TarotCardBrysko.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/Brysko/BryskoAltHelmet",
+    "name": "Brysko Quarryhunter Helmet",
+    "codexSecret": false,
+    "description": "In the dark alleys of Fornax, Brysko’s alternate helmet casts a notorious silhouette.",
+    "buildPrice": 20000,
+    "buildTime": 43200,
+    "skipBuildTimePrice": 25,
+    "buildQuantity": 1,
+    "consumeOnBuild": true,
+    "components": [
+      {
+        "uniqueName": "/Lotus/Types/Items/MiscItems/AlloyPlate",
+        "itemCount": 600
+      },
+      {
+        "uniqueName": "/Lotus/Types/Recipes/Helmets/BryskoAltHelmetBlueprint",
+        "itemCount": 1
+      },
+      {
+        "uniqueName": "/Lotus/Types/Items/MiscItems/Neurode",
+        "itemCount": 1
+      },
+      {
+        "uniqueName": "/Lotus/Types/Items/MiscItems/OxiumAlloy",
+        "itemCount": 300
+      },
+      {
+        "uniqueName": "/Lotus/Types/Items/MiscItems/Tellurium",
+        "itemCount": 2
+      }
+    ],
+    "type": "Skin",
+    "imageName": "BryskoAltHelmet.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/Brysko/BryskoSkin",
+    "name": "Brysko Skin",
+    "codexSecret": false,
+    "excludeFromCodex": true,
+    "description": "The standard issue skin for the Brysko Warframe.",
+    "type": "Skin",
+    "imageName": "Brysko.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/Tau/LisetPropBryskoHat",
+    "name": "Brysko's Hat Decoration",
+    "description": "Brysko’s hat has been with him through thick and thin, reliable as his gun and just as essential.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "BryskoHatDeco.png",
     "category": "Skins",
     "tradable": false,
     "masterable": false
@@ -10112,6 +10410,29 @@
     "description": "A unique set of arrows, compatible with any bow.",
     "type": "Skin",
     "imageName": "CattarilArrow.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/Operator/Skirts/SkirtAdultOperatorCatulast",
+    "name": "Catulast Drifter Sylket",
+    "codexSecret": false,
+    "excludeFromCodex": true,
+    "description": "Although he rejects most trappings of Dazannah warriors, Catulast’s sylket is adorned with symbols of his proud family.",
+    "type": "Skin",
+    "imageName": "SkirtAdultOperatorCatulast.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/Operator/Skirts/SkirtOperatorCatulast",
+    "name": "Catulast Operator Sylket",
+    "codexSecret": false,
+    "description": "Although he rejects most trappings of Dazannah warriors, Catulast’s sylket is adorned with symbols of his proud family.",
+    "type": "Skin",
+    "imageName": "SkirtOperatorCatulast.png",
     "category": "Skins",
     "tradable": false,
     "masterable": false
@@ -13337,6 +13658,64 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/CleavingGlaiveScrawlPosterC",
+    "name": "Cleaving Glaive Blazon Stencil",
+    "description": "The heraldry of the Cleaving Glaive proudly displayed on a stencil for your Orbiter.",
+    "codexSecret": false,
+    "excludeFromCodex": true,
+    "type": "Ship Decoration",
+    "imageName": "CleavingGlaiveScrawlPosterC.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/CleavingGlaiveScrawlPosterA",
+    "name": "Cleaving Glaive Scrawl Stencil",
+    "description": "A stencil for your Orbiter displaying the proud symbol of the Cleaving Glaive.",
+    "codexSecret": false,
+    "excludeFromCodex": true,
+    "type": "Ship Decoration",
+    "imageName": "CleavingGlaiveScrawlPosterA.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/Scarves/CGlaiveDaxSquareCape",
+    "name": "Cleaving Glaive Square Syandana",
+    "codexSecret": false,
+    "description": "A syandana that hangs proudly from the shoulders of those who protect the Old Ways. ",
+    "type": "Skin",
+    "imageName": "SumpDaxSquareCape.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/CleavingGlaiveScrawlPosterB",
+    "name": "Cleaving Glaive The Old Ways Stencil",
+    "description": "Remember the Old Ways with this Cleaving Glaive stencil for your Orbiter.",
+    "codexSecret": false,
+    "excludeFromCodex": true,
+    "type": "Ship Decoration",
+    "imageName": "CleavingGlaiveScrawlPosterB.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/Scarves/CGlaiveDaxTwoTailsCape",
+    "name": "Cleaving Glaive Two Tails Syandana",
+    "codexSecret": false,
+    "description": "The traditional syandana of those who still honor the Old Ways. ",
+    "type": "Skin",
+    "imageName": "SumpDaxTwoTailsCape.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Types/Items/ShipDecos/JS2MAshPoster",
     "name": "Cloning 101 Poster",
     "description": "Many problems can be solved by the ability to be in two places at once. Many other problems are created this way. Faint traces of Efervon imply the artist may have had a mechanical hand.",
@@ -13344,6 +13723,17 @@
     "excludeFromCodex": true,
     "type": "Ship Decoration",
     "imageName": "JS2MAshPoster.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/SentientDrugUrn",
+    "name": "Closed Flora Planter Decoration",
+    "description": "The blooms within this planter must be incubated carefully, protected by the closed lid.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "LisetDecoSentientDrugUrn.png",
     "category": "Skins",
     "tradable": false,
     "masterable": false
@@ -15594,6 +15984,28 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/EntratiLabs/ORKxPot",
+    "name": "Cooking Pot",
+    "description": "While most Orokin considered cooking beneath them, vessels like these were nonetheless frequently used by less puissant beings to provide food for loved ones.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "ORKxPot.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/EntratiLabs/ORKxPotLid",
+    "name": "Cooking Pot Lid",
+    "description": "Orokin cooking vessels still had to adhere to the highest aesthetic standards, as evidenced by this highly-decorated pot lid.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "ORKxPotLid.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Types/StoreItems/SuitCustomizations/OperatorSkinTones/ExtraTonesItem",
     "name": "Cool Tones",
     "description": "Cool artificial complexion tones, including imitation Orokin Blue.",
@@ -17331,6 +17743,17 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Upgrades/Skins/Crowns/SWCykronoxCrown",
+    "name": "Cykronox Signa",
+    "codexSecret": false,
+    "description": "A unique signa for your Warframe, designed by Vendrid.",
+    "type": "Skin",
+    "imageName": "SWCykronoxCrown.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Upgrades/Skins/Frumentarius/FrumentariusAgileAnims",
     "name": "Cyte-09 Agile Animation Set",
     "codexSecret": false,
@@ -17984,6 +18407,17 @@
     "description": "Nova Asuri's signature syandana.",
     "type": "Skin",
     "imageName": "Danavi.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/Emotes/LNY2027RamEmote",
+    "name": "Dancing Ram Emote",
+    "description": "Evoke the Ram’s forthright and determined spirit with this Lunar Renewal flourish.",
+    "codexSecret": true,
+    "type": "Emotes",
+    "imageName": "YearOfTheRamEmote.png",
     "category": "Skins",
     "tradable": false,
     "masterable": false
@@ -19098,6 +19532,127 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Upgrades/Skins/Dax/SumpDaxArchgunSkin",
+    "name": "Dazannah Archgun Skin",
+    "codexSecret": false,
+    "description": "The Dazannah favor reliable weaponry that will not jam or break in the conditions of a Peritan desert. They also like when the weapons are huge and loud. ",
+    "type": "Skin",
+    "imageName": "SumpDaxArchgunSkin.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/Dax/SumpDaxBowSkin",
+    "name": "Dazannah Bow Skin",
+    "codexSecret": false,
+    "description": "Let fly and leave your enemies in the sand with this Peritan style skin.",
+    "type": "Skin",
+    "imageName": "SumpDaxBowSkin.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/Horse/SumpDaxHorseHelmet",
+    "name": "Dazannah Chamfron",
+    "codexSecret": false,
+    "description": "Kaithe armor in the Peritan style. Protect your steed from blowing sand while riding down your enemies. ",
+    "type": "Skin",
+    "imageName": "SumpDaxHorseHelmet.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/Dax/SumpDaxTeshinGlaiveSkin",
+    "name": "Dazannah Glaive Skin",
+    "codexSecret": false,
+    "description": "Capture the look of the Peritan Anarch twist on a traditional Dax Glaive. ",
+    "type": "Skin",
+    "imageName": "SumpDaxTeshinGlaiveSkin.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/Dax/SumpDaxHammerSkin",
+    "name": "Dazannah Hammer Skin",
+    "codexSecret": false,
+    "description": "Forego subtlety and give in to your inner barbarian with this Peritan Anarch themed skin.",
+    "type": "Skin",
+    "imageName": "SumpDaxHammerSkin.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/Dax/SumpDaxKunaiSkin",
+    "name": "Dazannah Kunai Skin",
+    "codexSecret": false,
+    "description": "Despite the Dazannah’s barbaric evolution, this Kunai skin reveals they still retain elements of their Dax heritage.",
+    "type": "Skin",
+    "imageName": "SumpDaxKunaiSkin.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/Dax/SumpDaxLeverRifleSkin",
+    "name": "Dazannah Lever Rifle Skin",
+    "codexSecret": false,
+    "description": "Recreate the look of a Peritan desert raider with this barbaric rifle skin.",
+    "type": "Skin",
+    "imageName": "SumpDaxLeverRifleSkin.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/Dax/SumpDaxKatanaSkin",
+    "name": "Dazannah Nikana Skin",
+    "codexSecret": false,
+    "description": "Those who underestimate Dazannah swordsmen as simple barbarians seldom live to make that mistake twice. Show off your barbaric side with this nikana skin.",
+    "type": "Skin",
+    "imageName": "SumpDaxKatanaSkin.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/Horse/SumpDaxHorseSaddle",
+    "name": "Dazannah Saddle",
+    "codexSecret": false,
+    "description": "Peritan-style saddle with curving fenders and an armored double-canticle. Made for war, not comfort. ",
+    "type": "Skin",
+    "imageName": "SumpDaxHorseSaddle.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/Dax/SumpDaxMageStaffSkin",
+    "name": "Dazannah Staff Skin",
+    "codexSecret": false,
+    "description": "Wield forbidden Peritan power with this anarchic staff skin.",
+    "type": "Skin",
+    "imageName": "SumpDaxMageStaffSkin.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/Horse/SumpDaxHorseTail",
+    "name": "Dazannah Tail",
+    "codexSecret": false,
+    "description": "The flashing tail of a trusty desert steed.",
+    "type": "Skin",
+    "imageName": "SumpDaxHorseTail.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Upgrades/Skins/VoidTrader/AshLeverianLiosPistol",
     "name": "De Nas Pistol Skin",
     "codexSecret": false,
@@ -19803,6 +20358,39 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Upgrades/Skins/Armor/KuvaLichSetA/GrnDesertTiregArmour/GrnDesertTiregArmourC",
+    "name": "Desert-Camo Tireg Chest Plate",
+    "codexSecret": false,
+    "description": "Assume the aspect of a Grineer Lich with this set of Tireg plates, suited for camouflage on a desert moon or the umber Plains of Eidolon.",
+    "type": "Skin",
+    "imageName": "GrnDesertTiregArmourC.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/Armor/KuvaLichSetA/GrnDesertTiregArmour/GrnDesertTiregArmourL",
+    "name": "Desert-Camo Tireg Leg Plates",
+    "codexSecret": false,
+    "description": "Assume the aspect of a Grineer Lich with this set of Tireg plates, suited for camouflage on a desert moon or the umber Plains of Eidolon.",
+    "type": "Skin",
+    "imageName": "GrnDesertTiregArmourL.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/Armor/KuvaLichSetA/GrnDesertTiregArmour/GrnDesertTiregArmourA",
+    "name": "Desert-Camo Tireg Shoulder Plates",
+    "codexSecret": false,
+    "description": "Assume the aspect of a Grineer Lich with this set of Tireg plates, suited for camouflage on a desert moon or the umber Plains of Eidolon.",
+    "type": "Skin",
+    "imageName": "GrnDesertTiregArmourA.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Upgrades/Skins/Clan/BaroStalkerBadgeItem",
     "name": "Despair Emblem",
     "codexSecret": false,
@@ -20295,6 +20883,17 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Upgrades/Skins/WinterSolstice/Tennobaum2026DexNouchali",
+    "name": "Dex Nouchali Solstice Syandana",
+    "codexSecret": false,
+    "description": "Given in recognition of the Tenno awaking from cryo stasis, an icy skin suits this festive syandana.",
+    "type": "Skin",
+    "imageName": "Tennobaum2026DexNouchali.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Upgrades/Skins/Scarves/DexScarf",
     "name": "Dex Nouchali Syandana",
     "codexSecret": false,
@@ -20448,6 +21047,17 @@
     "codexSecret": false,
     "type": "Ship Decoration",
     "imageName": "LASxDiningTableA.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/JadeShadows/JadeShadowsDinnerSetting",
+    "name": "Dinner Setting Mat",
+    "description": "No Orokin worth the name would deign to eat unless the dinner had first been set on an elegant place setting such as this.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "JadeShadowsDinnerSetting.png",
     "category": "Skins",
     "tradable": false,
     "masterable": false
@@ -21637,6 +22247,17 @@
     "description": "A pair of wings for your sentinel pet.",
     "type": "Skin",
     "imageName": "PetDomeWings.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/EntratiLabs/ORKxLabNecracoil",
+    "name": "Domestic Necracoil",
+    "description": "A Necracoil retrieved from Entrati’s lab for domestic use.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "ORKxLabNecracoil.png",
     "category": "Skins",
     "tradable": false,
     "masterable": false
@@ -25702,6 +26323,17 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/SentientDrugUrnEmpty",
+    "name": "Empty Flora Planter Decoration",
+    "description": "This planter is empty and ready for new life.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "LisetDecoSentientDrugUrnEmpty.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Types/Items/ShipDecos/EmpyreanPoster",
     "name": "Empyrean Poster",
     "description": "Decorate your Orbiter with this Empyrean-themed poster.",
@@ -26461,7 +27093,7 @@
   },
   {
     "uniqueName": "/Lotus/Upgrades/Skins/Anima/AnimaAltHelmetTwo",
-    "name": "Equinox Clisthert Helm",
+    "name": "Equinox Clisthert Helmet",
     "codexSecret": false,
     "description": "When they are night you are day. When they are light, you are the all-encompassing dark. A demon helm befitting a Warframe of savage duality.",
     "buildPrice": 20000,
@@ -26791,7 +27423,7 @@
   },
   {
     "uniqueName": "/Lotus/Types/Game/KubrowPet/Colors/KubrowPetColorMidI",
-    "name": "Eris Black",
+    "name": "Eris Mortem Black",
     "description": "Splices the genes in your pet Kubrow to change the color of its fur.",
     "codexSecret": true,
     "type": "Fur Color",
@@ -26802,7 +27434,7 @@
   },
   {
     "uniqueName": "/Lotus/Upgrades/Skins/TextureOverrides/LeatherPackMap",
-    "name": "Eris Surface",
+    "name": "Eris Mortem Surface",
     "codexSecret": false,
     "description": "Hombask's material structures are imbued with the Zariman spirit of discovery and innovation.\n\nMaterial structures are exclusive to Voidshell skins.",
     "type": "Skin",
@@ -26905,17 +27537,6 @@
     "masterable": false
   },
   {
-    "uniqueName": "/Lotus/Upgrades/Skins/Necramech/EvilBaroNecramechHelmet",
-    "name": "Eschatos Necramech Helmet",
-    "codexSecret": false,
-    "description": "This Necramech helmet is derived from models that fought amongst dying stars.",
-    "type": "Skin",
-    "imageName": "EvilBaroNecramechHelmet.png",
-    "category": "Skins",
-    "tradable": false,
-    "masterable": false
-  },
-  {
     "uniqueName": "/Lotus/Upgrades/Skins/Weapons/Grimoire/GrimoireEvilBaroSkin",
     "name": "Eskhatos Grimoire Skin",
     "codexSecret": false,
@@ -26999,6 +27620,17 @@
     "description": "This Mausolon skin eschews Entrati's design in favor of an even more ominous one of unknown provenance.",
     "type": "Skin",
     "imageName": "EvilBaroMausolonSkin.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/Necramech/EvilBaroNecramechHelmet",
+    "name": "Eskhatos Necramech Helmet",
+    "codexSecret": false,
+    "description": "This Necramech helmet is derived from models that fought amongst dying stars.",
+    "type": "Skin",
+    "imageName": "EvilBaroNecramechHelmet.png",
     "category": "Skins",
     "tradable": false,
     "masterable": false
@@ -27571,6 +28203,18 @@
     ],
     "type": "Skin",
     "imageName": "ExcaliburHelmetMordred.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/GlaiveExcaliburMuralPoster",
+    "name": "Excalibur Mural",
+    "description": "A fine mural to display on your Orbiter evoking the power and nobility of Excalibur.",
+    "codexSecret": false,
+    "excludeFromCodex": true,
+    "type": "Ship Decoration",
+    "imageName": "GlaiveExcaliburMuralPoster.png",
     "category": "Skins",
     "tradable": false,
     "masterable": false
@@ -29415,12 +30059,45 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/Props/Seasonal/Tennobaum2026OrnamentXenoPokerChip",
+    "name": "Festive Lastbloom Chip Ornament",
+    "description": "Deck the Orbiter with a festive touch from beyond the Origin system with these refined decorations.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "Tennobaum2026OrnamentXenoPokerChip.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/Props/Seasonal/Tennobaum2026OrnamentXenoAceCard",
+    "name": "Festive Portau Card Ornament",
+    "description": "Deck the Orbiter with a festive touch from beyond the Origin system with these refined decorations.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "Tennobaum2026OrnamentXenoAceCard.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Types/Items/ShipDecos/Props/Seasonal/OrnamentRelic",
     "name": "Festive Relic Ornament",
     "description": "Bestow a touch of the festive season with these delightful decorations. Note: these items are for display only.",
     "codexSecret": false,
     "type": "Ship Decoration",
     "imageName": "OrnamentRelic.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/Props/Seasonal/Tennobaum2026OrnamentXenoFlower",
+    "name": "Festive Xenoflora Globe Ornament",
+    "description": "Deck the Orbiter with a festive touch from beyond the Origin system with these refined decorations.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "Tennobaum2026OrnamentXenoFlower.png",
     "category": "Skins",
     "tradable": false,
     "masterable": false
@@ -30706,6 +31383,17 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Upgrades/Skins/Operator/Hair/RaverHairA",
+    "name": "Forelock Kaithetails",
+    "codexSecret": false,
+    "description": "A distinct hair style.",
+    "type": "Skin",
+    "imageName": "HairRaverA.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Types/Game/KubrowPet/Colors/KubrowPetColorMundaneJ",
     "name": "Forest Grey",
     "description": "Splices the genes in your pet Kubrow to change the color of its fur.",
@@ -30724,6 +31412,28 @@
     "excludeFromCodex": true,
     "type": "Misc",
     "imageName": "ForestsOfTerra.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipCommon",
+    "name": "Fornax Bit Decoration",
+    "description": "A single Bit is not good for much but as a decoration for your Orbiter.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "PortauPokerChipCommon.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/SecurityBypass",
+    "name": "Fornax Security Bypass Decoration",
+    "description": "Ancient but once still functional, this security bypass allowed for rapid reprocessing of Old War life support units.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "SecurityBypass.png",
     "category": "Skins",
     "tradable": false,
     "masterable": false
@@ -31722,6 +32432,17 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Upgrades/Skins/WinterSolstice/Tennobaum2026Furax",
+    "name": "Furax Solstice Skin",
+    "codexSecret": false,
+    "description": "Wrap the standard-issue Tenno fist weapon in an icy, festive skin.",
+    "type": "Skin",
+    "imageName": "Tennobaum2026Furax.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Upgrades/Skins/GrineerForest/GrineerForestFuris",
     "name": "Furis Forest-Camo Skin",
     "codexSecret": false,
@@ -31739,6 +32460,39 @@
     "description": "An alluring exclusive Verv skin for your sidearm.",
     "type": "Skin",
     "imageName": "Twitch2021FurisSkin.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/Armor/KoumeiDeluxeArmour/KoumeiDeluxeArmourA",
+    "name": "Fussami Arm Tassel",
+    "codexSecret": false,
+    "description": "Koumei Enshoujo’s signature armor flaunts the spoils of a high roller.",
+    "type": "Skin",
+    "imageName": "KoumeiDeluxeArmourA.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/Armor/KoumeiDeluxeArmour/KoumeiDeluxeArmourC",
+    "name": "Fussami Chest Pendant",
+    "codexSecret": false,
+    "description": "Koumei Enshoujo’s signature armor flaunts the spoils of a high roller.",
+    "type": "Skin",
+    "imageName": "KoumeiDeluxeArmourC.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/Armor/KoumeiDeluxeArmour/KoumeiDeluxeArmourL",
+    "name": "Fussami Leg Tassel",
+    "codexSecret": false,
+    "description": "Koumei Enshoujo’s signature armor flaunts the spoils of a high roller.",
+    "type": "Skin",
+    "imageName": "KoumeiDeluxeArmourL.png",
     "category": "Skins",
     "tradable": false,
     "masterable": false
@@ -38001,6 +38755,50 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipCommonPileA",
+    "name": "Handful Of Bits Decoration",
+    "description": "A handful of Bits. These may not be exchanged for Chips but can be used as decoration.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "PortauPokerChipCommonPileA.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipPileA",
+    "name": "Handful Of Chips Decoration",
+    "description": "Not enough to ante, but enough to look good in your Orbiter.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "PortauPokerChipPileA.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipCommonStolenPileA",
+    "name": "Handful Of Stolen Bits Decoration",
+    "description": "A handful of stolen Bits recovered from Drowner thugs.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "PortauPokerChipCommonStolenPileA.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipStolenPileA",
+    "name": "Handful Of Stolen Chips Decoration",
+    "description": "A handful of stolen Chips recovered from Drowner thugs.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "PortauPokerChipStolenPileA.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Types/Items/Emotes/DanceHandsUp",
     "name": "Hands Up",
     "description": "Put your hands in the air.",
@@ -39115,6 +39913,17 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/EntratiLabs/ORKxLabProtoRoomPictureB",
+    "name": "Haunting Portrait",
+    "description": "The artist’s intent when creating this unnerving portrait is lost in the mists of time. ",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "ORKxLabProtoRoomPictureB.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Upgrades/Skins/Operator/Armour/Teshin/TeshinArmourBody",
     "name": "Hawk Bishamo Cuirass",
     "codexSecret": false,
@@ -39799,6 +40608,17 @@
     "description": "A unique heavy blade skin, designed by Vulbjorn, the graphical walrus.",
     "type": "Skin",
     "imageName": "SWGrimstoneCleaver.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/SteamWorkshop/Melee/HeavyWeapon/SWIgnakkHeavyBladeSkin",
+    "name": "Heavy Blade Ignakk Skin",
+    "codexSecret": false,
+    "description": "A unique heavy blade skin, designed by mizi.",
+    "type": "Skin",
+    "imageName": "SWIgnakkHeavyBladeSkin.png",
     "category": "Skins",
     "tradable": false,
     "masterable": false
@@ -40897,6 +41717,50 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/OSTxMeatChunkD",
+    "name": "Hooked Horrasque Rib",
+    "description": "Horrasque rib, cooked standing, has become a prized delicacy throughout the system.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "OSTxMeatChunkD.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/OSTxMeatChunkC",
+    "name": "Hooked Horrasque Shank",
+    "description": "Horrasque shank, once a peasant feast, is now considered haute cuisine. Best roasted slow over an open flame.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "OSTxMeatChunkC.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/OSTxMeatChunkA",
+    "name": "Hooked Horrasque Steak",
+    "description": "Horrasque tenderloin, a savory favorite. Straight from the Orb Vallis to your table.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "OSTxMeatChunkA.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/OSTxFishChunkB",
+    "name": "Hooked Tralok Filet",
+    "description": "Tralok is an acquired taste among all but the Ostron, who use it to cook their traditional Lok-da stew.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "OSTxFishChunkB.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Types/Game/CatbrowPet/Colors/CatbrowPetColorSecondaryDaybreak",
     "name": "Horizon Pink",
     "description": "Splices the genes in your pet Kavat to change the color of its fur.",
@@ -41040,6 +41904,17 @@
     "description": "Emulating the colossus of Hull, this ephemera is a reminder of the Tenno's past conflicts.",
     "type": "Skin",
     "imageName": "TennoCon2026Ephemera.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/SentientFinalSafeClosed",
+    "name": "Hunra's Safe Decoration",
+    "description": "This empty, non-functional replica of one of the Hunra’s safes is an imposing statement piece.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "LisetDecoSentientFinalSafeClosed.png",
     "category": "Skins",
     "tradable": false,
     "masterable": false
@@ -43403,6 +44278,17 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/Venus/OroMoonIntact",
+    "name": "Intact Lua Decoration",
+    "description": "Lua unbroken, commemorated now in this decoration.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "OroMoonIntact.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Types/Items/Emotes/KhoraPrimeEmote",
     "name": "Interalpha Prime Narta",
     "description": "Command attention.",
@@ -44208,6 +45094,50 @@
     "codexSecret": false,
     "type": "Ship Decoration",
     "imageName": "BobbleheadJackONaut.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PlayingCardJackBloom",
+    "name": "Jack Of Blooms Decoration",
+    "description": "An individual Portau card. Somewhere, someone’s deck is short one card.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "PlayingCardJackBloom.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PlayingCardJackCore",
+    "name": "Jack Of Cores Decoration",
+    "description": "An individual Portau card. Somewhere, someone’s deck is short one card.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "PlayingCardJackCore.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PlayingCardJackMoon",
+    "name": "Jack Of Moons Decoration",
+    "description": "An individual Portau card. Somewhere, someone’s deck is short one card.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "PlayingCardJackMoon.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PlayingCardJackSun",
+    "name": "Jack Of Suns Decoration",
+    "description": "An individual Portau card. Somewhere, someone’s deck is short one card.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "PlayingCardJackSun.png",
     "category": "Skins",
     "tradable": false,
     "masterable": false
@@ -45116,6 +46046,17 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PlayingCardJoker",
+    "name": "Joker Decoration",
+    "description": "An individual Portau card. Somewhere, someone’s deck is short one card.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "PlayingCardJoker.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Upgrades/Skins/Clan/GolemRaidBadgeItem",
     "name": "Jordas Sekhara",
     "codexSecret": false,
@@ -45732,6 +46673,17 @@
     "description": "The signature kavat armor of Revenant.",
     "type": "Skin",
     "imageName": "KavatArmorRevenant.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/LisetPropMafiaBloomDrone",
+    "name": "Kastellan Domestik Drone",
+    "description": "Grant this hardworking drone a retirement of sorts with a quiet patrol of your Orbiter.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "LisetPropMafiaBloomDrone.png",
     "category": "Skins",
     "tradable": false,
     "masterable": false
@@ -47174,6 +48126,44 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Upgrades/Skins/Crowns/SumpKigahCrown",
+    "name": "Kigah Signa",
+    "codexSecret": false,
+    "description": "The brutal horns of a mad warlord top this battle-tested Signa.",
+    "buildPrice": 20000,
+    "buildTime": 60,
+    "skipBuildTimePrice": 1,
+    "buildQuantity": 1,
+    "consumeOnBuild": true,
+    "components": [
+      {
+        "uniqueName": "/Lotus/Types/Recipes/Signas/KigahSignaBlueprint",
+        "itemCount": 1
+      },
+      {
+        "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceChimericDistillate",
+        "itemCount": 15
+      },
+      {
+        "uniqueName": "/Lotus/Types/Gameplay/TauPerita/Resources/TauPeritaResourceUncommon",
+        "itemCount": 100
+      },
+      {
+        "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceHiveDrownedCore",
+        "itemCount": 400
+      },
+      {
+        "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceLastbloomSignet",
+        "itemCount": 100
+      }
+    ],
+    "type": "Skin",
+    "imageName": "SumpKigahCrown.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Upgrades/Skins/Hoverboard/HoverboardStickerE",
     "name": "Kill",
     "codexSecret": false,
@@ -47307,6 +48297,50 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PlayingCardKingBloom",
+    "name": "King Of Blooms Decoration",
+    "description": "An individual Portau card. Somewhere, someone’s deck is short one card.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "PlayingCardKingBloom.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PlayingCardKingCore",
+    "name": "King Of Cores Decoration",
+    "description": "An individual Portau card. Somewhere, someone’s deck is short one card.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "PlayingCardKingCore.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PlayingCardKingMoon",
+    "name": "King Of Moons Decoration",
+    "description": "An individual Portau card. Somewhere, someone’s deck is short one card.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "PlayingCardKingMoon.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PlayingCardKingSun",
+    "name": "King Of Suns Decoration",
+    "description": "An individual Portau card. Somewhere, someone’s deck is short one card.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "PlayingCardKingSun.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Types/Items/ShipDecos/LisetPropShawzinZariman",
     "name": "Kira's Shawzin",
     "description": "This instrument belonged to a much-loved member of the Holdfasts, who would often cheer up her companions with it.",
@@ -47412,6 +48446,17 @@
     "description": "This skin for the Kompressa captures the first light of dawn across the ocean.",
     "type": "Skin",
     "imageName": "DaybreakKompressaSkin.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/Promo/Seasonal/Tennobaum2026KompressaSkin",
+    "name": "Kompressa Solstice Skin",
+    "codexSecret": false,
+    "description": "This icy skin for the Kompressa perfectly suits a dancing stream of water globules.",
+    "type": "Skin",
+    "imageName": "Tennobaum2026KompressaSkin.png",
     "category": "Skins",
     "tradable": false,
     "masterable": false
@@ -47570,6 +48615,39 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Upgrades/Skins/Armor/PrimeKullervoArmor/PrimeKullervoArmorC",
+    "name": "Kotinos Prime Chest Armor",
+    "codexSecret": false,
+    "description": "Decorate Kullervo with the laurels of a victory long denied by treachery.",
+    "type": "Skin",
+    "imageName": "KullervoPrimeArmourC.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/Armor/PrimeKullervoArmor/PrimeKullervoArmorL",
+    "name": "Kotinos Prime Leg Armor",
+    "codexSecret": false,
+    "description": "Decorate Kullervo with the laurels of a victory long denied by treachery.",
+    "type": "Skin",
+    "imageName": "KullervoPrimeArmourL.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/Armor/PrimeKullervoArmor/PrimeKullervoArmorA",
+    "name": "Kotinos Prime Pauldron",
+    "codexSecret": false,
+    "description": "Decorate Kullervo with the laurels of a victory long denied by treachery.",
+    "type": "Skin",
+    "imageName": "KullervoPrimeArmourA.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Upgrades/Skins/Koumei/KoumeiAgileAnims",
     "name": "Koumei Agile Animation Set",
     "codexSecret": false,
@@ -47600,6 +48678,39 @@
     "codexSecret": false,
     "type": "Ship Decoration",
     "imageName": "KoumeiShrineDeco.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/Koumei/KoumeiDeluxeAux",
+    "name": "Koumei Enshoujo Fringes",
+    "codexSecret": false,
+    "description": "Koumei Enshoujo's signature embellishments.",
+    "type": "Skin",
+    "imageName": "KoumeiDeluxeSkin.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/Koumei/KoumeiDeluxeHelmet",
+    "name": "Koumei Enshoujo Helmet",
+    "codexSecret": false,
+    "description": "Koumei Enshoujo's signature helmet.",
+    "type": "Skin",
+    "imageName": "KoumeiDeluxeHelmet.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/Koumei/KoumeiDeluxeSkin",
+    "name": "Koumei Enshoujo Skin",
+    "codexSecret": false,
+    "description": "Dance with chaos and pluck the strings of fortune. Koumei Enshoujo navigates the vagaries of fate with impeccable flair.",
+    "type": "Skin",
+    "imageName": "KoumeiDeluxeSkin.png",
     "category": "Skins",
     "tradable": false,
     "masterable": false
@@ -48415,6 +49526,65 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/KullervoPrimeArmArmor",
+    "name": "Kullervo Prime Armor",
+    "codexSecret": false,
+    "excludeFromCodex": true,
+    "description": "Default armor for the Kullervo Prime Warframe.",
+    "type": "Skin",
+    "imageName": "KullervoPrimeShoulderArmour.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/PaxDuviricus/KullervoPrimeBodyBlades",
+    "name": "Kullervo Prime Baneful Blades",
+    "codexSecret": false,
+    "excludeFromCodex": true,
+    "description": "Kullervo Prime's signature adornment.",
+    "type": "Skin",
+    "imageName": "KullervoPrime.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/KullervoPrimeShoulderWristArmor",
+    "name": "Kullervo Prime Combined Armor",
+    "codexSecret": false,
+    "excludeFromCodex": true,
+    "description": "Combine Kullervo Prime’s default pauldrons with the Kotinos Prime Pauldrons for the ultimate in gladiatorial glory.",
+    "type": "Skin",
+    "imageName": "KullervoPrimeShoulderWristArmour.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/PaxDuviricus/KullervoPrimeHelmet",
+    "name": "Kullervo Prime Helmet",
+    "codexSecret": false,
+    "description": "The standard issue helmet for the Kullervo Prime Warframe.",
+    "type": "Skin",
+    "imageName": "KullervoPrimeHelmet.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/PaxDuviricus/KullervoPrimeSkin",
+    "name": "Kullervo Prime Skin",
+    "codexSecret": false,
+    "excludeFromCodex": true,
+    "description": "The standard issue skin for the Kullervo Prime Warframe.",
+    "type": "Skin",
+    "imageName": "KullervoPrime.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Upgrades/Skins/PaxDuviricus/PaxDuviricusSkin",
     "name": "Kullervo Skin",
     "codexSecret": false,
@@ -48926,6 +50096,39 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Upgrades/Skins/Scarves/KullervoPrimeSyandana",
+    "name": "Laenta Prime Syandana",
+    "codexSecret": false,
+    "description": "The heavy weight of Kullervo Prime's signature syandana is a constant reminder of the price of atonement.",
+    "type": "Skin",
+    "imageName": "KullervoPrimeCape.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Game/MoaPets/BryskoHoundSkin",
+    "name": "Laika Hound Skin",
+    "codexSecret": false,
+    "description": "Grant any Hound the look of Brysko’s loyal companion with this skin.",
+    "type": "Skins",
+    "imageName": "BryskoHoundSkin.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/LaikaStatue",
+    "name": "Laika Statue",
+    "description": "Adorn your Orbiter with this decoration representing Laika, Brysko’s loyal companion.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "LaikaStatue.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Upgrades/Skins/Armor/SWLamassuShoulderArmor/SWLamassuShoulderArmorA",
     "name": "Lamassu Shoulder Armor",
     "codexSecret": false,
@@ -49010,6 +50213,61 @@
     "codexSecret": false,
     "type": "Ship Decoration",
     "imageName": "LASxCouchLrgA.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/SentientCageLarge",
+    "name": "Large Fornax Strongbox Decoration",
+    "description": "An eccentric method for Sentients of means to display their curios. This large variant is quite valuable on its own.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "LisetDecoSentientCageLarge.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipCommonPileC",
+    "name": "Large Pile Of Bits Decoration",
+    "description": "A large pile of Bits. These may not be exchanged for Chips but can be used as decoration.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "PortauPokerChipCommonPileC.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipPileC",
+    "name": "Large Pile Of Chips Decoration",
+    "description": "Luck smiled on the winner of these Portau chips. Reminder that this decoration is not legal tender.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "PortauPokerChipPileC.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipCommonStolenPileC",
+    "name": "Large Pile Of Stolen Bits Decoration",
+    "description": "A large pile of stolen Bits recovered from Drowner thugs.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "PortauPokerChipCommonStolenPileC.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipStolenPileC",
+    "name": "Large Pile Of Stolen Chips Decoration",
+    "description": "A large pile of stolen Chips recovered from Drowner thugs.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "PortauPokerChipStolenPileC.png",
     "category": "Skins",
     "tradable": false,
     "masterable": false
@@ -49142,6 +50400,127 @@
     "codexSecret": false,
     "type": "Emotes",
     "imageName": "EmoteDanceLassoSidestep.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/CasinoBarA",
+    "name": "Lastbloom Bartop Decoration",
+    "description": "Designed for the use of Sentients, you can nonetheless recreate the ambiance of the opulent Lastbloom Lounge in your Orbiter with this replica.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "CasinoBarA.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChip",
+    "name": "Lastbloom Chip Decoration",
+    "description": "A single Lastbloom Chip to serve as a memento of your time on Fornax.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "PortauPokerChip.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/CasinoLandmarkPalmA",
+    "name": "Lastbloom Dendric Topiaroid Decoration",
+    "description": "This crystalline growth, displaced from the landscaping of the stylish Lastbloom Lounge, both evokes earth’s vegetation and mocks it. In true Sentient fashion, this one is in the process of evolving into a light fixture.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "CasinoLandmarkPalmA.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/CasinoLandmarkPalmB",
+    "name": "Lastbloom Dendric Tower Decoration",
+    "description": "This crystalline growth, displaced from the landscaping of the fashionable Lastbloom Lounge, both evokes earth’s vegetation and mocks it. In true Sentient fashion, this one is in the process of evolving into a light fixture.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "CasinoLandmarkPalmB.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/CasinoLandmarkFernA",
+    "name": "Lastbloom Frondulyte Decoration",
+    "description": "This crystalline growth, displaced from the landscaping of the swanky Lastbloom Lounge, both evokes earth’s vegetation and mocks it.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "CasinoLandmarkFernA.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/CasinoBedA",
+    "name": "Lastbloom Lounger Decoration",
+    "description": "The ultimate in luxury for Lastbloom patrons, now for exclusive use in your Orbiter.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "CasinoBedA.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/CasinoPlantE",
+    "name": "Lastbloom Nikean Foliax",
+    "description": "This crystalline growth, displaced from the landscaping of the glamorous Lastbloom Lounge, has eschewed natural-seeming growth in favor of something completely Sentient.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "CasinoPlantE.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/CasinoPlantD",
+    "name": "Lastbloom Nikean Sapling Decoration",
+    "description": "The mature Nikean plant lacks the sharpness of its youth and has gained distinctive Sentient elegance.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "CasinoPlantD.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/CasinoPlantC",
+    "name": "Lastbloom Nikean Sprout Decoration",
+    "description": "Beware of the sharp edges of this young Nikean growth, the bane of unsteady patrons leaving the Lastbloom Lounge.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "CasinoPlantC.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/CasinoPlantA",
+    "name": "Lastbloom Sprathic Bud Decoration",
+    "description": "This Sprathic bud has been carefully cultivated to grow in a distinctive spiraling pattern.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "CasinoPlantA.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/CasinoPlantB",
+    "name": "Lastbloom Sprathic Shrub Decoration",
+    "description": "Once cultivated to grow in the distinctive spiral pattern preferred by the Sentients, the Sprathic shrub will continue without intervention, though its height will be stunted.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "CasinoPlantB.png",
     "category": "Skins",
     "tradable": false,
     "masterable": false
@@ -54015,6 +55394,17 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Upgrades/Skins/Clan/CNY2027RamEmblem",
+    "name": "Lunar Renewal Ram Emblem",
+    "codexSecret": true,
+    "description": "This emblem of the Ram promotes a peaceful and prosperous Lunar Renewal.",
+    "type": "Skin",
+    "imageName": "Cny2027RamEmblem.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Upgrades/Skins/Clan/CNY2025SnakeEmblem",
     "name": "Lunar Renewal Snake Emblem",
     "codexSecret": false,
@@ -55305,6 +56695,17 @@
     "excludeFromCodex": true,
     "type": "Ship Decoration",
     "imageName": "RusalkaMedals.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/Scarves/KoumeiDeluxeSyandana",
+    "name": "Malabou Syandana",
+    "codexSecret": false,
+    "description": "In vogue and in charge. Koumei Enshoujo’s signature syandana makes a sweeping statement, whether on the floor of the Lastbloom Lounge or on the battlefield.",
+    "type": "Skin",
+    "imageName": "KoumeiDeluxeSyandana.png",
     "category": "Skins",
     "tradable": false,
     "masterable": false
@@ -58602,6 +60003,17 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Upgrades/Skins/Crowns/XmasMistletoeSignaCrown",
+    "name": "Mistelsprigg Signa",
+    "codexSecret": false,
+    "description": "A merry signa invites tokens of celebratory affection.",
+    "type": "Skin",
+    "imageName": "XmasMistletoeSignaCrown.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Types/Items/ShipDecos/OraxiaDOTDPoster",
     "name": "Mistress Of Fear Poster",
     "description": "Nothing is so much to be feared as fear… and Oraxia.",
@@ -59331,7 +60743,6 @@
     "name": "Movember Master Moustache Display Frame",
     "description": "A Movember Frame Display of the Master Moustache, created by Community artist Veroz.",
     "codexSecret": false,
-    "excludeFromCodex": true,
     "type": "Ship Decoration",
     "imageName": "Movember2026MasterMustacheFrame.png",
     "category": "Skins",
@@ -59343,7 +60754,6 @@
     "name": "Movember Shopkeep Moustache Display Frame",
     "description": "A Movember Frame Display of the Shopkeep Moustache, created by Community artist Veroz.",
     "codexSecret": false,
-    "excludeFromCodex": true,
     "type": "Ship Decoration",
     "imageName": "Movember2026ShopkeepMustacheFrame.png",
     "category": "Skins",
@@ -59355,7 +60765,6 @@
     "name": "Movember Sirius And Orion Community Display",
     "description": "A Movember Display of Sirius and Orion, created by Community artist Veroz.",
     "codexSecret": false,
-    "excludeFromCodex": true,
     "type": "Ship Decoration",
     "imageName": "Movember2026SiriusOrionDisplay.png",
     "category": "Skins",
@@ -59367,7 +60776,6 @@
     "name": "Movember Tusker Moustache Display Frame",
     "description": "A Movember Frame Display of the Tusker Moustache, created by Community artist Veroz.",
     "codexSecret": false,
-    "excludeFromCodex": true,
     "type": "Ship Decoration",
     "imageName": "Movember2026TuskerMustacheFrame.png",
     "category": "Skins",
@@ -60102,6 +61510,33 @@
     "name": "Narin Baridegi Helmet",
     "codexSecret": false,
     "description": "This alternate helmet for Narin evokes an otherworldly flower of frost, accentuating her finesse and grace.",
+    "buildPrice": 20000,
+    "buildTime": 43200,
+    "skipBuildTimePrice": 25,
+    "buildQuantity": 1,
+    "consumeOnBuild": true,
+    "components": [
+      {
+        "uniqueName": "/Lotus/Types/Items/MiscItems/AlloyPlate",
+        "itemCount": 600
+      },
+      {
+        "uniqueName": "/Lotus/Types/Recipes/Helmets/DuelistAltHelmetBlueprint",
+        "itemCount": 1
+      },
+      {
+        "uniqueName": "/Lotus/Types/Items/MiscItems/Neurode",
+        "itemCount": 1
+      },
+      {
+        "uniqueName": "/Lotus/Types/Items/MiscItems/OxiumAlloy",
+        "itemCount": 300
+      },
+      {
+        "uniqueName": "/Lotus/Types/Items/MiscItems/Tellurium",
+        "itemCount": 2
+      }
+    ],
     "type": "Skin",
     "imageName": "NarinAltHelmet.png",
     "category": "Skins",
@@ -60162,6 +61597,17 @@
     "description": "The standard issue skin for the Narin Warframe.",
     "type": "Skin",
     "imageName": "Narin.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/Deluxe/KoumeiDeluxeNaginata",
+    "name": "Narissen Polearm Skin",
+    "codexSecret": false,
+    "description": "Never be without a weapon. Koumei Enshoujo’s signature polearm skin is a firm reminder to opponents to keep eyes on their own cards.",
+    "type": "Skin",
+    "imageName": "KoumeiDeluxeNaginataSkin.png",
     "category": "Skins",
     "tradable": false,
     "masterable": false
@@ -63150,6 +64596,17 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Upgrades/Skins/Scarves/SWShinwaSyandana",
+    "name": "Niou Syandana",
+    "codexSecret": false,
+    "description": "A uinque syandana for your Warframe, designed by Goosmo",
+    "type": "Skin",
+    "imageName": "SWShinwaSyandana.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Types/Items/ShipDecos/Plants/LisetPropNistlebrush",
     "name": "Nistlebrush Decoration",
     "description": "A prickly succulent with claw-like appendages native to the Plains of Eidolon.",
@@ -63357,6 +64814,17 @@
     "codexSecret": false,
     "type": "Ship Decoration",
     "imageName": "BobbleheadAladV.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauAlbrechtBobbleHead",
+    "name": "Noggle Statue - Albrecht Entrati",
+    "description": "A small wobbly statue of Albrecht Entrati.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "BobbleheadTauAlbrecht.png",
     "category": "Skins",
     "tradable": false,
     "masterable": false
@@ -63652,6 +65120,17 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/BryskoBobbleHead",
+    "name": "Noggle Statue - Brysko",
+    "description": "A small wobbly statue of Brysko.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "BobbleheadBrysko.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Types/Items/ShipDecos/CalibanBobbleHead",
     "name": "Noggle Statue - Caliban",
     "description": "A small wobbly statue of Caliban.",
@@ -63691,6 +65170,17 @@
     "codexSecret": false,
     "type": "Ship Decoration",
     "imageName": "BobbleheadChromaPrime.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/CitrinePrimeBobbleHead",
+    "name": "Noggle Statue - Citrine Prime",
+    "description": "A small wobbly statue of Citrine Prime.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "BobbleheadCitrinePrime.png",
     "category": "Skins",
     "tradable": false,
     "masterable": false
@@ -64315,6 +65805,17 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/GyrePrimeBobbleHead",
+    "name": "Noggle Statue - Gyre Prime",
+    "description": "A small wobbly statue of Gyre Prime.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "BobbleheadGyrePrime.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Types/Items/ShipDecos/OstHaiLukBobbleHead",
     "name": "Noggle Statue - Hai Luk",
     "description": "A small wobbly statue of Hai Luk.",
@@ -64612,6 +66113,17 @@
     "codexSecret": false,
     "type": "Ship Decoration",
     "imageName": "BobbleKullervo.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/KullervoPrimeBobbleHead",
+    "name": "Noggle Statue - Kullervo Prime",
+    "description": "A small wobbly statue of Kullervo Prime.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "BobbleheadKullervoPrime.png",
     "category": "Skins",
     "tradable": false,
     "masterable": false
@@ -65290,6 +66802,17 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/StyanaxPrimeBobbleHead",
+    "name": "Noggle Statue - Styanax Prime",
+    "description": "A small wobbly statue of Styanax Prime.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "BobbleheadStyanaxPrime.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Types/Items/ShipDecos/MirageTennobaumBobbleHead",
     "name": "Noggle Statue - Tennobaum Mirage",
     "description": "A small wobbly statue of Mirage.",
@@ -65544,6 +67067,17 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/VorunaPrimeBobbleHead",
+    "name": "Noggle Statue - Voruna Prime",
+    "description": "A small wobbly statue of Voruna Prime.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "BobbleheadVorunaPrime.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Types/Items/ShipDecos/WispPrimeBobbleHead",
     "name": "Noggle Statue - Wisp Prime",
     "description": "A small wobbly statue of Wisp Prime.",
@@ -65723,6 +67257,17 @@
     ],
     "type": "Skin",
     "imageName": "NokkoAltHelmet.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/Nokko/SWNokkoMycosecHelmet",
+    "name": "Nokko Mycosec Helmet",
+    "codexSecret": false,
+    "description": "A helmet for the Nokko Warframe, designed by edwino22.",
+    "type": "Skin",
+    "imageName": "SWNokkoMycosecHelmet.png",
     "category": "Skins",
     "tradable": false,
     "masterable": false
@@ -68725,6 +70270,28 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/SentientDrugUrnOpen",
+    "name": "Open Flora Planter Decoration",
+    "description": "The blooms within this planter have sprouted and are ready for harvesting.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "LisetDecoSentientDrugUrnOpen.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/EntratiLabs/ORKxLabProtoRoomBookF",
+    "name": "Opened Ancient Tome",
+    "description": "A Dualist tome, one of many Albrecht brought back with him from old Höllvania, open to one of the more prophetic sections.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "ORKxLabProtoRoomBookF.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Upgrades/Skins/Clan/MechEventEmblemItem",
     "name": "Operation Orphix Venom Emblem",
     "codexSecret": false,
@@ -71127,6 +72694,17 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/EntratiLabs/ORKxNapkin",
+    "name": "Orokin Table Linen",
+    "description": "The Orokin raised dining to an art form; even their linens were elevated with gold embroidery.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "ORKxNapkin.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Types/Items/ShipDecos/TeaSet",
     "name": "Orokin Tea Set",
     "description": "This Orokin antique once belonged to a powerful Dax.",
@@ -73337,6 +74915,17 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Types/Items/Emotes/PlatFlipEmote",
+    "name": "Plat Flip Emote",
+    "description": "Loaded or broke, show off either way with this nonchalant emote.",
+    "codexSecret": false,
+    "type": "Emotes",
+    "imageName": "CoinFlipEmote.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Types/Items/ShipDecos/MasteryTrophies/Rank35Trophy",
     "name": "Platinum Legendary Mastery Slate",
     "description": "Struck to recognize your achievement in reaching Rank 5 - Legendary.",
@@ -73675,6 +75264,17 @@
     "description": "Decorative shoulder plates.",
     "type": "Skin",
     "imageName": "CrpCircAArmour.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/Tau/LisetPropTauPortauTable",
+    "name": "Portau Table Decoration",
+    "description": "Bring the excitement and sophistication of Portau to your Orbiter with this statement piece. Challenge the automated House or fellow Tenno to rack up the Chips… if your luck holds!",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "PortauTableDeco.png",
     "category": "Skins",
     "tradable": false,
     "masterable": false
@@ -76784,6 +78384,50 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PlayingCardQueenBloom",
+    "name": "Queen Of Blooms Decoration",
+    "description": "An individual Portau card. Somewhere, someone’s deck is short one card.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "PlayingCardQueenBloom.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PlayingCardQueenCore",
+    "name": "Queen Of Cores Decoration",
+    "description": "An individual Portau card. Somewhere, someone’s deck is short one card.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "PlayingCardQueenCore.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PlayingCardQueenMoon",
+    "name": "Queen Of Moons Decoration",
+    "description": "An individual Portau card. Somewhere, someone’s deck is short one card.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "PlayingCardQueenMoon.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PlayingCardQueenSun",
+    "name": "Queen Of Suns Decoration",
+    "description": "An individual Portau card. Somewhere, someone’s deck is short one card.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "PlayingCardQueenSun.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Types/Items/ShipDecos/Plushies/PlushyQuincy",
     "name": "Quincy Floof",
     "description": "An adorable replica of the Hex's sharpshooter. Cuddle him all you like, it won't cramp his style.",
@@ -76933,6 +78577,28 @@
     "description": "The standard issue skin for the Railjack.",
     "type": "Skin",
     "imageName": "RailjackShipA.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/Armor/SentBryskoShoulderCape/SentBryskoShoulderCapeAArmor",
+    "name": "Rainwalker Shoulderpads",
+    "codexSecret": false,
+    "description": "Prowl the rain slicked streets of Fornax with Brysko's signature shoulderpads.",
+    "type": "Skin",
+    "imageName": "SentBryskoShoulderCapeAArmor.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/Scarves/SentBryskoShoulderCape",
+    "name": "Rainwalker Syandana",
+    "codexSecret": false,
+    "description": "Prowl the rain slicked streets of Fornax with this Brysko's signature syandana.",
+    "type": "Skin",
+    "imageName": "SentBryskoShoulderCape.png",
     "category": "Skins",
     "tradable": false,
     "masterable": false
@@ -81630,6 +83296,17 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/MasteryTrophies/Rank37Trophy",
+    "name": "Sarvandium Legendary Mastery Slate",
+    "description": "Struck to recognize your achievement in reaching Rank 7 - Legendary.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "Rank37Trophy.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Upgrades/Skins/Asp/AspAgileAnims",
     "name": "Saryn Agile Animation Set",
     "codexSecret": false,
@@ -82225,6 +83902,17 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/NewspaperClue5Poster",
+    "name": "Scandal At The Lastbloom Newspaper Display",
+    "description": "The front page of an issue of the Fornax Informer. Rewarded for completing the Scandal at the Lastbloom Mystery on Fornax.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "NewspaperClueFivePoster.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Upgrades/Skins/Scarves/SWScapulisScarf",
     "name": "Scapulis Syandana",
     "codexSecret": false,
@@ -82660,6 +84348,45 @@
     "description": "A unique oculus, designed by kakarrot2812.",
     "type": "Skin",
     "imageName": "SWScleraEyepiece.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/StoreItems/SuitCustomizations/OperatorScleraTinter",
+    "name": "Sclera Tint Eyedrops",
+    "description": "Unlocks the ability to tint the white sclera of the Drifter and Operator’s eyes.",
+    "codexSecret": false,
+    "excludeFromCodex": true,
+    "buildPrice": 20000,
+    "buildTime": 60,
+    "skipBuildTimePrice": 1,
+    "buildQuantity": 1,
+    "consumeOnBuild": true,
+    "components": [
+      {
+        "uniqueName": "/Lotus/Types/Recipes/ScleraTinterBlueprint",
+        "itemCount": 1
+      },
+      {
+        "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceChimericDistillate",
+        "itemCount": 20
+      },
+      {
+        "uniqueName": "/Lotus/Types/Gameplay/TauPerita/Resources/TauPeritaResourceUncommon",
+        "itemCount": 100
+      },
+      {
+        "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceHiveDrownedCore",
+        "itemCount": 500
+      },
+      {
+        "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceSentientVitalizer",
+        "itemCount": 500
+      }
+    ],
+    "type": "Color Palette",
+    "imageName": "ExtraOperatorSkinColours.png",
     "category": "Skins",
     "tradable": false,
     "masterable": false
@@ -84407,6 +86134,39 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Upgrades/Skins/Armor/RailjackArmor/Tennobaum2026RailjackCArmor",
+    "name": "Sigma Series Solstice Chest Plate",
+    "codexSecret": false,
+    "description": "Lend a touch of the festive season to this traditional Railjack battle dress.",
+    "type": "Skin",
+    "imageName": "Tennobaum2026RailjackCArmor.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/Armor/RailjackArmor/Tennobaum2026RailjackLArmor",
+    "name": "Sigma Series Solstice Leg Plate",
+    "codexSecret": false,
+    "description": "Lend a touch of the festive season to this traditional Railjack battle dress.",
+    "type": "Skin",
+    "imageName": "Tennobaum2026RailjackLArmor.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/Armor/RailjackArmor/Tennobaum2026RailjackAArmor",
+    "name": "Sigma Series Solstice Shoulder Plate",
+    "codexSecret": false,
+    "description": "Lend a touch of the festive season to this traditional Railjack battle dress.",
+    "type": "Skin",
+    "imageName": "Tennobaum2026RailjackAArmor.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Upgrades/Skins/MeleeDangles/TnRailJackSugatra",
     "name": "Sigma Series Sugatra",
     "codexSecret": false,
@@ -84762,6 +86522,17 @@
     "description": "A lone Tenno once used this staff fight back a horde of Infested.",
     "type": "Skin",
     "imageName": "CYSingleStaffSkin.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/EntratiLabs/ORKxLabBooksC",
+    "name": "Single Tome",
+    "description": "A singular tome, for when you don’t want to look too well-read.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "ORKxLabBooksC.png",
     "category": "Skins",
     "tradable": false,
     "masterable": false
@@ -85371,6 +87142,44 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Upgrades/Skins/Liset/GrineerShip/LisetGrineerShipPrimeSkin",
+    "name": "Skaut Prime Skin",
+    "description": "Originally an Orokin era Grineer transport, this skin for the Skaut is unblemished by war - thus far.",
+    "codexSecret": false,
+    "buildPrice": 20000,
+    "buildTime": 60,
+    "skipBuildTimePrice": 1,
+    "buildQuantity": 1,
+    "consumeOnBuild": true,
+    "components": [
+      {
+        "uniqueName": "/Lotus/Types/Recipes/LandingCraftRecipes/GrineerShip/SkautPrimeBlueprint",
+        "itemCount": 1
+      },
+      {
+        "uniqueName": "/Lotus/Types/Gameplay/TauPerita/Resources/TauPeritaResourceUncommon",
+        "itemCount": 100
+      },
+      {
+        "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceHydraulysticFluid",
+        "itemCount": 100
+      },
+      {
+        "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceLastbloomSignet",
+        "itemCount": 100
+      },
+      {
+        "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceUniversalAmniotika",
+        "itemCount": 100
+      }
+    ],
+    "type": "Skin",
+    "imageName": "LisetGrineerShipPrimeSkin.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Upgrades/Skins/Liset/GrineerShip/LisetGrineerShipDefault",
     "name": "Skaut Skin",
     "description": "A Grineer Bolkor remodeled for Tenno reinforcement. Skaut's alert signal calls Kahl and his Grineer brothers for backup. When backup is active, use the alert signal to replenish your squad's health. Each squad member can call one additional Grineer brother to join the fight.\n\nAlso available in the Market after completing the Veilbreaker quest.",
@@ -85491,6 +87300,61 @@
     "codexSecret": false,
     "type": "Ship Decoration",
     "imageName": "PlushInfestedCritterCommon.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/SentientCageSmall",
+    "name": "Small Fornax Strongbox Decoration",
+    "description": "An eccentric method for Sentients of means to display their curios. This small variant is intended to single out particularly special items.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "LisetDecoSentientCageSmall.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipCommonPileB",
+    "name": "Small Pile Of Bits Decoration",
+    "description": "A small pile of Bits. These may not be exchanged for Chips but can be used as decoration.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "PortauPokerChipCommonPileB.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipPileB",
+    "name": "Small Pile Of Chips Decoration",
+    "description": "The result of a modest night out. Sometimes the better part of luck is knowing when to walk away.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "PortauPokerChipPileB.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipCommonStolenPileB",
+    "name": "Small Pile Of Stolen Bits Decoration",
+    "description": "A small pile of stolen Bits recovered from Drowner thugs.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "PortauPokerChipCommonStolenPileB.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipStolenPileB",
+    "name": "Small Pile Of Stolen Chips Decoration",
+    "description": "A small pile of stolen Chips recovered from Drowner thugs.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "PortauPokerChipStolenPileB.png",
     "category": "Skins",
     "tradable": false,
     "masterable": false
@@ -87830,6 +89694,50 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipCommonPileD",
+    "name": "Stack Of Bits Decoration",
+    "description": "An impressive stack of Bits. These may not be exchanged for Chips but can be used as decoration.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "PortauPokerChipCommonPileD.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipPileD",
+    "name": "Stack Of Chips Decoration",
+    "description": "They say not to stack your winnings at the table. But in the privacy of your Orbiter, stack away!",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "PortauPokerChipPileD.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipCommonStolenPileD",
+    "name": "Stack Of Stolen Bits Decoration",
+    "description": "An impressive stack of stolen Bits recovered from Drowner thugs.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "PortauPokerChipCommonStolenPileD.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipStolenPileD",
+    "name": "Stack Of Stolen Chips Decoration",
+    "description": "An impressive stack of stolen Chips recovered from Drowner thugs.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "PortauPokerChipStolenPileD.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Upgrades/Skins/HolsterCustomizations/StaffLowerBack",
     "name": "Staff Lower Back Holster",
     "codexSecret": false,
@@ -87947,6 +89855,18 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/Props/Seasonal/StarDays2027BlackRainPictureFrame",
+    "name": "Star Days Black Rain Frame Display",
+    "description": "A display created for Star Days by Community Artist __seraph000.",
+    "codexSecret": false,
+    "excludeFromCodex": true,
+    "type": "Ship Decoration",
+    "imageName": "StarDays2027BlackRainFrame.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Types/Items/ShipDecos/Props/Seasonal/StarDays2026CirclePictureFrame",
     "name": "Star Days Circle Frame Display",
     "description": "A display created for Star Days by Community Artist DarikaArt.",
@@ -87958,12 +89878,36 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/Props/Seasonal/StarDays2027EyePictureFrame",
+    "name": "Star Days Eye Frame Display",
+    "description": "A display created for Star Days by Community Artist __seraph000.",
+    "codexSecret": false,
+    "excludeFromCodex": true,
+    "type": "Ship Decoration",
+    "imageName": "StarDays2027EyeFrame.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Types/Items/ShipDecos/Props/Seasonal/StarDays2026HeartPictureFrame",
     "name": "Star Days Heart Frame Display",
     "description": "A display created for Star Days by Community Artist DarikaArt.",
     "codexSecret": false,
     "type": "Ship Decoration",
     "imageName": "StarDays2026HeartFrame.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/Props/Seasonal/StarDays2027CirclePictureFrame",
+    "name": "Star Days Sentient Circle Frame Display",
+    "description": "A display created for Star Days by Community Artist __seraph000.",
+    "codexSecret": false,
+    "excludeFromCodex": true,
+    "type": "Ship Decoration",
+    "imageName": "StarDays2027CircleFrame.png",
     "category": "Skins",
     "tradable": false,
     "masterable": false
@@ -88237,6 +90181,28 @@
     "description": "Like a carnivorous flower, this alluring Syandana conceals a dangerous predator.",
     "type": "Skin",
     "imageName": "AmazonOni.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipCommonStolen",
+    "name": "Stolen Lastbloom Bit Decoration",
+    "description": "Currency on Fornax turns red when reported stolen. This recovered stolen Bit will make a daring decoration for your Orbiter.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "PortauPokerChipCommonStolen.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipStolen",
+    "name": "Stolen Lastbloom Chip Decoration",
+    "description": "Chips turn red when reported stolen; unfortunately this anti-theft deterrent became an underworld status symbol.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "PortauPokerChipStolen.png",
     "category": "Skins",
     "tradable": false,
     "masterable": false
@@ -89569,6 +91535,178 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Upgrades/Skins/Horse/SumpOrokinHorseBodySkin",
+    "name": "Sump Kaithe Skin",
+    "codexSecret": false,
+    "description": "Sump beasts of war that are bred for strength, stamina, and aggression.",
+    "type": "Skin",
+    "imageName": "SumpOrokinHorseBodySkin.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/SumpScrawlPosterA",
+    "name": "Sump Kigah Stencil",
+    "description": "The symbol of the dread lord of the Sump, Kigah, scrawled onto a stencil for your Orbiter.",
+    "codexSecret": false,
+    "excludeFromCodex": true,
+    "type": "Ship Decoration",
+    "imageName": "SumpScrawlPosterA.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/Armor/SumpDaxBruteArmour/SumpDaxBruteArmourA",
+    "name": "Sump Pauldrons",
+    "codexSecret": false,
+    "description": "The brutish armor of a warrior race. Forego subtlety as you march to war in these reinforced pauldrons. ",
+    "type": "Skin",
+    "imageName": "SumpDaxBruteArmourA.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/SumpScrawlPosterC",
+    "name": "Sump Raid Stencil",
+    "description": "A symbol that sparks fear in all those on Perita scrawled onto a stencil for your Orbiter.",
+    "codexSecret": false,
+    "excludeFromCodex": true,
+    "type": "Ship Decoration",
+    "imageName": "SumpScrawlPosterC.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/Armor/SumpDaxSet/SumpDaxShawlArmourC",
+    "name": "Sump Shawl Syandana",
+    "codexSecret": false,
+    "description": "A practical and versatile syandana used to protect from the sun and sand of Perita’s harsh deserts. ",
+    "buildPrice": 20000,
+    "buildTime": 60,
+    "skipBuildTimePrice": 1,
+    "buildQuantity": 1,
+    "consumeOnBuild": true,
+    "components": [
+      {
+        "uniqueName": "/Lotus/Types/Recipes/ArmourAttachments/SumpShawlBlueprint",
+        "itemCount": 1
+      },
+      {
+        "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceChimericDistillate",
+        "itemCount": 10
+      },
+      {
+        "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceChips",
+        "itemCount": 5000
+      },
+      {
+        "uniqueName": "/Lotus/Types/Gameplay/TauPerita/Resources/TauPeritaResourceUncommon",
+        "itemCount": 100
+      },
+      {
+        "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceHiveDrownedCore",
+        "itemCount": 250
+      }
+    ],
+    "type": "Skin",
+    "imageName": "SumpDaxShawlSyandana.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/Crowns/SumpDaxCrown",
+    "name": "Sump Signa",
+    "codexSecret": false,
+    "description": "Conquer the sands with this fearsome Signa. ",
+    "buildPrice": 20000,
+    "buildTime": 60,
+    "skipBuildTimePrice": 1,
+    "buildQuantity": 1,
+    "consumeOnBuild": true,
+    "components": [
+      {
+        "uniqueName": "/Lotus/Types/Recipes/Signas/SumpDaxSignaBlueprint",
+        "itemCount": 1
+      },
+      {
+        "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceChimericDistillate",
+        "itemCount": 30
+      },
+      {
+        "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceChips",
+        "itemCount": 1000
+      },
+      {
+        "uniqueName": "/Lotus/Types/Gameplay/TauPerita/Resources/TauPeritaResourceUncommon",
+        "itemCount": 100
+      },
+      {
+        "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceHiveDrownedCore",
+        "itemCount": 300
+      }
+    ],
+    "type": "Skin",
+    "imageName": "SumpDaxCrown.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/SumpScrawlPosterB",
+    "name": "Sump War Scrawl Stencil",
+    "description": "Pillage and raid with the symbol of the Sump displayed on this stencil for your Orbiter.",
+    "codexSecret": false,
+    "excludeFromCodex": true,
+    "type": "Ship Decoration",
+    "imageName": "SumpScrawlPosterB.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/Scarves/SumpDaxDoubleWarbanner",
+    "name": "Sump Warbanner Syandana",
+    "codexSecret": false,
+    "description": "The ceremonial warfans that flank this syandana are a warning to enemy Dazannah: no prisoners shall be taken in this battle.",
+    "buildPrice": 20000,
+    "buildTime": 60,
+    "skipBuildTimePrice": 1,
+    "buildQuantity": 1,
+    "consumeOnBuild": true,
+    "components": [
+      {
+        "uniqueName": "/Lotus/Types/Recipes/Syandanas/SumpDoubleWarbannerSyandanaBlueprint",
+        "itemCount": 1
+      },
+      {
+        "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceChimericDistillate",
+        "itemCount": 50
+      },
+      {
+        "uniqueName": "/Lotus/Types/Gameplay/TauPerita/Resources/TauPeritaResourceUncommon",
+        "itemCount": 150
+      },
+      {
+        "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceHiveDrownedCore",
+        "itemCount": 1000
+      },
+      {
+        "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceSentientVitalizer",
+        "itemCount": 500
+      }
+    ],
+    "type": "Skin",
+    "imageName": "SumpDaxDoubleWarbanner.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Types/Items/ShipDecos/ConclaveOroSunOrnament",
     "name": "Sun Oro Ornament",
     "description": "This pulsating ornament is an ode to your dedication to The Conclave. Display it proudly in your ship.",
@@ -90521,6 +92659,17 @@
     "description": "This thrown weapon skin bears the heavy, distinctive design of the kunai used by Dax Tenebra.",
     "type": "Skin",
     "imageName": "DaxKunaiSkin.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/Clan/TauEmblemItem",
+    "name": "Tau Emblem",
+    "codexSecret": false,
+    "description": "An emblem awarded to those who have weathered the storms of Tau.",
+    "type": "Skin",
+    "imageName": "TauEmblem.png",
     "category": "Skins",
     "tradable": false,
     "masterable": false
@@ -93527,6 +95676,17 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/NewspaperClue7Poster",
+    "name": "The First Block Newspaper Display",
+    "description": "The front page of an issue of the Fornax Informer. Rewarded for completing the First Block Mystery on Fornax.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "NewspaperClueTwoPoster.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Types/Items/ShipDecos/Community10YearRoyalPratDisplay",
     "name": "The First Five Community Display",
     "description": "A display that celebrates 10 years of Warframe, designed by Royalprat. ",
@@ -93534,6 +95694,72 @@
     "excludeFromCodex": true,
     "type": "Ship Decoration",
     "imageName": "Community10YearDisplayRoyalPrat.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/Tau/CommunityFornaxDrownersPoster",
+    "name": "The Fornax Drowners Community Display",
+    "description": "A display of a poster showcasing Brysko and the Hunra by Community Artist Eleanor Grootch.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "CommunityFornaxDrownersPoster.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/NewsStandCasinoA",
+    "name": "The Fornax Informer Lastbloom Newsstand",
+    "description": "The Fornax Informer’s syndicated newsstand from the Lastbloom Lounge for the sale and display of its daily papers. Newspapers and Fonties not included. ",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "NewsStandCasinoA.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/NewsStandDocksA",
+    "name": "The Fornax Informer Manifold Newsstand",
+    "description": "The Fornax Informer’s syndicated newsstand from Manifold 90-BF for the sale and display of its daily papers. Newspapers and Fonties not included. ",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "NewsStandDocksA.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/NewspaperSingleA",
+    "name": "The Fornax Informer Newspaper",
+    "description": "A complete issue of the Fornax Informer. Rewarded for completing all three original Mysteries on Fornax.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "NewspaperSingleA.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/NewspaperStackA",
+    "name": "The Fornax Informer Newspaper Stack",
+    "description": "All the news of the day it was bought! Which is likely different from today, given that it’s on display.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "NewspaperStackA.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/NewsStandJunkyardA",
+    "name": "The Fornax Informer Rustgarden Newsstand",
+    "description": "The Fornax Informer’s syndicated newsstand from the Elder Rustgarden for the sale and display of its daily papers. Newspapers and Fonties not included. ",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "NewsStandJunkyardA.png",
     "category": "Skins",
     "tradable": false,
     "masterable": false
@@ -93567,6 +95793,17 @@
     "description": "A stylish moustache for your Warframe.",
     "type": "Skin",
     "imageName": "MustacheGentleman.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/NewspaperClue2Poster",
+    "name": "The Haulers' Debt Newspaper Display",
+    "description": "The front page of an issue of the Fornax Informer. Rewarded for completing the Haulers’ Debt Mystery on Fornax.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "NewspaperClueSevenPoster.png",
     "category": "Skins",
     "tradable": false,
     "masterable": false
@@ -93811,8 +96048,8 @@
   },
   {
     "uniqueName": "/Lotus/Types/Items/ShipDecos/PlanetTrophies/PlanetTrophyErisBronze",
-    "name": "The Steel Path - Eris",
-    "description": "A signifier of walking The Steel Path on Eris",
+    "name": "The Steel Path - Eris Mortem",
+    "description": "A signifier of walking The Steel Path on Eris Mortem",
     "codexSecret": false,
     "type": "Ship Decoration",
     "imageName": "ErisTrophyBronze.png",
@@ -94076,8 +96313,8 @@
   },
   {
     "uniqueName": "/Lotus/Types/Items/Emotes/HardmodeErisEmote",
-    "name": "The Steel Path: Eris",
-    "description": "Awarded for completing The Steel Path: Eris.",
+    "name": "The Steel Path: Eris Mortem",
+    "description": "Awarded for completing The Steel Path: Eris Mortem.",
     "codexSecret": false,
     "type": "Emotes",
     "imageName": "EmoteEris.png",
@@ -94427,6 +96664,17 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Upgrades/Skins/Promo/Seasonal/Tennobaum2026ThornbakSkin",
+    "name": "Thornbak Solstice Skin",
+    "codexSecret": false,
+    "description": "Strike down your foes in festive style with this icy look for the Thornbak.",
+    "type": "Skin",
+    "imageName": "Tennobaum2026ThornbakSkin.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Types/Items/ShipDecos/Plushies/PlushyBolarolaRare",
     "name": "Thorny Bolarola Floof",
     "description": "They're the squeezy little fellas from the ranges of the Vallis! Take them home today!",
@@ -94466,6 +96714,17 @@
     "description": "An alternative look for the Alternox, inspired by the Vortengeist Laboratories of old.",
     "type": "Skin",
     "imageName": "AlternoxDeluxeSkin.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/Tau/LisetPropTauSlotMachine",
+    "name": "Three-Eyed Jester Decoration",
+    "description": "This decoration is a very convincing replica, but is not self-aware and does not spin. ",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "SlotMachineDeco.png",
     "category": "Skins",
     "tradable": false,
     "masterable": false
@@ -95170,6 +97429,28 @@
     "codexSecret": false,
     "type": "Ship Decoration",
     "imageName": "LASxStadiumDrumFloorTomADeco.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/EntratiLabs/ORKxLabBooksA",
+    "name": "Tome Stack (Horizontal)",
+    "description": "A lightly-organized assortment of arcane tomes, suitable for display on a shelf. In the absence of Albrecht, Loid continued their shared preference for printed books rather than more esoteric records.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "ORKxLabBooksA.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/EntratiLabs/ORKxLabBooksB",
+    "name": "Tome Stack (Vertical)",
+    "description": "A precarious pile of arcane tomes awaiting assortment. Albrecht prized old-fashioned texts as more secure than contemporary Ayatans.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "ORKxLabBooksB.png",
     "category": "Skins",
     "tradable": false,
     "masterable": false
@@ -98160,6 +100441,18 @@
     "description": "The standard issue helmet for the Uriel Warframe.",
     "type": "Skin",
     "imageName": "DemonframeHelmet.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/GlaiveUrielMuralPoster",
+    "name": "Uriel Mural",
+    "description": "A tortured work to haunt your Orbiter with the dread fury of Uriel. ",
+    "codexSecret": false,
+    "excludeFromCodex": true,
+    "type": "Ship Decoration",
+    "imageName": "GlaiveUrielMuralPoster.png",
     "category": "Skins",
     "tradable": false,
     "masterable": false
@@ -102002,6 +104295,17 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Upgrades/Skins/Effects/LushEphemera",
+    "name": "Verdant Ephemera",
+    "codexSecret": false,
+    "description": "Leave lush foliage in your wake with this fertile Ephemera.",
+    "type": "Skin",
+    "imageName": "LushEphemera.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Upgrades/Skins/Scarves/TnOctaviaDeluxeCape",
     "name": "Verismo Syandana",
     "codexSecret": false,
@@ -104256,6 +106560,17 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/EntratiLabs/ORKxGoblet",
+    "name": "Vitreous Drinking Goblet",
+    "description": "Drinking was an essential part of Orokin culture. This specimen is free of the Kuva that was frequently consumed from within it.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "ORKxGoblet.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Types/Game/CatbrowPet/Colors/CatbrowPetColorAccentsEntrati",
     "name": "Vitreum Brown",
     "description": "Splices the genes in your pet Kavat to change the color of its fur.",
@@ -105465,6 +107780,18 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/SWVorunaDemionnaLegAux",
+    "name": "Voruna Demionna Leg Armor",
+    "codexSecret": false,
+    "excludeFromCodex": true,
+    "description": "Auxiliary accessory for the Voruna Demionna skin, designed by kakarrot2812.",
+    "type": "Skin",
+    "imageName": "SWVorunaDemionnaLegAux.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Upgrades/Skins/Werewolf/VorunaDemionnaSkin",
     "name": "Voruna Demionna Skin",
     "codexSecret": false,
@@ -105520,12 +107847,36 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/SWVorunaKuvaelLegAux",
+    "name": "Voruna Kuvael Drahkaanis Leg Armor",
+    "codexSecret": false,
+    "excludeFromCodex": true,
+    "description": "Auxiliary accessory for the Voruna Kuvael Drahkaanis skin, designed by Erneix.",
+    "type": "Skin",
+    "imageName": "SWVorunaKuvaelLegAux.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Upgrades/Skins/Werewolf/SWVorunaKuvaelDrahkaanislSkin",
     "name": "Voruna Kuvael Drahkaanis Skin",
     "codexSecret": false,
     "description": "A unique skin for the Voruna Warframe, designed by Erneix.",
     "type": "Skin",
     "imageName": "SWVorunaKuvaelDrahkaanisSkin.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/WerewolfLegAux",
+    "name": "Voruna Leg Armor",
+    "codexSecret": false,
+    "excludeFromCodex": true,
+    "description": "Auxiliary accessory for Voruna.",
+    "type": "Skin",
+    "imageName": "WerewolfLegAux.png",
     "category": "Skins",
     "tradable": false,
     "masterable": false
@@ -105553,12 +107904,70 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/VorunaDeluxeLegAux",
+    "name": "Voruna Medeina Leg Armor",
+    "codexSecret": false,
+    "excludeFromCodex": true,
+    "description": "Auxiliary accessory for the Voruna Medeina Skin.",
+    "type": "Skin",
+    "imageName": "VorunaDeluxeLegAux.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Upgrades/Skins/Werewolf/VorunaDeluxeSkin",
     "name": "Voruna Medeina Skin",
     "codexSecret": false,
     "description": "Voruna appears as a glorious forest goddess, loyal wolves comprising her graceful armor. The savage huntress is also a protector of the innocent, revered by those unjustly hunted.",
     "type": "Skin",
     "imageName": "VorunaDeluxeSkin.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/SWShinwaVorunaArmArmor",
+    "name": "Voruna Niou Armor",
+    "codexSecret": false,
+    "excludeFromCodex": true,
+    "description": "A unique armor for the Voruna Warframe, designed by Goosmo.",
+    "type": "Skin",
+    "imageName": "SWShinwaVorunaArmor.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/Werewolf/SWShinwaVorunaHelmet",
+    "name": "Voruna Niou Helmet",
+    "codexSecret": false,
+    "description": "A unique helmet for the Voruna Warframe, designed by Goosmo.",
+    "type": "Skin",
+    "imageName": "SWShinwaVorunaHelmet.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/SWShinwasVorunaLegAux",
+    "name": "Voruna Niou Leg Armor",
+    "codexSecret": false,
+    "excludeFromCodex": true,
+    "description": "Auxiliary accessory for the Voruna Niou skin, designed by Goosmo.",
+    "type": "Skin",
+    "imageName": "SWShinwaVorunaLegAux.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/Werewolf/SWShinwaVorunaSkin",
+    "name": "Voruna Niou Skin",
+    "codexSecret": false,
+    "description": "A unique skin for the Voruna Warframe, designed by Goosmo.",
+    "type": "Skin",
+    "imageName": "SWShinwaVorunaSkin.png",
     "category": "Skins",
     "tradable": false,
     "masterable": false
@@ -105621,6 +108030,18 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/VorunaPrimeLegAux",
+    "name": "Voruna Prime Leg Armor",
+    "codexSecret": false,
+    "excludeFromCodex": true,
+    "description": "Auxiliary accessory for Voruna Prime.",
+    "type": "Skin",
+    "imageName": "VorunaPrimeLegAux.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Upgrades/Skins/Werewolf/VorunaPrimeSkin",
     "name": "Voruna Prime Skin",
     "codexSecret": false,
@@ -105662,6 +108083,18 @@
     "description": "Don the morphic material created in the Zariman Void Jump. The material manifests chemical structures from liquid to stone.",
     "type": "Skin",
     "imageName": "VorunaVoidshellHelmet.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/VorunaVoidshellLegAux",
+    "name": "Voruna Voidshell Leg Armor",
+    "codexSecret": false,
+    "excludeFromCodex": true,
+    "description": "Don the morphic material created in the Zariman Void Jump. The material manifests chemical structures from liquid to stone.",
+    "type": "Skin",
+    "imageName": "VorunaVoidshellLegAux.png",
     "category": "Skins",
     "tradable": false,
     "masterable": false
@@ -106702,6 +109135,17 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Upgrades/Skins/Effects/CGlaiveDaxDroneEphemera",
+    "name": "World Seeder Ephemera",
+    "codexSecret": false,
+    "description": "Honor the Old Ways as you fight to defend the World Seeder with this ephemera’s energy flowing through you.",
+    "type": "Skin",
+    "imageName": "CGlaiveDaxDroneEphemera.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Upgrades/Skins/Hoverboard/HoverboardStickerG",
     "name": "Worm!",
     "codexSecret": false,
@@ -107477,6 +109921,17 @@
     "codexSecret": false,
     "type": "Ship Decoration",
     "imageName": "MetalLotus2mPatch.png",
+    "category": "Skins",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/Items/ShipDecos/Tau/LisetPropBaroKiTeerXenofloraPedestal",
+    "name": "Xenoflora Pedestal Decoration",
+    "description": "In the halls of Tauron Academy, replicas of the flora so essential to peace were placed as silent reminders.",
+    "codexSecret": false,
+    "type": "Ship Decoration",
+    "imageName": "BaroKiTeerXenofloraPedestal.png",
     "category": "Skins",
     "tradable": false,
     "masterable": false

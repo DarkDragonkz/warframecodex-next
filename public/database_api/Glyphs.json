@@ -1548,6 +1548,50 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Types/StoreItems/AvatarImages/Warframes/ImageBryskoBright",
+    "name": "Brysko Glyph - Bright",
+    "description": "A glyph depicting Brysko on a bright background.",
+    "codexSecret": true,
+    "type": "Glyph",
+    "imageName": "BryskoAvatarBright.png",
+    "category": "Glyphs",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/StoreItems/AvatarImages/Warframes/ImageBryskoDark",
+    "name": "Brysko Glyph - Dark",
+    "description": "A glyph depicting Brysko on a dark background.",
+    "codexSecret": true,
+    "type": "Glyph",
+    "imageName": "BryskoAvatarDark.png",
+    "category": "Glyphs",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/StoreItems/AvatarImages/Warframes/ImageBryskoAltBright",
+    "name": "Brysko Quarryhunter Glyph - Bright",
+    "description": "A glyph depicting Brysko Quarryhunter on a bright background.",
+    "codexSecret": true,
+    "type": "Glyph",
+    "imageName": "BryskoAltAvatarBright.png",
+    "category": "Glyphs",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/StoreItems/AvatarImages/Warframes/ImageBryskoAltDark",
+    "name": "Brysko Quarryhunter Glyph - Dark",
+    "description": "A glyph depicting Brysko Quarryhunter on a dark background.",
+    "codexSecret": true,
+    "type": "Glyph",
+    "imageName": "BryskoAltAvatarDark.png",
+    "category": "Glyphs",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageSwitch2Glyph",
     "name": "Buddies In Gaming Glyph",
     "description": "A glyph for your profile featuring two best buds playing games together.",
@@ -3116,12 +3160,34 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageTennobaumAlbrechtGlyph",
+    "name": "Community Tennobaum Albrecht Glyph",
+    "description": "A glyph depicting Albrecht with a festive look, created by Minthedraws.",
+    "codexSecret": true,
+    "type": "Glyph",
+    "imageName": "TennobaumAlbrechtGlyph.png",
+    "category": "Glyphs",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageTennobaumAoi",
     "name": "Community Tennobaum Aoi Glyph",
     "description": "A Glyph depicting Aoi levitating snowballs, created by alcyonsa.",
     "codexSecret": true,
     "type": "Glyph",
     "imageName": "CommunityTennobaumAoi.png",
+    "category": "Glyphs",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageTennobaumBryskoGlyph",
+    "name": "Community Tennobaum Brysko Glyph",
+    "description": "A glyph depicting Brysko enjoying a candy cane, created by Minthedraws.",
+    "codexSecret": true,
+    "type": "Glyph",
+    "imageName": "TennobaumBryskoGlyph.png",
     "category": "Glyphs",
     "tradable": false,
     "masterable": false
@@ -3138,12 +3204,34 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageTennobaumFormaGlyph",
+    "name": "Community Tennobaum Forma Cookie Glyph",
+    "description": "A glyph depicting a decorated Forma cookie, created by Minthedraws.",
+    "codexSecret": true,
+    "type": "Glyph",
+    "imageName": "TennobaumFormaGlyph.png",
+    "category": "Glyphs",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageCommunityTennobaumFrost",
     "name": "Community Tennobaum Frost Glyph",
     "description": "A Glyph depicting Frost in a snowglobe, designed by Nelosart.",
     "codexSecret": true,
     "type": "Glyph",
     "imageName": "CommunityTennobaumFrostGlyph.png",
+    "category": "Glyphs",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageTennobaumGiftGlyph",
+    "name": "Community Tennobaum Gift Glyph",
+    "description": "A glyph depicting a companion themed gift, created by Minthedraws.",
+    "codexSecret": true,
+    "type": "Glyph",
+    "imageName": "TennobaumGiftGlyph.png",
     "category": "Glyphs",
     "tradable": false,
     "masterable": false
@@ -3177,6 +3265,17 @@
     "codexSecret": true,
     "type": "Glyph",
     "imageName": "CommunityTennobaumKubrowGlyph.png",
+    "category": "Glyphs",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageTennobaumLaryndeGlyph",
+    "name": "Community Tennobaum Larynde Glyph",
+    "description": "A glyph depicting Larynde in a festive outfit, created by Minthedraws.",
+    "codexSecret": true,
+    "type": "Glyph",
+    "imageName": "TennobaumLaryndeGlyph.png",
     "category": "Glyphs",
     "tradable": false,
     "masterable": false
@@ -4453,6 +4552,17 @@
     "codexSecret": true,
     "type": "Glyph",
     "imageName": "DimitriV2.png",
+    "category": "Glyphs",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/StoreItems/AvatarImages/LNY2027RamGlyph",
+    "name": "Dingwei Glyph",
+    "description": "A glyph for your profile celebrating the Year of the Ram.",
+    "codexSecret": true,
+    "type": "Glyph",
+    "imageName": "LNY2027RamGlyph.png",
     "category": "Glyphs",
     "tradable": false,
     "masterable": false
@@ -8774,6 +8884,17 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Types/StoreItems/AvatarImages/Warframes/ImageKoumeiDeluxe",
+    "name": "Koumei Enshoujo Glyph",
+    "description": "A glyph depicting Koumei Enshoujo.",
+    "codexSecret": true,
+    "type": "Glyph",
+    "imageName": "KoumeiDeluxeAvatar.png",
+    "category": "Glyphs",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Types/StoreItems/AvatarImages/Warframes/ImageKoumeiBright",
     "name": "Koumei Glyph - Bright",
     "description": "A glyph depicting Koumei on a bright background.",
@@ -8924,6 +9045,28 @@
     "codexSecret": true,
     "type": "Glyph",
     "imageName": "VEDKullervo.png",
+    "category": "Glyphs",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/StoreItems/AvatarImages/Primes/ImageKullervoPrimeBright",
+    "name": "Kullervo Prime Glyph - Bright",
+    "description": "A glyph depicting Kullervo Prime on a bright background.",
+    "codexSecret": true,
+    "type": "Glyph",
+    "imageName": "KullervoPrimeAvatarBright.png",
+    "category": "Glyphs",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/StoreItems/AvatarImages/Primes/ImageKullervoPrimeDark",
+    "name": "Kullervo Prime Glyph - Dark",
+    "description": "A glyph depicting Kullervo Prime on a dark background.",
+    "codexSecret": true,
+    "type": "Glyph",
+    "imageName": "KullervoPrimeAvatarDark.png",
     "category": "Glyphs",
     "tradable": false,
     "masterable": false
@@ -9235,6 +9378,28 @@
     "codexSecret": true,
     "type": "Glyph",
     "imageName": "LegendaryElofGlyph.png",
+    "category": "Glyphs",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageLegendaryGlyphElof",
+    "name": "Legendary Elof Glyph Ii",
+    "description": "Potoo says hi!",
+    "codexSecret": false,
+    "type": "Glyph",
+    "imageName": "LegendaryGlyphElof.png",
+    "category": "Glyphs",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageLegendaryGlyphJqmac",
+    "name": "Legendary Jqmac Glyph",
+    "description": "Resilience derived from mastery, bravest among many.",
+    "codexSecret": false,
+    "type": "Glyph",
+    "imageName": "LegendaryGlyphJqmac.png",
     "category": "Glyphs",
     "tradable": false,
     "masterable": false
@@ -15126,12 +15291,34 @@
     "masterable": false
   },
   {
+    "uniqueName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageStarDaysJeldrinGlyph",
+    "name": "Star Days Jeldrin Glyph",
+    "description": "A glyph created for Star Days by Community Artist __seraph000.",
+    "codexSecret": true,
+    "type": "Glyph",
+    "imageName": "StarDaysJeldrinGlyph.png",
+    "category": "Glyphs",
+    "tradable": false,
+    "masterable": false
+  },
+  {
     "uniqueName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageValentine2023Kavat",
     "name": "Star Days Kavat Glyph",
     "description": "An adorable glyph.",
     "codexSecret": true,
     "type": "Glyph",
     "imageName": "StarDaysKavat2023512.png",
+    "category": "Glyphs",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageStarDaysLaryndeGlyph",
+    "name": "Star Days Larynde Glyph",
+    "description": "A glyph created for Star Days by Community Artist __seraph000.",
+    "codexSecret": true,
+    "type": "Glyph",
+    "imageName": "StarDaysLaryndeGlyph.png",
     "category": "Glyphs",
     "tradable": false,
     "masterable": false
@@ -15253,6 +15440,17 @@
     "codexSecret": true,
     "type": "Glyph",
     "imageName": "Valentines2022Yareli.png",
+    "category": "Glyphs",
+    "tradable": false,
+    "masterable": false
+  },
+  {
+    "uniqueName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageStarDaysZoffGlyph",
+    "name": "Star Days Zoff Glyph",
+    "description": "A glyph created for Star Days by Community Artist __seraph000.",
+    "codexSecret": true,
+    "type": "Glyph",
+    "imageName": "StarDaysZoffGlyph.png",
     "category": "Glyphs",
     "tradable": false,
     "masterable": false
