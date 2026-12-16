@@ -334564,7 +334564,7 @@
   {
     "uniqueName": "/Lotus/Types/Game/Projections/T2VoidProjectionKullervoPrimeASilver",
     "name": "Meso V20 Exceptional",
-    "codexSecret": false,
+    "codexSecret": true,
     "description": "An artifact containing Orokin secrets. It can only be opened through the power of the Void.",
     "type": "Relic",
     "imageName": "RelicMesoA.png",
@@ -334651,7 +334651,7 @@
   {
     "uniqueName": "/Lotus/Types/Game/Projections/T2VoidProjectionKullervoPrimeAGold",
     "name": "Meso V20 Flawless",
-    "codexSecret": false,
+    "codexSecret": true,
     "description": "An artifact containing Orokin secrets. It can only be opened through the power of the Void.",
     "type": "Relic",
     "imageName": "RelicMesoB.png",
@@ -334738,7 +334738,7 @@
   {
     "uniqueName": "/Lotus/Types/Game/Projections/T2VoidProjectionKullervoPrimeABronze",
     "name": "Meso V20 Intact",
-    "codexSecret": false,
+    "codexSecret": true,
     "description": "An artifact containing Orokin secrets. It can only be opened through the power of the Void.",
     "type": "Relic",
     "imageName": "RelicMesoD.png",
@@ -334825,7 +334825,7 @@
   {
     "uniqueName": "/Lotus/Types/Game/Projections/T2VoidProjectionKullervoPrimeAPlatinum",
     "name": "Meso V20 Radiant",
-    "codexSecret": false,
+    "codexSecret": true,
     "description": "An artifact containing Orokin secrets. It can only be opened through the power of the Void.",
     "type": "Relic",
     "imageName": "RelicMesoC.png",
