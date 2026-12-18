@@ -17747,6 +17747,14 @@
     "imageName": "ChoirEruptAugmentCard.jpg",
     "category": "Mods",
     "isAugment": true,
+    "drops": [
+      {
+        "location": "Red Veil, Exalted",
+        "type": "Blazing Glory (Jade)",
+        "chance": 100,
+        "rarity": "Common"
+      }
+    ],
     "tradable": true,
     "wikiAvailable": true,
     "wikiaThumbnail": "https://wiki.warframe.com/images/BlazingGloryMod.png?4a5db",
@@ -18233,7 +18241,7 @@
     "isAugment": true,
     "drops": [
       {
-        "location": "Red Veil, Exalted",
+        "location": "Red Veil, General",
         "type": "Blending Talons (Garuda)",
         "chance": 100,
         "rarity": "Common"
@@ -18809,7 +18817,7 @@
     "isAugment": true,
     "drops": [
       {
-        "location": "Red Veil, Exalted",
+        "location": "Red Veil, General",
         "type": "Blood Forge (Garuda)",
         "chance": 100,
         "rarity": "Common"
@@ -23468,7 +23476,7 @@
     "isAugment": true,
     "drops": [
       {
-        "location": "Red Veil, Exalted",
+        "location": "Red Veil, General",
         "type": "Catapult (Grendel)",
         "chance": 100,
         "rarity": "Common"
@@ -23605,19 +23613,19 @@
       {
         "location": "Sump Captor",
         "type": "Caustic Barillet",
-        "chance": 0.43,
+        "chance": 0.86,
         "rarity": "Uncommon"
       },
       {
         "location": "Sump Cataphract",
         "type": "Caustic Barillet",
-        "chance": 0.43,
+        "chance": 0.86,
         "rarity": "Uncommon"
       },
       {
         "location": "Sump Grenadier",
         "type": "Caustic Barillet",
-        "chance": 0.43,
+        "chance": 0.86,
         "rarity": "Uncommon"
       }
     ],
@@ -23682,19 +23690,19 @@
       {
         "location": "Sump Captor",
         "type": "Caustic Bloodlust",
-        "chance": 0.43,
+        "chance": 0.86,
         "rarity": "Uncommon"
       },
       {
         "location": "Sump Cataphract",
         "type": "Caustic Bloodlust",
-        "chance": 0.43,
+        "chance": 0.86,
         "rarity": "Uncommon"
       },
       {
         "location": "Sump Grenadier",
         "type": "Caustic Bloodlust",
-        "chance": 0.43,
+        "chance": 0.86,
         "rarity": "Uncommon"
       }
     ],
@@ -23759,19 +23767,19 @@
       {
         "location": "Sump Captor",
         "type": "Caustic Fortuity",
-        "chance": 0.43,
+        "chance": 0.86,
         "rarity": "Uncommon"
       },
       {
         "location": "Sump Cataphract",
         "type": "Caustic Fortuity",
-        "chance": 0.43,
+        "chance": 0.86,
         "rarity": "Uncommon"
       },
       {
         "location": "Sump Grenadier",
         "type": "Caustic Fortuity",
-        "chance": 0.43,
+        "chance": 0.86,
         "rarity": "Uncommon"
       }
     ],
@@ -23836,19 +23844,19 @@
       {
         "location": "Sump Captor",
         "type": "Caustic Induction",
-        "chance": 0.43,
+        "chance": 0.86,
         "rarity": "Uncommon"
       },
       {
         "location": "Sump Cataphract",
         "type": "Caustic Induction",
-        "chance": 0.43,
+        "chance": 0.86,
         "rarity": "Uncommon"
       },
       {
         "location": "Sump Grenadier",
         "type": "Caustic Induction",
-        "chance": 0.43,
+        "chance": 0.86,
         "rarity": "Uncommon"
       }
     ],
@@ -23913,19 +23921,19 @@
       {
         "location": "Sump Captor",
         "type": "Caustic Ruinate",
-        "chance": 0.43,
+        "chance": 0.86,
         "rarity": "Uncommon"
       },
       {
         "location": "Sump Cataphract",
         "type": "Caustic Ruinate",
-        "chance": 0.43,
+        "chance": 0.86,
         "rarity": "Uncommon"
       },
       {
         "location": "Sump Grenadier",
         "type": "Caustic Ruinate",
-        "chance": 0.43,
+        "chance": 0.86,
         "rarity": "Uncommon"
       }
     ],
@@ -23990,19 +23998,19 @@
       {
         "location": "Sump Captor",
         "type": "Caustic Severity",
-        "chance": 0.43,
+        "chance": 0.86,
         "rarity": "Uncommon"
       },
       {
         "location": "Sump Cataphract",
         "type": "Caustic Severity",
-        "chance": 0.43,
+        "chance": 0.86,
         "rarity": "Uncommon"
       },
       {
         "location": "Sump Grenadier",
         "type": "Caustic Severity",
-        "chance": 0.43,
+        "chance": 0.86,
         "rarity": "Uncommon"
       }
     ],
@@ -24067,19 +24075,19 @@
       {
         "location": "Sump Captor",
         "type": "Caustic Span",
-        "chance": 0.43,
+        "chance": 0.86,
         "rarity": "Uncommon"
       },
       {
         "location": "Sump Cataphract",
         "type": "Caustic Span",
-        "chance": 0.43,
+        "chance": 0.86,
         "rarity": "Uncommon"
       },
       {
         "location": "Sump Grenadier",
         "type": "Caustic Span",
-        "chance": 0.43,
+        "chance": 0.86,
         "rarity": "Uncommon"
       }
     ],
@@ -28876,6 +28884,14 @@
     "imageName": "FrostIceShieldAugmentTwoCard.jpg",
     "category": "Mods",
     "isAugment": true,
+    "drops": [
+      {
+        "location": "Steel Meridian, General",
+        "type": "Cold Front (Frost)",
+        "chance": 100,
+        "rarity": "Common"
+      }
+    ],
     "tradable": true,
     "wikiAvailable": true,
     "wikiaThumbnail": "https://wiki.warframe.com/images/ColdFrontMod.png?38eb6",
@@ -36279,8 +36295,8 @@
       {
         "location": "Drowner Raknolyst",
         "type": "Crack Shot",
-        "chance": 0.02,
-        "rarity": "Legendary"
+        "chance": 0.05,
+        "rarity": "Rare"
       }
     ],
     "tradable": true,
@@ -39974,8 +39990,8 @@
       {
         "location": "Drowner Raknolyst",
         "type": "Death Sender",
-        "chance": 0.02,
-        "rarity": "Legendary"
+        "chance": 0.05,
+        "rarity": "Rare"
       }
     ],
     "tradable": true,
@@ -44636,7 +44652,7 @@
     "isAugment": true,
     "drops": [
       {
-        "location": "Red Veil, Exalted",
+        "location": "Red Veil, General",
         "type": "Dread Ward (Garuda)",
         "chance": 100,
         "rarity": "Common"
@@ -51472,7 +51488,7 @@
     "isAugment": true,
     "drops": [
       {
-        "location": "Red Veil, Exalted",
+        "location": "Red Veil, General",
         "type": "Exothermic (Ember)",
         "chance": 100,
         "rarity": "Common"
@@ -52552,14 +52568,14 @@
       {
         "location": "Alliance Clotholyst",
         "type": "Exploitation",
-        "chance": 0.02,
-        "rarity": "Legendary"
+        "chance": 0.05,
+        "rarity": "Rare"
       },
       {
         "location": "Drowner Clotholyst",
         "type": "Exploitation",
-        "chance": 0.02,
-        "rarity": "Legendary"
+        "chance": 0.05,
+        "rarity": "Rare"
       }
     ],
     "tradable": true,
@@ -56972,14 +56988,14 @@
       {
         "location": "Alliance Clotholyst",
         "type": "Final Mercy",
-        "chance": 0.02,
-        "rarity": "Legendary"
+        "chance": 0.05,
+        "rarity": "Rare"
       },
       {
         "location": "Drowner Clotholyst",
         "type": "Final Mercy",
-        "chance": 0.02,
-        "rarity": "Legendary"
+        "chance": 0.05,
+        "rarity": "Rare"
       }
     ],
     "tradable": true,
@@ -57813,7 +57829,7 @@
     "isAugment": true,
     "drops": [
       {
-        "location": "Red Veil, Exalted",
+        "location": "Red Veil, General",
         "type": "Fireball Frenzy (Ember)",
         "chance": 100,
         "rarity": "Common"
@@ -61366,14 +61382,14 @@
       {
         "location": "Alliance Clotholyst",
         "type": "Focus Fire",
-        "chance": 0.02,
-        "rarity": "Legendary"
+        "chance": 0.05,
+        "rarity": "Rare"
       },
       {
         "location": "Drowner Clotholyst",
         "type": "Focus Fire",
-        "chance": 0.02,
-        "rarity": "Legendary"
+        "chance": 0.05,
+        "rarity": "Rare"
       }
     ],
     "tradable": true,
@@ -67825,6 +67841,20 @@
     "imageName": "BansheeEarthquakeAugment1.jpg",
     "category": "Mods",
     "isAugment": true,
+    "drops": [
+      {
+        "location": "Cephalon Suda, Genius",
+        "type": "Gaseous Quake (Banshee)",
+        "chance": 100,
+        "rarity": "Common"
+      },
+      {
+        "location": "The Perrin Sequence, Partner",
+        "type": "Gaseous Quake (Banshee)",
+        "chance": 100,
+        "rarity": "Common"
+      }
+    ],
     "tradable": true,
     "wikiAvailable": true,
     "wikiaThumbnail": "https://wiki.warframe.com/images/GaseousQuakeMod.png?61f25",
@@ -67882,7 +67912,7 @@
     "isAugment": true,
     "drops": [
       {
-        "location": "Red Veil, Exalted",
+        "location": "Red Veil, General",
         "type": "Gastro (Grendel)",
         "chance": 100,
         "rarity": "Common"
@@ -67949,6 +67979,20 @@
     "imageName": "GrendelPassiveAugment.jpg",
     "category": "Mods",
     "isAugment": true,
+    "drops": [
+      {
+        "location": "Red Veil, General",
+        "type": "Gastroparesis (Grendel)",
+        "chance": 100,
+        "rarity": "Common"
+      },
+      {
+        "location": "Steel Meridian, General",
+        "type": "Gastroparesis (Grendel)",
+        "chance": 100,
+        "rarity": "Common"
+      }
+    ],
     "tradable": true,
     "wikiAvailable": true,
     "wikiaThumbnail": "https://wiki.warframe.com/images/GastroparesisMod.png?5dd04",
@@ -69606,7 +69650,7 @@
     "isAugment": true,
     "drops": [
       {
-        "location": "Red Veil, Exalted",
+        "location": "Red Veil, General",
         "type": "Gourmand (Grendel)",
         "chance": 100,
         "rarity": "Common"
@@ -74740,7 +74784,7 @@
     "isAugment": true,
     "drops": [
       {
-        "location": "Red Veil, Exalted",
+        "location": "Red Veil, General",
         "type": "Healing Flame (Ember)",
         "chance": 100,
         "rarity": "Common"
@@ -75139,7 +75183,7 @@
     "isAugment": true,
     "drops": [
       {
-        "location": "Red Veil, Exalted",
+        "location": "Red Veil, General",
         "type": "Hearty Nourishment (Grendel)",
         "chance": 100,
         "rarity": "Common"
@@ -84824,7 +84868,7 @@
     "isAugment": true,
     "drops": [
       {
-        "location": "Red Veil, Exalted",
+        "location": "Red Veil, General",
         "type": "Immolated Radiance (Ember)",
         "chance": 100,
         "rarity": "Common"
@@ -89754,6 +89798,14 @@
     "imageName": "UrielFireballAugmentCard.jpg",
     "category": "Mods",
     "isAugment": true,
+    "drops": [
+      {
+        "location": "Steel Meridian, General",
+        "type": "Infernum (Uriel)",
+        "chance": 100,
+        "rarity": "Common"
+      }
+    ],
     "tradable": true,
     "wikiAvailable": true,
     "wikiaThumbnail": "https://wiki.warframe.com/images/InfernumMod.png?dbfde",
@@ -147904,7 +147956,7 @@
     "isAugment": true,
     "drops": [
       {
-        "location": "Red Veil, Exalted",
+        "location": "Red Veil, General",
         "type": "Ore Gaze (Atlas)",
         "chance": 100,
         "rarity": "Common"
@@ -149826,26 +149878,26 @@
       {
         "location": "Drowner Aerofolis",
         "type": "Overkill",
-        "chance": 0.02,
-        "rarity": "Legendary"
+        "chance": 0.05,
+        "rarity": "Rare"
       },
       {
         "location": "Drowner Aeroglabe",
         "type": "Overkill",
-        "chance": 0.02,
-        "rarity": "Legendary"
+        "chance": 0.05,
+        "rarity": "Rare"
       },
       {
         "location": "Drowner Aerospira",
         "type": "Overkill",
-        "chance": 0.02,
-        "rarity": "Legendary"
+        "chance": 0.05,
+        "rarity": "Rare"
       },
       {
         "location": "Drowner Stevidact",
         "type": "Overkill",
-        "chance": 0.02,
-        "rarity": "Legendary"
+        "chance": 0.05,
+        "rarity": "Rare"
       }
     ],
     "tradable": true,
@@ -152543,7 +152595,7 @@
     "isAugment": true,
     "drops": [
       {
-        "location": "Red Veil, Exalted",
+        "location": "Red Veil, General",
         "type": "Path of Statues (Atlas)",
         "chance": 100,
         "rarity": "Common"
@@ -168281,26 +168333,26 @@
       {
         "location": "Drowner Aerofolis",
         "type": "Point Attraction",
-        "chance": 0.02,
-        "rarity": "Legendary"
+        "chance": 0.05,
+        "rarity": "Rare"
       },
       {
         "location": "Drowner Aeroglabe",
         "type": "Point Attraction",
-        "chance": 0.02,
-        "rarity": "Legendary"
+        "chance": 0.05,
+        "rarity": "Rare"
       },
       {
         "location": "Drowner Aerospira",
         "type": "Point Attraction",
-        "chance": 0.02,
-        "rarity": "Legendary"
+        "chance": 0.05,
+        "rarity": "Rare"
       },
       {
         "location": "Drowner Stevidact",
         "type": "Point Attraction",
-        "chance": 0.02,
-        "rarity": "Legendary"
+        "chance": 0.05,
+        "rarity": "Rare"
       }
     ],
     "tradable": true,
@@ -212863,7 +212915,7 @@
     "isAugment": true,
     "drops": [
       {
-        "location": "Red Veil, Exalted",
+        "location": "Red Veil, General",
         "type": "Rubble Heap (Atlas)",
         "chance": 100,
         "rarity": "Common"
@@ -220031,7 +220083,7 @@
       {
         "location": "Drowner Raknolyst",
         "type": "Sensate Barrel",
-        "chance": 0.13,
+        "chance": 0.16,
         "rarity": "Rare"
       }
     ],
@@ -220103,44 +220155,44 @@
       {
         "location": "Alliance Clotholyst",
         "type": "Sensate Claws",
-        "chance": 0.02,
-        "rarity": "Legendary"
+        "chance": 0.05,
+        "rarity": "Rare"
       },
       {
         "location": "Drowner Aerofolis",
         "type": "Sensate Claws",
-        "chance": 0.02,
-        "rarity": "Legendary"
+        "chance": 0.05,
+        "rarity": "Rare"
       },
       {
         "location": "Drowner Aeroglabe",
         "type": "Sensate Claws",
-        "chance": 0.02,
-        "rarity": "Legendary"
+        "chance": 0.05,
+        "rarity": "Rare"
       },
       {
         "location": "Drowner Aerospira",
         "type": "Sensate Claws",
-        "chance": 0.02,
-        "rarity": "Legendary"
+        "chance": 0.05,
+        "rarity": "Rare"
       },
       {
         "location": "Drowner Clotholyst",
         "type": "Sensate Claws",
-        "chance": 0.02,
-        "rarity": "Legendary"
+        "chance": 0.05,
+        "rarity": "Rare"
       },
       {
         "location": "Drowner Raknolyst",
         "type": "Sensate Claws",
-        "chance": 0.02,
-        "rarity": "Legendary"
+        "chance": 0.05,
+        "rarity": "Rare"
       },
       {
         "location": "Drowner Stevidact",
         "type": "Sensate Claws",
-        "chance": 0.02,
-        "rarity": "Legendary"
+        "chance": 0.05,
+        "rarity": "Rare"
       }
     ],
     "tradable": true,
@@ -220211,25 +220263,25 @@
       {
         "location": "Drowner Aerofolis",
         "type": "Sensate Edge",
-        "chance": 0.13,
+        "chance": 0.16,
         "rarity": "Rare"
       },
       {
         "location": "Drowner Aeroglabe",
         "type": "Sensate Edge",
-        "chance": 0.13,
+        "chance": 0.16,
         "rarity": "Rare"
       },
       {
         "location": "Drowner Aerospira",
         "type": "Sensate Edge",
-        "chance": 0.13,
+        "chance": 0.16,
         "rarity": "Rare"
       },
       {
         "location": "Drowner Stevidact",
         "type": "Sensate Edge",
-        "chance": 0.13,
+        "chance": 0.16,
         "rarity": "Rare"
       }
     ],
@@ -220301,13 +220353,13 @@
       {
         "location": "Alliance Clotholyst",
         "type": "Sensate Rounds",
-        "chance": 0.13,
+        "chance": 0.16,
         "rarity": "Rare"
       },
       {
         "location": "Drowner Clotholyst",
         "type": "Sensate Rounds",
-        "chance": 0.13,
+        "chance": 0.16,
         "rarity": "Rare"
       }
     ],
@@ -220379,25 +220431,25 @@
       {
         "location": "Drowner Aerofolis",
         "type": "Sensate Shell",
-        "chance": 0.13,
+        "chance": 0.16,
         "rarity": "Rare"
       },
       {
         "location": "Drowner Aeroglabe",
         "type": "Sensate Shell",
-        "chance": 0.13,
+        "chance": 0.16,
         "rarity": "Rare"
       },
       {
         "location": "Drowner Aerospira",
         "type": "Sensate Shell",
-        "chance": 0.13,
+        "chance": 0.16,
         "rarity": "Rare"
       },
       {
         "location": "Drowner Stevidact",
         "type": "Sensate Shell",
-        "chance": 0.13,
+        "chance": 0.16,
         "rarity": "Rare"
       }
     ],
@@ -220469,7 +220521,7 @@
       {
         "location": "Drowner Raknolyst",
         "type": "Sensate Shot",
-        "chance": 0.13,
+        "chance": 0.16,
         "rarity": "Rare"
       }
     ],
@@ -220541,13 +220593,13 @@
       {
         "location": "Alliance Clotholyst",
         "type": "Sensate Strike",
-        "chance": 0.13,
+        "chance": 0.16,
         "rarity": "Rare"
       },
       {
         "location": "Drowner Clotholyst",
         "type": "Sensate Strike",
-        "chance": 0.13,
+        "chance": 0.16,
         "rarity": "Rare"
       }
     ],
@@ -265670,7 +265722,7 @@
     "isAugment": true,
     "drops": [
       {
-        "location": "Red Veil, Exalted",
+        "location": "Red Veil, General",
         "type": "Tectonic Fracture (Atlas)",
         "chance": 100,
         "rarity": "Common"
@@ -269909,7 +269961,7 @@
     "isAugment": true,
     "drops": [
       {
-        "location": "Red Veil, Exalted",
+        "location": "Red Veil, General",
         "type": "Titanic Rumbler (Atlas)",
         "chance": 100,
         "rarity": "Common"
