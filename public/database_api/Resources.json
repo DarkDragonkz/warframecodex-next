@@ -1083,10 +1083,6 @@
     "name": "Bonewidow Capsule",
     "description": "Capsule component for the Bonewidow Necramech.",
     "codexSecret": false,
-    "itemCount": 1,
-    "parents": [
-      "Bonewidow"
-    ],
     "buildPrice": 15000,
     "buildTime": 43200,
     "skipBuildTimePrice": 25,
@@ -1128,10 +1124,6 @@
     "name": "Bonewidow Casing",
     "description": "Casing component for the Bonewidow Necramech.",
     "codexSecret": false,
-    "itemCount": 1,
-    "parents": [
-      "Bonewidow"
-    ],
     "buildPrice": 15000,
     "buildTime": 43200,
     "skipBuildTimePrice": 25,
@@ -1173,10 +1165,6 @@
     "name": "Bonewidow Engine",
     "description": "Engine component for the Bonewidow Necramech.",
     "codexSecret": false,
-    "itemCount": 1,
-    "parents": [
-      "Bonewidow"
-    ],
     "buildPrice": 15000,
     "buildTime": 43200,
     "skipBuildTimePrice": 25,
@@ -1218,10 +1206,6 @@
     "name": "Bonewidow Weapon Pod",
     "description": "Weapon Pod component for the Bonewidow Necramech.",
     "codexSecret": false,
-    "itemCount": 1,
-    "parents": [
-      "Bonewidow"
-    ],
     "buildPrice": 15000,
     "buildTime": 43200,
     "skipBuildTimePrice": 25,
@@ -1297,7 +1281,7 @@
     "name": "Calda Toroid",
     "description": "A device of undetermined function and origin. Prized by Vox Solaris and the Quills.\n\nEarn Calda Toroids from enemies located at the Enrichment Labs in the Orb Vallis and from Scyto Raknoids. They can also be found as pick-ups in caves located around the Orb Vallis (Venus).",
     "codexSecret": false,
-    "itemCount": 2,
+    "itemCount": 3,
     "parents": [
       "Dissic Scaffold",
       "Exard Scaffold",
@@ -1367,7 +1351,7 @@
     "name": "Carbides",
     "description": "Resilient components used to reinforce the plated sheets of metal strapped to Grineer Ships.\n\nLocation: Eximus units in the Grineer Shipyard Tileset, and Railjack missions in Earth, Saturn, and Veil Proximas",
     "codexSecret": false,
-    "itemCount": 2000,
+    "itemCount": 800,
     "parents": [
       "Basmu",
       "Protea Telema Helmet"
@@ -1763,9 +1747,7 @@
     "codexSecret": false,
     "itemCount": 50,
     "parents": [
-      "Brysko",
       "Kigah Signa",
-      "Sclera Tint Eyedrops",
       "Sump Shawl Syandana",
       "Sump Signa",
       "Sump Warbanner Syandana"
@@ -1992,7 +1974,7 @@
     "name": "Condroc Wing",
     "description": "The talon on a condroc's wing is sharp enough to tear through bone.\n\nLocation: Plains of Eidolon on Earth",
     "codexSecret": false,
-    "itemCount": 5,
+    "itemCount": 15,
     "parents": [
       "Ekwana Ii Jai",
       "Ekwana Ii Ruhang",
@@ -3122,8 +3104,6 @@
     "itemCount": 150,
     "parents": [
       "Kigah Signa",
-      "Sclera Tint Eyedrops",
-      "Skaut Prime Skin",
       "Sump Shawl Syandana",
       "Sump Signa",
       "Sump Warbanner Syandana"
@@ -3315,8 +3295,7 @@
     "itemCount": 2,
     "parents": [
       "Grimoire",
-      "Mandonel",
-      "Qorvex"
+      "Mandonel"
     ],
     "type": "Resource",
     "imageName": "EntratiLabDogTagRare.png",
@@ -3577,7 +3556,7 @@
     "name": "Entrati Lanthorn",
     "description": "A ceremonial beacon used to map Void locations on to real space.\n\nLocation: Albrecht's Laboratories (Deimos) and Zariman",
     "codexSecret": false,
-    "itemCount": 5,
+    "itemCount": 10,
     "parents": [
       "Alternox",
       "Ekhein",
@@ -4559,7 +4538,6 @@
       "Hextra Gyro",
       "Lambeo Moa",
       "Nychus Moa",
-      "Pax Bolt",
       "Phazor Gyro",
       "Puppeteer",
       "Rattleguts",
@@ -4969,7 +4947,7 @@
     "name": "Hespazym Alloy",
     "description": "A compound formed from Hesperon.\n\nBlueprint sold by Smokefinger in Fortuna on Venus.",
     "codexSecret": false,
-    "itemCount": 50,
+    "itemCount": 30,
     "parents": [
       "Dissic Scaffold",
       "Exard Scaffold",
@@ -5094,7 +5072,6 @@
     "itemCount": 1000,
     "parents": [
       "Kigah Signa",
-      "Sclera Tint Eyedrops",
       "Sump Shawl Syandana",
       "Sump Signa",
       "Sump Warbanner Syandana"
@@ -5190,10 +5167,6 @@
     "name": "Hydraulystic Fluid",
     "description": "Essential for Vehiculyst health, this smooth liquid is prized among the Junkyard denizens. Can be harvested from willing donors or salvaged from the remains of the fallen.\n\nAcquired from Bounties and Missions on Fornax (Tau).",
     "codexSecret": false,
-    "itemCount": 100,
-    "parents": [
-      "Skaut Prime Skin"
-    ],
     "type": "Resource",
     "imageName": "TauFornaxResourceHydraulysticFluid.png",
     "category": "Resources",
@@ -5900,8 +5873,7 @@
     "codexSecret": false,
     "itemCount": 100,
     "parents": [
-      "Kigah Signa",
-      "Skaut Prime Skin"
+      "Kigah Signa"
     ],
     "type": "Resource",
     "imageName": "TauFornaxResourceLastbloomSignet.png",
@@ -5981,8 +5953,7 @@
     "itemCount": 50,
     "parents": [
       "Perigale",
-      "Sarofang",
-      "Voruna"
+      "Sarofang"
     ],
     "type": "Resource",
     "imageName": "EclipseVoidWraithItem.png",
@@ -6083,7 +6054,7 @@
     "name": "Lunar Pitcher",
     "description": "This carnivorous plant can be found growing in the wilderness on Lua. \n\nLocation: Obtained by gathering Lunar Pitcher plants that grow on Lua",
     "codexSecret": false,
-    "itemCount": 50,
+    "itemCount": 6,
     "parents": [
       "Seeding Step Ephemera",
       "Twilight Apothic"
@@ -6274,7 +6245,7 @@
     "name": "Marquise Veridos",
     "description": "Polished and cut to perfection.\n\nBlueprint sold by Old Man Suumbaat in Cetus on Earth.",
     "codexSecret": false,
-    "itemCount": 20,
+    "itemCount": 10,
     "parents": [
       "Advanced Nosam Cutter",
       "Cyath",
@@ -6419,7 +6390,7 @@
     "name": "Moonlight Dragonlily",
     "description": "This uncommon plant can only be found at night. \n\nLocation: Obtained by gathering Moonlight Dragonlily plants that grow on Earth",
     "codexSecret": false,
-    "itemCount": 10,
+    "itemCount": 6,
     "parents": [
       "Lapis Antitoxin",
       "Nightfall Apothic",
@@ -6795,7 +6766,6 @@
       "Kreska",
       "Munit Gyro",
       "Para Moa",
-      "Pax Charge",
       "Step Tens",
       "Thugs",
       "Twin Kavats"
@@ -7137,7 +7107,7 @@
     "name": "Nullstones",
     "description": "Nullstones do not conform to several laws of physics, making them highly prized for optimizing sensitive components.\n\nLocation: Railjack Missions",
     "codexSecret": false,
-    "itemCount": 2,
+    "itemCount": 1,
     "parents": [
       "Basmu",
       "Nautilus",
@@ -8133,7 +8103,6 @@
     "codexSecret": false,
     "itemCount": 10,
     "parents": [
-      "Kullervo",
       "Rauta"
     ],
     "type": "Resource",
@@ -8911,7 +8880,6 @@
     "codexSecret": false,
     "itemCount": 500,
     "parents": [
-      "Sclera Tint Eyedrops",
       "Sump Warbanner Syandana"
     ],
     "type": "Resource",
@@ -9193,7 +9161,7 @@
     "name": "Sola Toroid",
     "description": "A device of undetermined function and origin. Prized by Vox Solaris and the Quills.\n\nEarn Sola Toroids from enemies located at the Temple of Profit in the Orb Vallis and from Kyta Raknoids. They can also be found as pick-ups in caves located around the Orb Vallis (Venus).",
     "codexSecret": false,
-    "itemCount": 5,
+    "itemCount": 3,
     "parents": [
       "Cela Bracket",
       "Certus Brace",
@@ -9548,7 +9516,7 @@
     "name": "Sunlight Dragonlily",
     "description": "This uncommon plant can only be found during the day. \n\nLocation: Obtained by gathering Sunlight Dragonlily plants that grow on Earth",
     "codexSecret": false,
-    "itemCount": 10,
+    "itemCount": 4,
     "parents": [
       "Citrine Antitoxin",
       "Lapis Antitoxin",
@@ -9931,7 +9899,6 @@
       "Highbrow",
       "Hothead",
       "Jonsin Bracket",
-      "Pax Soar",
       "Tian Bracket",
       "Zip"
     ],
@@ -10119,7 +10086,7 @@
     "name": "Thermal Sludge",
     "description": "A by-product from the Weeping Towers terraforming processes.\n\nLocation: Orb Vallis on Venus",
     "codexSecret": false,
-    "itemCount": 75,
+    "itemCount": 20,
     "parents": [
       "Aegron Gyro",
       "Bad Baby",
@@ -10224,7 +10191,7 @@
     "name": "Thrax Plasm",
     "description": "Found in the remnants of Thrax Void manifestations, this plasm has several surprisingly practical applications.\n\nLocation: Zariman",
     "codexSecret": false,
-    "itemCount": 300,
+    "itemCount": 600,
     "parents": [
       "Aeolak",
       "Alternox",
@@ -11561,10 +11528,6 @@
     "name": "Universal Amniotika",
     "description": "Used both in the gestation of Hunhullus-scale entities and the production of Neolysts, this fluid sustains and empowers developing Sentient lifeforms.\n\nAcquired from Bounties and Missions on Fornax (Tau).",
     "codexSecret": false,
-    "itemCount": 100,
-    "parents": [
-      "Skaut Prime Skin"
-    ],
     "type": "Resource",
     "imageName": "TauFornaxResourceUniversalAmniotika.png",
     "category": "Resources",
@@ -11579,7 +11542,7 @@
     "name": "Vega Toroid",
     "description": "A device of undetermined function and origin. Prized by Vox Solaris and the Quills.\n\nEarn Vega Toroids from enemies located at the Spaceport in the Orb Vallis and from Mite Raknoids. They can also be found as pick-ups in caves located around the Orb Vallis (Venus).",
     "codexSecret": false,
-    "itemCount": 5,
+    "itemCount": 3,
     "parents": [
       "Cantic Prism",
       "Haztech Pauldrons",
@@ -11641,7 +11604,7 @@
     "name": "Venerdo Alloy",
     "description": "A compound formed from Venerol.\n\nBlueprint sold by Smokefinger in Fortuna on Venus.",
     "codexSecret": false,
-    "itemCount": 40,
+    "itemCount": 30,
     "parents": [
       "Adlet Core",
       "Arc Twelve",
@@ -11916,7 +11879,7 @@
     "name": "Voidgel Orb",
     "description": "A sample of ambient Void energy distilled into a neutral state.\n\nLocation: Zariman",
     "codexSecret": false,
-    "itemCount": 45,
+    "itemCount": 30,
     "parents": [
       "Felarx",
       "Gyre Automaton Helmet",
@@ -12018,7 +11981,7 @@
     "name": "Voidplume Pinion",
     "description": "A Void Angel's living feather, ripped out in combat.\n\nLocation: Zariman",
     "codexSecret": false,
-    "itemCount": 5,
+    "itemCount": 10,
     "parents": [
       "Felarx",
       "Innodem",
@@ -12093,10 +12056,6 @@
     "name": "Voidrig Capsule",
     "description": "Capsule component for the Voidrig Necramech.",
     "codexSecret": false,
-    "itemCount": 1,
-    "parents": [
-      "Voidrig"
-    ],
     "buildPrice": 15000,
     "buildTime": 43200,
     "skipBuildTimePrice": 25,
@@ -12138,10 +12097,6 @@
     "name": "Voidrig Casing",
     "description": "Casing component for the Voidrig Necramech.",
     "codexSecret": false,
-    "itemCount": 1,
-    "parents": [
-      "Voidrig"
-    ],
     "buildPrice": 15000,
     "buildTime": 43200,
     "skipBuildTimePrice": 25,
@@ -12183,10 +12138,6 @@
     "name": "Voidrig Engine",
     "description": "Engine component for the Voidrig Necramech.",
     "codexSecret": false,
-    "itemCount": 1,
-    "parents": [
-      "Voidrig"
-    ],
     "buildPrice": 15000,
     "buildTime": 43200,
     "skipBuildTimePrice": 25,
@@ -12228,10 +12179,6 @@
     "name": "Voidrig Weapon Pod",
     "description": "Weapon Pod component for the Voidrig Necramech.",
     "codexSecret": false,
-    "itemCount": 1,
-    "parents": [
-      "Voidrig"
-    ],
     "buildPrice": 15000,
     "buildTime": 43200,
     "skipBuildTimePrice": 25,
