@@ -21674,7 +21674,7 @@
         "crit_mult": 2,
         "status_chance": 40,
         "charge_time": 0.6,
-        "shot_type": "Hitscan",
+        "shot_type": "Hit-Scan",
         "damage": {
           "impact": 160,
           "puncture": 240
@@ -21835,7 +21835,7 @@
         "crit_mult": 2.4,
         "status_chance": 40,
         "charge_time": 0.6,
-        "shot_type": "Hitscan",
+        "shot_type": "Hit-Scan",
         "damage": {
           "impact": 200,
           "puncture": 300

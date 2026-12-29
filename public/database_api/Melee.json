@@ -531,7 +531,7 @@
           "reduction": 0.3
         },
         "damage": {
-          "electricity": 378
+          "electricity": 390
         }
       }
     ],
@@ -2027,7 +2027,7 @@
         "shot_type": "AoE",
         "falloff": {
           "start": 0,
-          "end": 7,
+          "end": 8,
           "reduction": 0.3
         },
         "damage": {
@@ -2657,7 +2657,7 @@
         "shot_type": "AoE",
         "falloff": {
           "start": 0,
-          "end": 8,
+          "end": 7,
           "reduction": 0.3
         },
         "damage": {
@@ -3342,7 +3342,7 @@
           "impact": 70,
           "electricity": 60
         },
-        "slide": "170"
+        "slide": "130"
       },
       {
         "name": "Slam Attack",
@@ -4411,7 +4411,7 @@
         "shot_type": "AoE",
         "falloff": {
           "start": 0,
-          "end": 8,
+          "end": 7,
           "reduction": 0.5
         },
         "damage": {
@@ -4903,7 +4903,7 @@
           "puncture": 75,
           "corrosive": 120
         },
-        "slide": "520"
+        "slide": "570"
       },
       {
         "name": "Corrosive Wave",
@@ -5544,7 +5544,7 @@
           "puncture": 55,
           "viral": 92
         },
-        "slide": "524"
+        "slide": "540"
       },
       {
         "name": "Throw",
@@ -6616,7 +6616,7 @@
         "itemCount": 2
       }
     ],
-    "type": "Rifle",
+    "type": "Melee",
     "damage": {
       "total": 215,
       "impact": 0,
@@ -7059,7 +7059,6 @@
       "Tenno"
     ],
     "stancePolarity": "madurai",
-    "wikiaThumbnail": "https://wiki.warframe.com/images/DarkDagger.png?7fd23",
     "wikiaUrl": "https://wiki.warframe.com/w/Dark_Dagger",
     "introduced": {
       "name": "Update 5.0",
@@ -8460,9 +8459,9 @@
         "crit_mult": 2,
         "status_chance": 18,
         "damage": {
-          "impact": 46.4,
+          "impact": 46.35,
           "slash": 154.5,
-          "puncture": 108.1
+          "puncture": 108.15
         }
       }
     ],
@@ -10706,7 +10705,7 @@
         "itemCount": 2
       }
     ],
-    "type": "Rifle",
+    "type": "Melee",
     "damage": {
       "total": 255,
       "impact": 0,
@@ -11344,7 +11343,7 @@
         "shot_type": "AoE",
         "falloff": {
           "start": 0,
-          "end": 8,
+          "end": 9,
           "reduction": 0.3
         },
         "damage": {
@@ -11458,7 +11457,7 @@
         "itemCount": 10
       }
     ],
-    "type": "Rifle",
+    "type": "Melee",
     "damage": {
       "total": 340,
       "impact": 340,
@@ -13097,7 +13096,7 @@
           "reduction": 0.3
         },
         "damage": {
-          "electricity": 750
+          "electricity": 690
         }
       }
     ],
@@ -14307,7 +14306,7 @@
           "reduction": 0.5
         },
         "damage": {
-          "impact": 702
+          "impact": 468
         }
       },
       {
@@ -14323,7 +14322,7 @@
           "reduction": 0.3
         },
         "damage": {
-          "blast": 1170
+          "blast": 702
         }
       }
     ],
@@ -16479,7 +16478,7 @@
         "shot_type": "AoE",
         "falloff": {
           "start": 0,
-          "end": 8,
+          "end": 9,
           "reduction": 0.3
         },
         "damage": {
@@ -18847,7 +18846,7 @@
         "shot_type": "AoE",
         "falloff": {
           "start": 0,
-          "end": 6,
+          "end": 7,
           "reduction": 0.3
         },
         "damage": {
@@ -24436,7 +24435,7 @@
           "reduction": 0.5
         },
         "damage": {
-          "impact": 240
+          "impact": 422
         }
       },
       {
@@ -24452,7 +24451,7 @@
           "reduction": 0.3
         },
         "damage": {
-          "blast": 360
+          "blast": 633
         }
       }
     ],
@@ -25701,7 +25700,7 @@
     "heavySlamRadialDamage": 270,
     "heavySlamRadius": 7,
     "windUp": 0.5,
-    "type": "Rifle",
+    "type": "Melee",
     "damage": {
       "total": 90,
       "impact": 81,
@@ -25852,7 +25851,7 @@
     "heavySlamRadialDamage": 270,
     "heavySlamRadius": 9,
     "windUp": 0.60000002,
-    "type": "Rifle",
+    "type": "Melee",
     "damage": {
       "total": 90,
       "impact": 63,
@@ -29421,7 +29420,7 @@
         "shot_type": "AoE",
         "falloff": {
           "start": 0,
-          "end": 7,
+          "end": 8,
           "reduction": 0.3
         },
         "damage": {
@@ -29534,7 +29533,7 @@
         "itemCount": 1000
       }
     ],
-    "type": "Rifle",
+    "type": "Melee",
     "damage": {
       "total": 222,
       "impact": 48.84,
@@ -32033,7 +32032,7 @@
     "heavySlamRadialDamage": 510,
     "heavySlamRadius": 8,
     "windUp": 0.60000002,
-    "type": "Rifle",
+    "type": "Melee",
     "damage": {
       "total": 170,
       "impact": 25.500002,
@@ -32208,7 +32207,7 @@
         "itemCount": 1000
       }
     ],
-    "type": "Rifle",
+    "type": "Melee",
     "damage": {
       "total": 128,
       "impact": 52,
@@ -32357,7 +32356,7 @@
     "heavySlamRadialDamage": 594,
     "heavySlamRadius": 9,
     "windUp": 0.69999999,
-    "type": "Rifle",
+    "type": "Melee",
     "damage": {
       "total": 198,
       "impact": 80,
@@ -33426,7 +33425,7 @@
         "itemCount": 1
       }
     ],
-    "type": "Rifle",
+    "type": "Melee",
     "damage": {
       "total": 225,
       "impact": 157.5,
@@ -34838,7 +34837,7 @@
         "itemCount": 2
       }
     ],
-    "type": "Rifle",
+    "type": "Melee",
     "damage": {
       "total": 170,
       "impact": 170,
@@ -35604,7 +35603,6 @@
       "Tenno"
     ],
     "stancePolarity": "madurai",
-    "wikiaThumbnail": "https://wiki.warframe.com/images/SarofangPrime.png?a466a",
     "wikiaUrl": "https://wiki.warframe.com/w/Sarofang_Prime",
     "introduced": {
       "name": "Hotfix 42.0.6",
@@ -35804,7 +35802,6 @@
       "Tenno"
     ],
     "stancePolarity": "madurai",
-    "wikiaThumbnail": "https://wiki.warframe.com/images/Sarpa.png?5a43c",
     "wikiaUrl": "https://wiki.warframe.com/w/Sarpa",
     "introduced": {
       "name": "Update: The Silver Grove",
@@ -38220,7 +38217,7 @@
           "slash": 84,
           "puncture": 18
         },
-        "slide": "75"
+        "slide": "120"
       },
       {
         "name": "Slam Attack",
@@ -38396,7 +38393,7 @@
         "shot_type": "AoE",
         "falloff": {
           "start": 0,
-          "end": 8,
+          "end": 7,
           "reduction": 0.3
         },
         "damage": {
@@ -38920,7 +38917,7 @@
           "reduction": 0.5
         },
         "damage": {
-          "toxin": 168
+          "toxin": 336
         }
       },
       {
@@ -40012,7 +40009,7 @@
           "reduction": 0.3
         },
         "damage": {
-          "blast": 522
+          "blast": 591
         }
       }
     ],
@@ -41432,7 +41429,7 @@
         "shot_type": "AoE",
         "falloff": {
           "start": 0,
-          "end": 9,
+          "end": 8,
           "reduction": 0.3
         },
         "damage": {
@@ -43835,7 +43832,7 @@
         "itemCount": 16
       }
     ],
-    "type": "Rifle",
+    "type": "Melee",
     "damage": {
       "total": 220,
       "impact": 33,
@@ -43917,7 +43914,6 @@
       "Sentient"
     ],
     "stancePolarity": "zenurik",
-    "wikiaThumbnail": "https://wiki.warframe.com/images/Venato.png?56f40",
     "wikiaUrl": "https://wiki.warframe.com/w/Venato",
     "introduced": {
       "name": "Update 31.0",
@@ -44094,7 +44090,6 @@
       "Prime"
     ],
     "stancePolarity": "zenurik",
-    "wikiaThumbnail": "https://wiki.warframe.com/images/VenatoPrime.png?eb0e1",
     "wikiaUrl": "https://wiki.warframe.com/w/Venato_Prime",
     "introduced": {
       "name": "Update 39.1",
@@ -45869,7 +45864,7 @@
           "reduction": 0.5
         },
         "damage": {
-          "impact": 500
+          "impact": 540
         }
       },
       {
@@ -46249,7 +46244,7 @@
           "slash": 176,
           "puncture": 44
         },
-        "slide": "500"
+        "slide": "440"
       },
       {
         "name": "Slam Attack",
@@ -46704,7 +46699,7 @@
           "slash": 68,
           "heat": 150
         },
-        "slide": "260"
+        "slide": "596"
       },
       {
         "name": "Attacks While Disc Deployed",

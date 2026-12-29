@@ -14299,6 +14299,11 @@
         "shot_type": "Projectile",
         "shot_speed": 250,
         "flight": 250,
+        "falloff": {
+          "start": 400,
+          "end": 600,
+          "reduction": 0.5
+        },
         "damage": {
           "electricity": 525
         }
@@ -21058,7 +21063,7 @@
         "itemCount": 1
       }
     ],
-    "type": "Rifle",
+    "type": "Shotgun",
     "damage": {
       "total": 130,
       "impact": 26,
@@ -29772,6 +29777,8 @@
         "crit_mult": 2.3,
         "status_chance": 11,
         "shot_type": "Projectile",
+        "shot_speed": 150,
+        "flight": 150,
         "falloff": {
           "start": 20,
           "end": 30,
@@ -29789,6 +29796,8 @@
         "crit_mult": 2.3,
         "status_chance": 31,
         "shot_type": "Projectile",
+        "shot_speed": 125,
+        "flight": 125,
         "damage": {
           "impact": 192,
           "puncture": 48

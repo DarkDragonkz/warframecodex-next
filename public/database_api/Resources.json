@@ -1083,6 +1083,10 @@
     "name": "Bonewidow Capsule",
     "description": "Capsule component for the Bonewidow Necramech.",
     "codexSecret": false,
+    "itemCount": 1,
+    "parents": [
+      "Bonewidow"
+    ],
     "buildPrice": 15000,
     "buildTime": 43200,
     "skipBuildTimePrice": 25,
@@ -1124,6 +1128,10 @@
     "name": "Bonewidow Casing",
     "description": "Casing component for the Bonewidow Necramech.",
     "codexSecret": false,
+    "itemCount": 1,
+    "parents": [
+      "Bonewidow"
+    ],
     "buildPrice": 15000,
     "buildTime": 43200,
     "skipBuildTimePrice": 25,
@@ -1165,6 +1173,10 @@
     "name": "Bonewidow Engine",
     "description": "Engine component for the Bonewidow Necramech.",
     "codexSecret": false,
+    "itemCount": 1,
+    "parents": [
+      "Bonewidow"
+    ],
     "buildPrice": 15000,
     "buildTime": 43200,
     "skipBuildTimePrice": 25,
@@ -1206,6 +1218,10 @@
     "name": "Bonewidow Weapon Pod",
     "description": "Weapon Pod component for the Bonewidow Necramech.",
     "codexSecret": false,
+    "itemCount": 1,
+    "parents": [
+      "Bonewidow"
+    ],
     "buildPrice": 15000,
     "buildTime": 43200,
     "skipBuildTimePrice": 25,
@@ -1745,9 +1761,11 @@
     "name": "Chimeric Distillate",
     "description": "A rare and sought-after compound that promotes the growth of Sentient neural connections, increasing profundity of thought and individual volition.\n\nAcquired from Bounties and Missions on Fornax (Tau).",
     "codexSecret": false,
-    "itemCount": 50,
+    "itemCount": 20,
     "parents": [
+      "Brysko",
       "Kigah Signa",
+      "Sclera Tint Eyedrops",
       "Sump Shawl Syandana",
       "Sump Signa",
       "Sump Warbanner Syandana"
@@ -3101,9 +3119,11 @@
     "name": "Distilled Lashali",
     "description": "Nutrient-rich sediment from Perita dissolved into a concentrated solution.\n\nLocation: Perita Missions (Tau)",
     "codexSecret": false,
-    "itemCount": 150,
+    "itemCount": 100,
     "parents": [
       "Kigah Signa",
+      "Sclera Tint Eyedrops",
+      "Skaut Prime Skin",
       "Sump Shawl Syandana",
       "Sump Signa",
       "Sump Warbanner Syandana"
@@ -3295,7 +3315,8 @@
     "itemCount": 2,
     "parents": [
       "Grimoire",
-      "Mandonel"
+      "Mandonel",
+      "Qorvex"
     ],
     "type": "Resource",
     "imageName": "EntratiLabDogTagRare.png",
@@ -5069,9 +5090,10 @@
     "name": "Hive-Drowned Core",
     "description": "All that remains of a Sentient who has been lost to the black rain. Visually similar to a regular Sentient core but showing signs of black rain corruption.\n\nAcquired from Vulchies and Hive-Drowned enemies on Fornax (Tau).",
     "codexSecret": false,
-    "itemCount": 1000,
+    "itemCount": 500,
     "parents": [
       "Kigah Signa",
+      "Sclera Tint Eyedrops",
       "Sump Shawl Syandana",
       "Sump Signa",
       "Sump Warbanner Syandana"
@@ -5167,6 +5189,10 @@
     "name": "Hydraulystic Fluid",
     "description": "Essential for Vehiculyst health, this smooth liquid is prized among the Junkyard denizens. Can be harvested from willing donors or salvaged from the remains of the fallen.\n\nAcquired from Bounties and Missions on Fornax (Tau).",
     "codexSecret": false,
+    "itemCount": 100,
+    "parents": [
+      "Skaut Prime Skin"
+    ],
     "type": "Resource",
     "imageName": "TauFornaxResourceHydraulysticFluid.png",
     "category": "Resources",
@@ -5873,7 +5899,8 @@
     "codexSecret": false,
     "itemCount": 100,
     "parents": [
-      "Kigah Signa"
+      "Kigah Signa",
+      "Skaut Prime Skin"
     ],
     "type": "Resource",
     "imageName": "TauFornaxResourceLastbloomSignet.png",
@@ -5953,7 +5980,8 @@
     "itemCount": 50,
     "parents": [
       "Perigale",
-      "Sarofang"
+      "Sarofang",
+      "Voruna"
     ],
     "type": "Resource",
     "imageName": "EclipseVoidWraithItem.png",
@@ -8103,6 +8131,7 @@
     "codexSecret": false,
     "itemCount": 10,
     "parents": [
+      "Kullervo",
       "Rauta"
     ],
     "type": "Resource",
@@ -8880,6 +8909,7 @@
     "codexSecret": false,
     "itemCount": 500,
     "parents": [
+      "Sclera Tint Eyedrops",
       "Sump Warbanner Syandana"
     ],
     "type": "Resource",
@@ -11528,6 +11558,10 @@
     "name": "Universal Amniotika",
     "description": "Used both in the gestation of Hunhullus-scale entities and the production of Neolysts, this fluid sustains and empowers developing Sentient lifeforms.\n\nAcquired from Bounties and Missions on Fornax (Tau).",
     "codexSecret": false,
+    "itemCount": 100,
+    "parents": [
+      "Skaut Prime Skin"
+    ],
     "type": "Resource",
     "imageName": "TauFornaxResourceUniversalAmniotika.png",
     "category": "Resources",
@@ -12056,6 +12090,10 @@
     "name": "Voidrig Capsule",
     "description": "Capsule component for the Voidrig Necramech.",
     "codexSecret": false,
+    "itemCount": 1,
+    "parents": [
+      "Voidrig"
+    ],
     "buildPrice": 15000,
     "buildTime": 43200,
     "skipBuildTimePrice": 25,
@@ -12097,6 +12135,10 @@
     "name": "Voidrig Casing",
     "description": "Casing component for the Voidrig Necramech.",
     "codexSecret": false,
+    "itemCount": 1,
+    "parents": [
+      "Voidrig"
+    ],
     "buildPrice": 15000,
     "buildTime": 43200,
     "skipBuildTimePrice": 25,
@@ -12138,6 +12180,10 @@
     "name": "Voidrig Engine",
     "description": "Engine component for the Voidrig Necramech.",
     "codexSecret": false,
+    "itemCount": 1,
+    "parents": [
+      "Voidrig"
+    ],
     "buildPrice": 15000,
     "buildTime": 43200,
     "skipBuildTimePrice": 25,
@@ -12179,6 +12225,10 @@
     "name": "Voidrig Weapon Pod",
     "description": "Weapon Pod component for the Voidrig Necramech.",
     "codexSecret": false,
+    "itemCount": 1,
+    "parents": [
+      "Voidrig"
+    ],
     "buildPrice": 15000,
     "buildTime": 43200,
     "skipBuildTimePrice": 25,
